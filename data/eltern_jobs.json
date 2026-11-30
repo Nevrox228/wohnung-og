@@ -1,9 +1,171 @@
 {
- "generated": "2026-11-30T10:01",
+ "generated": "2026-11-30T12:38",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1140,
  "items": [
+  {
+   "id": "mykyta:ka_3527878239",
+   "src": "Kleinanzeigen",
+   "title": "Lagermitarbeiter (m/w/d) 17,94/Std brutto",
+   "firma": "Manpower GmbH & Co. KG",
+   "ort": "Berghaupten",
+   "plz": "77791",
+   "street": "",
+   "lat": 48.402675,
+   "lon": 7.9763229,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-17-94-std-brutto/3527878239-247-9028",
+   "posted": "2026-11-30",
+   "posted_time": "10:07",
+   "desc": "Lagermitarbeiter (m/w/d) 17,94/Std brutto Standort: Kippenheim Anstellungsart(en):...",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 16.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-11-30T10:31",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 90,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Berghaupten Obertal",
+      "dep": "06:32",
+      "arr": "08:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Berghaupten Obertal",
+        "dep": "07:10",
+        "arr": "07:56",
+        "wait": 11,
+        "min": 46
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Berghaupten Obertal",
+        "to": "работа",
+        "dep": "07:56",
+        "arr": "08:02",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 93
+     },
+     {
+      "kind": "велосипед",
+      "min": 96,
+      "changes": 0,
+      "km": 23.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 96
+       }
+      ],
+      "risky": false,
+      "score": 172
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 176,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 150,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "16:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "16:33",
+        "min": 150
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 176
+     }
+    ],
+    "best": "транспорт",
+    "min": 90,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3586536183",
    "src": "Kleinanzeigen",
@@ -10318,178 +10480,6 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
-  },
-  {
-   "id": "marina:ba_11081-VVCS73BVENCN8LP7-S",
-   "src": "Jobbörse",
-   "title": "Maschinenbediener / Produktionsmitarbeiter Metall (m/w/d) | bis 30,89 €/Std. | Zell am Harmersbach",
-   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
-   "ort": "Zell am Harmersbach",
-   "street": "",
-   "lat": 48.343856671,
-   "lon": 8.087533316,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-VVCS73BVENCN8LP7-S",
-   "posted": "2026-11-27",
-   "desc": "Maschinenbediener / Produktionsmitarbeiter Metall (m/w/d) | bis 30,89 €/Std. | Zell am Harmersbach Standort: Zell am Harmersbach Anstellungsart(en): Vollzeit Ihre Zukunft als Maschinenbediener / Anlagenbediener / Produktionsmitarbeiter Metall (m/w/d) Sie möchten in einem modernen Industrieunternehmen der Metall- und Elektroindustrie arbeiten und suchen eine langfristige Perspektive mit attraktiven Verdienstmöglichkeiten? Dann sind Sie bei uns genau richtig. Für unseren Kunden am Standort Zell am Harmersbach suchen wir engagierte Maschinenbediener, Anlagenbediener und Produktionsmitarbeiter Metall (m/w/d), die mit technischem Verständnis und Einsatzbereitschaft den Produktionsprozess aktiv unterstützen. Ihre Aufgaben als Maschinenbediener / Anlagenbediener / Produktionsmitarbeiter Metall (m/w/d) - Ordnungsgemäße Dokumentation der Warenbewegungen - Etikettierung, Kommissionierung und Verpackung von Waren - Durchführung von Qualitäts- und Sichtkontrollen - Sicherung der Qualität der produzierten Bauteile - Bedienung, Pflege und Wartung der Strahl- und Reinigungsanlagen - Überwachung der Produktionsabläufe und Meldung von Störungen - Einhaltung der geltenden Qualitäts-, Sicherheits- und Umweltstandards - Unterstützung bei allgemeinen Produktions- und Lagertätigkeiten Das bringen Sie mit - Erfahrung im Metallbereich oder in der industriellen Produktion wünschenswert - Erfahrung als Maschinen- oder Anlagenbediener von Vorteil - Bereitschaft zur Arbeit im 3-Schicht-System - Selbstständige und verantwortungsbewusste Arbeitsweise - Teamfähigkeit und Zuverlässigkeit - Gute Deutschkenntnisse in Wort und Schrift - Idealerweise Staplerschein bzw. Fahrerlaubnis für Flurförderfahrzeuge Das bieten wir Ihnen - Attraktiver Startlohn von 17,71 €/Std. - Branchenzuschläge der Metall- und Elektroindustrie mit Entwicklung auf bis zu 30,89 €/Std. - Unbefristeter Arbeitsvertrag - Urlaubs- und Weihnachtsgeld nach GVP-Tarifvertrag - Langfristiger Einsatz mit sehr guten Übernahmechancen - 40-Stunden-Woche im 3-Schicht-System - Intensive Einarbeitung in Ihr neues Aufgabengebiet - Individuelle Betreuung durch das Manpower-Team - Weiterbildungsmöglichkeiten und Entwicklungsperspektiven - Moderner und sicherer Arbeitsplatz in einem erfolgreichen Industrieunternehmen - Gute Erreichbarkeit des Arbeitsortes Der schnellste Weg zu Ihrem neuen Job Sie möchten als Maschinenbediener / Anlagenbediener / Produktionsmitarbeiter Metall (m/w/d) in Zell am Harmersbach durchstarten? Dann freuen wir uns auf Ihre Bewerbung. Arif Aslan Manpower GmbH & Co. KG Telefon: 0541 1816627 E-Mail: arif.aslan@manpower.de Ihre Sicherheit und der Schutz Ihrer Daten sind uns wichtig Manpower steht für einen sicheren und transparenten Bewerbungsprozess. Wir fordern im Rahmen des Recruitings niemals Zahlungen, Bankdaten oder sensible persönliche Informationen an. Wenn Sie verdächtige Nachrichten erhalten, die vorgeben, von uns zu stammen, kontaktieren Sie uns bitte. Informationen und Kontaktlink finden Sie unter > Job-Scamming. Abteilung(en): Automobil Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: GVP-Tarifvertrag",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "marina",
-   "km": 20.9,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-27T11:30",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 6,
-      "walk_end": 15,
-      "end_stop": "Birach",
-      "dep": "05:21",
-      "arr": "06:33",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Biberach",
-        "dep": "05:54",
-        "arr": "06:07",
-        "wait": 6,
-        "min": 13
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS12",
-        "from": "Biberach",
-        "to": "Birach",
-        "dep": "06:13",
-        "arr": "06:19",
-        "wait": 6,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Birach",
-        "to": "работа",
-        "dep": "06:19",
-        "arr": "06:33",
-        "min": 15
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 120,
-      "changes": 0,
-      "km": 29.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 120
-       }
-      ],
-      "risky": false,
-      "score": 220
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 343,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 317,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "11:04",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "11:04",
-        "min": 317
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 343
-     }
-    ],
-    "best": "транспорт",
-    "min": 72,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
   },
   {
    "id": "mykyta:ba_10000-1208824030-S",
@@ -95487,7 +95477,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -140843,156 +140835,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10000-1203304021-S",
-   "src": "Jobbörse",
-   "title": "Reinigungskraft (m/w/d)",
-   "firma": "Palura Gebäudeservice GmbH",
-   "ort": "Appenweier",
-   "street": "Montlouisring 56",
-   "lat": 48.5326179,
-   "lon": 7.9824998,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1203304021-S",
-   "posted": "2025-08-01",
-   "desc": "Wir suchen zum nächstmöglichen Zeitpunkt eine ### Reinigungskraft (m/w/d) in Teilzeit oder auf Midijobbasis Wir sind ein familiengeführtes Reinigungsunternehmen mit langjährigen Mitarbeitern, die sich bei uns gut aufgehoben fühlen und den fairen, respektvollen Umgang untereinander schätzen. **Reinigung Privathaushalte:** private Haushalte in der Umgebung Oberkirch/Mösbach/Nußbach mit verschiedenen Tagen und Einsätzen **Was Sie mitbringen:** - Hohe Vertrauenswürdigkeit und Diskretion - Führerschein und PKW sind zwingend erforderlich - Gute Deutschkenntnisse, für eine reibungslose Absprache mit den Kunden vor Ort - Ein gepflegtes Auftreten - Ein einwandfreies Führungszeugnis **Was wir Ihnen bieten:** - Stundenlohn von 15,00€ (bis 69 Std/Monat) - eine spätere Übernahme in ein unbefristetes Arbeitsverhältnis möglich - Weihnachtsfeier - ggf. Bike Leasing Wir freuen uns auf Ihre Bewerbung!",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 7.3,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse, für eine reibungslose Absprache mit den Kunden vor Ort",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-05T09:50",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 9,
-      "end_stop": "Appenweier Rathaus",
-      "dep": "23:37",
-      "arr": "00:10",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Rathaus",
-        "dep": "23:44",
-        "arr": "00:02",
-        "wait": null,
-        "min": 18
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Rathaus",
-        "to": "работа",
-        "dep": "00:02",
-        "arr": "00:10",
-        "min": 9
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     },
-     {
-      "kind": "велосипед",
-      "min": 36,
-      "changes": 0,
-      "km": 8.4,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 36
-       }
-      ],
-      "risky": false,
-      "score": 52
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 128,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 102,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "08:41",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "08:41",
-        "min": 102
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 128
-     }
-    ],
-    "best": "транспорт",
-    "min": 34,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_12632-e7a4b08d_JB5290771-S",
    "src": "Jobbörse",
    "title": "Quereinsteiger (m/w/d) in der Produktion bei Hansgrohe in Offenburg",
@@ -168753,7 +168595,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S"
+   ],
    "person": "Марина"
   },
   {
@@ -175534,6 +175378,168 @@
     "best": "транспорт",
     "min": 70,
     "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3527878239",
+   "src": "Kleinanzeigen",
+   "title": "Lagermitarbeiter (m/w/d) 17,94/Std brutto",
+   "firma": "Manpower GmbH & Co. KG",
+   "ort": "Berghaupten",
+   "plz": "77791",
+   "street": "",
+   "lat": 48.402675,
+   "lon": 7.9763229,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-17-94-std-brutto/3527878239-247-9028",
+   "posted": "2026-10-31",
+   "posted_time": null,
+   "desc": "Lagermitarbeiter (m/w/d) 17,94/Std brutto Standort: Kippenheim Anstellungsart(en): Vollzeit Arbeitszeit: 37,5 Stunden pro Woche Zweck und Ziel der Stelle Starte jetzt als Lagermitarbeiter in Ettenheim Du suchst einen sicheren Job im Lager mit überdurchschnittlicher Bezahlung, Schichtzulagen und attraktiver Prämie? Dann starte jetzt als Produktionsmitarbeiter in Ettenheim bei einem international tätigen Industrieunternehmen aus der Kunststoff- und Rohrleitungstechnik. Auch Quereinsteiger aus den Bereichen Produktion, Lager, Logistik oder Versand sind herzlich willkommen. Manpower ist nicht nur der Erfinder der Zeitarbeit und seit mehr als 70 Jahren im Markt aktiv, sondern auch als fairstes Unternehmen Deutschlands der Branchensieger unter den Personaldienstleistern. Deine Aufgaben als Lagermitarbeiter in der Verpackung:: - Manuelles und maschinelles Verpacken von Produkten nach Qualitätsvorgaben - Prüfung der Produkte und Verpackungen auf Vollständigkeit, Sauberkeit und Unversehrtheit - Auswahl und Einsatz geeigneter Verpackungsmaterialien und Verpackungsgeräte - Unterstützung bei der Optimierung von Verpackungsprozessen - Zusammenarbeit mit Qualitätskontrolle und Logistik Deine Erfahrungen als Lagermitarbeiter: - Erste Erfahrung in Verpackung, Produktion oder Lager von Vorteil, Quereinsteiger willkommen - Deutschkenntnisse mindestens B1 für die interne Kommunikation - Bereitschaft zur Arbeit im 3-/4-Schichtsystem sowie unter Reinraumbedingungen - Strukturierte und sorgfältige Arbeitsweise - Teamfähigkeit, Zuverlässigkeit und hohes Qualitäts- sowie Hygienebewusstsein Ihre Benefits im neuen Job : - Stundenlohn von 17,94 € brutto - 25 % Nachtzuschlag ab 20:00 Uhr - 500 € brutto Monatsprämie bei Einsatz im 4-Schichtsystem - Langfristiger Einsatz mit sehr guten Übernahmechancen - Urlaubs- und Weihnachtsgeld - Kostenlose Arbeitskleidung - Persönliche Betreuung durch Manpower - Exklusive Mitarbeiterrabatte bei zahlreichen Marken Interesse geweckt? Dann freuen wir uns über deine Bewerbung : Der schnellste Weg zu uns führt über den Bewerber-Button! Wir leben Vielfalt und Chancengleichheit und freuen uns deshalb natürlich über Bewerbungen von Menschen mit Behinderung. Alle personenbezogenen Formulierungen in der Stellenanzeige sind geschlechtsneutral zu betrachten. Deine Sicherheit und der Schutz Deiner Daten sind uns wichtig Manpower steht für einen sicheren und transparenten Bewerbungsprozess. Wir fordern im Rahmen des Recruitings niemals Zahlungen, Bankdaten oder sensible persönliche Informationen an. Wenn Du verdächtige Nachrichten erhältst, die vorgeben, von uns zu stammen, kontaktiere uns bitte. Informationen und Kontaktlink findest Du unter > Job-Scamming. Abteilung(en): Verarbeitung und Produktion Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: BAP/DGB ggf. anhängende Branchentarifverträge",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 16.3,
+   "de": "нужен",
+   "de_txt": "Deutschkenntnisse mindestens B1 für die interne Kommunikation",
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 90,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Berghaupten Obertal",
+      "dep": "06:32",
+      "arr": "08:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Berghaupten Obertal",
+        "dep": "07:10",
+        "arr": "07:56",
+        "wait": 11,
+        "min": 46
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Berghaupten Obertal",
+        "to": "работа",
+        "dep": "07:56",
+        "arr": "08:02",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 93
+     },
+     {
+      "kind": "велосипед",
+      "min": 96,
+      "changes": 0,
+      "km": 23.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 96
+       }
+      ],
+      "risky": false,
+      "score": 172
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 176,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 150,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "16:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "16:33",
+        "min": 150
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 176
+     }
+    ],
+    "best": "транспорт",
+    "min": 90,
+    "changes": 1
    },
    "status": "open",
    "also_urls": [],
