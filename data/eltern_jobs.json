@@ -1,9 +1,522 @@
 {
- "generated": "2026-11-30T13:42",
+ "generated": "2026-11-30T14:44",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1143,
+ "count": 1145,
  "items": [
+  {
+   "id": "marina:ka_3586762901",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft vor Ort ab 14 €/Std finden (Offenburg)",
+   "firma": "my-perfect-job.de",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-vor-ort-ab-14-std-finden-offenburg-/3586762901-107-9040",
+   "posted": "2026-11-30",
+   "posted_time": "13:51",
+   "desc": "Putzperle.de bietet: Haushaltshilfe ab 14 EUR/Std. JETZT ANSEHEN unter https://putzperle.de/de/reinigungskraft/bw/offenburg?utm_source=ebay ___________________________________________ **Sie suchen eine Reinigungskraft im Haushalt oder Büro?** **Bei Putzperle.de finden Sie im Handumdrehen die passende Unterstützung. Vor Ort und ab 14 EUR pro Stunde!** So einfach funktioniert’s: -> Jetzt über „Bewerben“ anmelden -> Aufgaben & Häufigkeit angeben (z. B. Bad, Küche, Wohnung, Büro) -> Passende Reinigungskräfte melden sich bei Ihnen -> Bewerbung auswählen & Termin vereinbaren **Tausende von zufriedenen Nutzern haben auf Putzperle.de Ihre Haushaltshilfe gefunden.** Über 200.000 Reinigungskräfte deutschlandweit ✓ Soforthilfe ✓ PLZ-Suche ✓ schnell & einfach **→ Jetzt über „Bewerben“ anmelden und die passende Putzkraft finden!** ___________________________________________ Um dieses Angebot anzusehen, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: https://putzperle.de/de/reinigungskraft/bw/offenburg?utm_source=ebay ___________________________________________",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2026-11-30T14:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3557190643",
+   "src": "Kleinanzeigen",
+   "title": "Helfer Metallbearbeitung (m/w/d) (29167748)",
+   "firma": "hokify GmbH",
+   "ort": "Renchen",
+   "plz": "77871",
+   "street": "",
+   "lat": 48.5869656,
+   "lon": 8.0237925,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-metallbearbeitung-m-w-d-29167748-/3557190643-111-8665",
+   "posted": "2026-11-30",
+   "posted_time": "14:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/cmHJrV0 ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Helfer Metallbearbeitung (m/w/d) für unseren Kunden in Renchen. In dieser Position unterstützen Sie die Produktion und tragen zur effizienten Fertigung von hochwertigen Produkten bei. Aufgaben: - Unterstützung bei der Bearbeitung von Metallteilen - Bedienung von Maschinen und Anlagen nach Einweisung - Überwachung des Produktionsprozesses - Durchführung von Qualitätskontrollen - Einhaltung der Sicherheitsrichtlinien Anforderungen: - Berufserfahrung im Bereich Metallbearbeitung von Vorteil - Technisches Verständnis für Maschinen und Anlagen - Handwerkliches Geschick - Teamfähigkeit und Zuverlässigkeit - Bereitschaft zur Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/cmHJrV0",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 7.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-30T14:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 78,
+      "changes": 1,
+      "min_wait": 30,
+      "walk_end": 14,
+      "end_stop": "Renchen Schule",
+      "dep": "05:55",
+      "arr": "07:13",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "05:55",
+        "arr": "06:03",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB1",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Zusenhofen Rathaus",
+        "dep": "06:03",
+        "arr": "06:18",
+        "wait": null,
+        "min": 15
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7135",
+        "from": "Zusenhofen Rathaus",
+        "to": "Renchen Schule",
+        "dep": "06:48",
+        "arr": "06:59",
+        "wait": 30,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Renchen Schule",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:13",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 81
+     }
+    ],
+    "best": "транспорт",
+    "min": 78,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_10001-1004088116-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) im Bereich Elektromontage",
+   "firma": "Lebenshilfe Offenburg-Oberkirch-Lahr e.V.",
+   "ort": "Offenburg",
+   "street": "Seewinkel 3",
+   "lat": 48.4811574,
+   "lon": 7.9367353,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004088116-S",
+   "posted": "2026-11-30",
+   "desc": "Unser Inklusionsunternehmen iD gGmbH (ein Unternehmen der Lebenshilfe Offenburg-Oberkirch Lahr e.V.), bietet vielfältige Dienstleistungen an, damit wir für Menschen mit und ohne Behinderung Arbeitsplätze schaffen können. Wir suchen für die integrierten Dienste eine engagierte Person, die unser Team in unserer Elektromontage verstärken möchte. Die Stelle wird unbefristet angeboten und kann sowohl in Teilzeit als auch in Vollzeit gestaltet werden. Wenn Du Freude an der Arbeit in einer lebendigen Umgebung hast und Dir die gute Zusammenarbeit mit Menschen wichtig ist, freuen wir uns auf Deine Bewerbung! **Deine Aufgaben:** - Prüfen von Kabelbäumen - Einfache Elektroverdrahtungen nach Anleitung - Lagertätigkeiten, wie Wareneingang, Erfassen systemgeführter Wareneingänge, Lieferscheinerstellung, …",
+   "zeit": "Vollzeit / Teilzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "mykyta",
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-30T14:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 42,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 16,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:14",
+        "min": 16
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 42
+     },
+     {
+      "kind": "как в приложении",
+      "min": 40,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 1,
+      "end_stop": "Offenburg Im Seewinkel",
+      "dep": "07:23",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:34",
+        "arr": "07:50",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S3",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Im Seewinkel",
+        "dep": "08:00",
+        "arr": "08:03",
+        "wait": 10,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Im Seewinkel",
+        "to": "работа",
+        "dep": "08:03",
+        "arr": "08:04",
+        "min": 1
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 43
+     },
+     {
+      "kind": "велосипед",
+      "min": 73,
+      "changes": 0,
+      "km": 17.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 73
+       }
+      ],
+      "risky": false,
+      "score": 126
+     }
+    ],
+    "best": "транспорт",
+    "min": 42,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3557190643",
+   "src": "Kleinanzeigen",
+   "title": "Helfer Metallbearbeitung (m/w/d) (29167748)",
+   "firma": "hokify GmbH",
+   "ort": "Renchen",
+   "plz": "77871",
+   "street": "",
+   "lat": 48.5869656,
+   "lon": 8.0237925,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-metallbearbeitung-m-w-d-29167748-/3557190643-111-8665",
+   "posted": "2026-11-30",
+   "posted_time": "14:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/cmHJrV0 ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Helfer Metallbearbeitung (m/w/d) für unseren Kunden in Renchen. In dieser Position unterstützen Sie die Produktion und tragen zur effizienten Fertigung von hochwertigen Produkten bei. Aufgaben: - Unterstützung bei der Bearbeitung von Metallteilen - Bedienung von Maschinen und Anlagen nach Einweisung - Überwachung des Produktionsprozesses - Durchführung von Qualitätskontrollen - Einhaltung der Sicherheitsrichtlinien Anforderungen: - Berufserfahrung im Bereich Metallbearbeitung von Vorteil - Technisches Verständnis für Maschinen und Anlagen - Handwerkliches Geschick - Teamfähigkeit und Zuverlässigkeit - Bereitschaft zur Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/cmHJrV0",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 7.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-30T14:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 78,
+      "changes": 1,
+      "min_wait": 30,
+      "walk_end": 14,
+      "end_stop": "Renchen Schule",
+      "dep": "05:55",
+      "arr": "07:13",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "05:55",
+        "arr": "06:03",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB1",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Zusenhofen Rathaus",
+        "dep": "06:03",
+        "arr": "06:18",
+        "wait": null,
+        "min": 15
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7135",
+        "from": "Zusenhofen Rathaus",
+        "to": "Renchen Schule",
+        "dep": "06:48",
+        "arr": "06:59",
+        "wait": 30,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Renchen Schule",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:13",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 81
+     }
+    ],
+    "best": "транспорт",
+    "min": 78,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3557189485",
    "src": "Kleinanzeigen",
@@ -11492,110 +12005,6 @@
     ],
     "best": "велосипед",
     "min": 11,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10000-1208824030-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter/in Lager in TZ bzw. auf geringf. Basis (m/w/d)",
-   "firma": "Gotthard Vollmer Transporte",
-   "ort": "Oberkirch",
-   "street": "St.-Josefstr. 13",
-   "lat": 48.5318386,
-   "lon": 8.0198677,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208824030-S",
-   "posted": "2026-11-27",
-   "desc": "Zur Verstärkung unseres Teams suchen wir ab sofort eine/n ## Mitarbeiter/in Lager in TZ bzw. auf geringf. Basis (m/w/d) in Teilzeit Mo, Di, und Mi bzw. auf geringf. Basis - nach Absprache individuell gestaltbar Arbeitsort ist Offenburg ### Ihre Tätigkeit: - beladen von LKWs - kommissionieren - Staplerführerschein muss vorhanden sein - scannen ### Fühlen Sie sich angesprochen ? Dann freuen wir uns Sie kennenzulernen! Ansprechpartner ist Herr Vollmer 0176/ 11912240 v.transporte@gmx.de",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 4.5,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-27T10:28",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 25,
-      "changes": 0,
-      "km": 5.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 25
-       }
-      ],
-      "risky": false,
-      "score": 30
-     },
-     {
-      "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 8,
-      "end_stop": "Nußbach Kirche",
-      "dep": "06:39",
-      "arr": "07:13",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:39",
-        "arr": "06:47",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "RB1",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Nußbach Kirche",
-        "dep": "06:47",
-        "arr": "07:06",
-        "wait": null,
-        "min": 19
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Nußbach Kirche",
-        "to": "работа",
-        "dep": "07:06",
-        "arr": "07:13",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     }
-    ],
-    "best": "велосипед",
-    "min": 25,
     "changes": 0
    },
    "status": "open",
@@ -68546,7 +68955,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-als-springer-in-teilzeit-m-w-d-zeitungszusteller-in-briefzusteller-in-postbote-botin-brieftraeger-in/3586753121-247-8975"
+   ],
    "person": "mykyta"
   },
   {
@@ -72605,167 +73016,6 @@
     ],
     "best": "транспорт",
     "min": 58,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10001-1003551340-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Lagerlogistik (m/w/d)",
-   "firma": "KRONEN GmbH",
-   "ort": "Kehl",
-   "street": "Römerstr. 2a",
-   "lat": 48.499965,
-   "lon": 7.8216795,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003551340-S",
-   "posted": "2026-08-17",
-   "desc": "**Ihre Aufgaben** - Kommissionierung und Verpackung - Kontrolle von Versanddokumenten - Erstellung versandgerechter Paletten - Be- und Entladen von Lkw - Warenannahme und Wareneingangskontrolle - Ein- und Auslagerung von Waren - Durchführung von Bestandskontrollen - Buchung von Warenbewegungen im Warenwirtschaftssystem (SAP) - Einhaltung von Sicherheits-, Qualitäts- und Ordnungsvorgaben **Ihr Profil** - Idealerweise Ausbildung im Bereich Lagerlogistik oder Berufserfahrung im Lager- und Versandbereich - Quereinsteiger sind auch willkommen - Selbstständige, sorgfältige und zuverlässige Arbeitsweise - Teamfähigkeit und Verantwortungsbewusstsein - Gute Deutschkenntnisse - Staplerschein von Vorteil - Körperliche Belastbarkeit",
-   "zeit": "Vollzeit / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 19.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 15,
-      "walk_end": 12,
-      "end_stop": "Goldscheuer Eschauer Allee",
-      "dep": "05:21",
-      "arr": "06:33",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "301",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Goldscheuer Eschauer Allee",
-        "dep": "06:03",
-        "arr": "06:21",
-        "wait": 15,
-        "min": 18
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Goldscheuer Eschauer Allee",
-        "to": "работа",
-        "dep": "06:21",
-        "arr": "06:33",
-        "min": 12
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 170,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 144,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "08:12",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "08:12",
-        "min": 144
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 170
-     },
-     {
-      "kind": "велосипед",
-      "min": 118,
-      "changes": 0,
-      "km": 28.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 118
-       }
-      ],
-      "risky": false,
-      "score": 216
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
     "changes": 1
    },
    "status": "open",
@@ -101480,7 +101730,7 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12384-981673878-S",
+   "id": "mykyta:ba_12384-968176112-S",
    "src": "Jobbörse",
    "title": "Helfer (m/w/d) Produktion",
    "firma": "Actief Personalmanagment GmbH Achern",
@@ -101488,8 +101738,8 @@
    "street": "",
    "lat": 48.520369076,
    "lon": 8.068269202,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-981673878-S",
-   "posted": "2026-11-06",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176112-S",
+   "posted": "2026-09-03",
    "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Bei unserem renommierten Kunden wartet eine abwechslungsreiche Tätigkeit als **Helfer (m/w/d) in der Produktion** auf Dich. Wir freuen uns auf deine Bewerbung! - Unterstützung bei der Maschinenbedienung und -Umrüstung - Verpacken und Etikettieren von Produkten - Qualitätskontrollen und Sichtprüfung von Fertigprodukten - Befüllen von Produktionsanlagen und Maschinen - Einhaltung von Sicherheits- und Hygienestandards #### Anforderung - Erste Erfahrung in der Produktion oder im Handwerk von Vorteil - Bereitschaft zur Schichtarbeit - Zuverlässigkeit und Teamfähigkeit - Selbstständige und sorgfältige Arbeitsweise - Gute Deutschkenntnisse sind von Vorteil #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
    "zeit": "Vollzeit",
    "schicht": false,
@@ -101601,8 +101851,6 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176112-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982572192-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S"
    ],
    "person": "mykyta"
@@ -103940,135 +104188,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12384-981458055-S",
-   "src": "Jobbörse",
-   "title": "Helfer/in (m/w/d)",
-   "firma": "Actief Personalmanagment GmbH Achern",
-   "ort": "Ottersweier",
-   "street": "",
-   "lat": 48.674866287,
-   "lon": 8.101500348,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-981458055-S",
-   "posted": "2026-11-05",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Du willst in die Metallbranche? Dann haben wir hier was für dich! Als Produktionsmitarbeiter/in (m/w/d) in Tagschicht, ist hier vielleicht dein für Wunscharbeitsplatz! - Maschinenbedienung - Qualitätskontrolle - Teile einlegen und entnehmen - Messen und Prüfen #### Anforderung - Bereitschaft zur Tagschicht - Deutschkenntnisse mind. B1 - Führerschein und PKW von Vorteil - Erfahrung in der Produktion von Vorteil - Körperliche Belastbarkeit #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 16.0,
-   "de": "нужен",
-   "de_txt": "Deutschkenntnisse mind B1",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 63,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 3,
-      "end_stop": "Ottersweier Seebühl",
-      "dep": "05:21",
-      "arr": "06:25",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "05:53",
-        "arr": "06:07",
-        "wait": 12,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "266",
-        "from": "Bühl (Baden)",
-        "to": "Ottersweier Seebühl",
-        "dep": "06:11",
-        "arr": "06:22",
-        "wait": 4,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Ottersweier Seebühl",
-        "to": "работа",
-        "dep": "06:22",
-        "arr": "06:25",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 81
-     },
-     {
-      "kind": "велосипед",
-      "min": 81,
-      "changes": 0,
-      "km": 19.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 81
-       }
-      ],
-      "risky": false,
-      "score": 142
-     }
-    ],
-    "best": "транспорт",
-    "min": 63,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176351-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S"
-   ],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1001203847-S",
    "src": "Jobbörse",
    "title": "Helfer - Lebensmittelproduktion (m/w/d) - unbefristeter AV & übertarifliche Bezahlung",
@@ -105171,6 +105290,134 @@
    },
    "status": "open",
    "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12384-968176351-S",
+   "src": "Jobbörse",
+   "title": "Helfer/in (m/w/d)",
+   "firma": "Actief Personalmanagment GmbH Achern",
+   "ort": "Ottersweier",
+   "street": "",
+   "lat": 48.674866287,
+   "lon": 8.101500348,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176351-S",
+   "posted": "2026-09-03",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Du willst in die Metallbranche? Dann haben wir hier was für dich! Als Produktionsmitarbeiter/in (m/w/d) in Tagschicht, ist hier vielleicht dein für Wunscharbeitsplatz! - Maschinenbedienung - Qualitätskontrolle - Teile einlegen und entnehmen - Messen und Prüfen #### Anforderung - Bereitschaft zur Tagschicht - Deutschkenntnisse mind. B1 - Führerschein und PKW von Vorteil - Erfahrung in der Produktion von Vorteil #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 16.0,
+   "de": "нужен",
+   "de_txt": "Deutschkenntnisse mind B1",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 63,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 3,
+      "end_stop": "Ottersweier Seebühl",
+      "dep": "05:21",
+      "arr": "06:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "05:53",
+        "arr": "06:07",
+        "wait": 12,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "266",
+        "from": "Bühl (Baden)",
+        "to": "Ottersweier Seebühl",
+        "dep": "06:11",
+        "arr": "06:22",
+        "wait": 4,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Ottersweier Seebühl",
+        "to": "работа",
+        "dep": "06:22",
+        "arr": "06:25",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 81
+     },
+     {
+      "kind": "велосипед",
+      "min": 81,
+      "changes": 0,
+      "km": 19.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 81
+       }
+      ],
+      "risky": false,
+      "score": 142
+     }
+    ],
+    "best": "транспорт",
+    "min": 63,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -158789,9 +159036,7 @@
    "ru": "",
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-981673878-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982572192-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S"
    ],
    "person": "Марина"
   },
@@ -161042,8 +161287,7 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-981458055-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S"
    ],
    "person": "Марина"
   },
