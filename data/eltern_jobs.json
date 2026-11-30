@@ -1,9 +1,1026 @@
 {
- "generated": "2026-11-30T12:38",
+ "generated": "2026-11-30T13:42",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1140,
+ "count": 1143,
  "items": [
+  {
+   "id": "marina:ka_3557189485",
+   "src": "Kleinanzeigen",
+   "title": "Produktionshelfer (m/w/d) in 2-3 Schicht (29155854)",
+   "firma": "hokify GmbH",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-in-2-3-schicht-29155854-/3557189485-111-9037",
+   "posted": "2026-11-30",
+   "posted_time": "13:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/2KaEd2h ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Produktionsmitarbeiter für Montagetätigkeiten (m/w/d) für unseren Kunden in Willstätt. In dieser Position unterstützen Sie das Team bei der Herstellung von Metallprodukten und tragen zur Effizienz unserer Produktionsabläufe bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne im Schichtbetrieb arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Montage von Kleinteilen - Überwachung des Produktionsprozesses - Qualitätskontrolle der gefertigten Produkte - Einhaltung von Sicherheits- und Gesundheitsstandards - Dokumentation von Produktionsdaten Anforderungen: - Berufserfahrung in der Produktion ist wünschenswert - Bereitschaft zur Arbeit in 2-3 Schichten - Teamfähigkeit und Zuverlässigkeit - Gutes technisches Verständnis - Selbständige Arbeitsweise - Körperliche Belastbarkeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/2KaEd2h",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-30T13:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3557190458",
+   "src": "Kleinanzeigen",
+   "title": "Produktionshelfer (m/w/d) in 2-3 Schicht für Montag... (29155855)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-in-2-3-schicht-fuer-montag-29155855-/3557190458-111-9039",
+   "posted": "2026-11-30",
+   "posted_time": "11:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/MptDLZF ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Produktionshelfer (m/w/d) für unseren Kunden in Offenburg. In dieser Position unterstützen Sie das Team bei der Herstellung von Metallprodukten und tragen zur Effizienz unserer Produktionsabläufe bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne im Schichtbetrieb arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Unterstützung bei der Herstellung von Metallprodukten - Bedienung von Maschinen und Anlagen in der Produktion - Montage von Kleinteilen - Überwachung des Produktionsprozesses - Qualitätskontrolle der gefertigten Produkte - Einhaltung von Sicherheits- und Gesundheitsstandards - Dokumentation von Produktionsdaten Anforderungen: - Berufserfahrung in der Produktion ist wünschenswert - Bereitschaft zur Arbeit in 2-3 Schichten - Teamfähigkeit und Zuverlässigkeit - Gutes technisches Verständnis - Selbständige Arbeitsweise - Körperliche Belastbarkeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/MptDLZF",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-30T13:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_10001-1004087800-S",
+   "src": "Jobbörse",
+   "title": "Bauhelfer*innen (m/w/d)",
+   "firma": "Lebenshilfe Offenburg-Oberkirch-Lahr e.V.",
+   "ort": "Offenburg",
+   "street": "Seewinkel 3",
+   "lat": 48.4811574,
+   "lon": 7.9367353,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004087800-S",
+   "posted": "2026-11-30",
+   "desc": "Das Inklusionsunternehmen iD gGmbH der Lebenshilfe Offenburg-Oberkirch-Lahr e.V. sucht zur Verstärkung zuverlässige Bauhelfer (m/w/d) , in Teilzeit- und Vollzeit. ### Deine Aufgaben: - Du arbeitest mit Maschinen wie z. B. Kernbohrgerät oder Baumaschinen. - Du führst gemeinsam mit einer Arbeitsgruppe Aufträge zuverlässig und teilweise eigenständig durch. - Du unterstützt aktiv bei der Arbeitsanleitung von Menschen mit Unterstützungs- und Förderbedarf. - Du übernimmst Montage- & Demontagearbeiten und unterstützt unsere Fachkräfte. - Du kümmerst dich um die Baureinigung und um das Be- & Entladen der Fahrzeuge. ### Menschen mit Schwerbehinderung bevorzugen wir bei gleicher Eignung.",
+   "zeit": "Vollzeit / Teilzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "mykyta",
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-30T13:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 42,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 16,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:14",
+        "min": 16
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 42
+     },
+     {
+      "kind": "как в приложении",
+      "min": 40,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 1,
+      "end_stop": "Offenburg Im Seewinkel",
+      "dep": "07:23",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:34",
+        "arr": "07:50",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S3",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Im Seewinkel",
+        "dep": "08:00",
+        "arr": "08:03",
+        "wait": 10,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Im Seewinkel",
+        "to": "работа",
+        "dep": "08:03",
+        "arr": "08:04",
+        "min": 1
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 43
+     },
+     {
+      "kind": "велосипед",
+      "min": 73,
+      "changes": 0,
+      "km": 17.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 73
+       }
+      ],
+      "risky": false,
+      "score": 126
+     }
+    ],
+    "best": "транспорт",
+    "min": 42,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3557189485",
+   "src": "Kleinanzeigen",
+   "title": "Produktionshelfer (m/w/d) in 2-3 Schicht (29155854)",
+   "firma": "hokify GmbH",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-in-2-3-schicht-29155854-/3557189485-111-9037",
+   "posted": "2026-11-30",
+   "posted_time": "13:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/2KaEd2h ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Produktionsmitarbeiter für Montagetätigkeiten (m/w/d) für unseren Kunden in Willstätt. In dieser Position unterstützen Sie das Team bei der Herstellung von Metallprodukten und tragen zur Effizienz unserer Produktionsabläufe bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne im Schichtbetrieb arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Montage von Kleinteilen - Überwachung des Produktionsprozesses - Qualitätskontrolle der gefertigten Produkte - Einhaltung von Sicherheits- und Gesundheitsstandards - Dokumentation von Produktionsdaten Anforderungen: - Berufserfahrung in der Produktion ist wünschenswert - Bereitschaft zur Arbeit in 2-3 Schichten - Teamfähigkeit und Zuverlässigkeit - Gutes technisches Verständnis - Selbständige Arbeitsweise - Körperliche Belastbarkeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/2KaEd2h",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 13.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-30T13:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3557190458",
+   "src": "Kleinanzeigen",
+   "title": "Produktionshelfer (m/w/d) in 2-3 Schicht für Montag... (29155855)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-in-2-3-schicht-fuer-montag-29155855-/3557190458-111-9039",
+   "posted": "2026-11-30",
+   "posted_time": "11:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/MptDLZF ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Produktionshelfer (m/w/d) für unseren Kunden in Offenburg. In dieser Position unterstützen Sie das Team bei der Herstellung von Metallprodukten und tragen zur Effizienz unserer Produktionsabläufe bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne im Schichtbetrieb arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Unterstützung bei der Herstellung von Metallprodukten - Bedienung von Maschinen und Anlagen in der Produktion - Montage von Kleinteilen - Überwachung des Produktionsprozesses - Qualitätskontrolle der gefertigten Produkte - Einhaltung von Sicherheits- und Gesundheitsstandards - Dokumentation von Produktionsdaten Anforderungen: - Berufserfahrung in der Produktion ist wünschenswert - Bereitschaft zur Arbeit in 2-3 Schichten - Teamfähigkeit und Zuverlässigkeit - Gutes technisches Verständnis - Selbständige Arbeitsweise - Körperliche Belastbarkeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/MptDLZF",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-30T13:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "marina:ba_10001-1004085736-S",
+   "src": "Jobbörse",
+   "title": "Lagermitarbeiter (m/w/d) in Vollzeit",
+   "firma": "Viola Direkt GmbH",
+   "ort": "Achern",
+   "street": "Oberkirchstraße 31",
+   "lat": 48.614859,
+   "lon": 8.0795475,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S",
+   "posted": "2026-11-30",
+   "desc": "### Zur Verstärkung unseres Teams suchen wir ab sofort einen Lagermitarbeiter (m/w/d) in Vollzeit Wir sind ein international tätiges Handelsunternehmen mit Schwerpunkt auf Elektroinstallation und Verbindungstechnik. Als starke Partner im Großhandel sowie im Online-Endkundengeschäft stehen wir für hochwertige, zuverlässige Produkte und erstklassigen Service – sowohl für professionelle Anwender als auch für private Kunden. Als modernes und wachstumsorientierte Unternehmen, stehen Zuverlässigkeit und höchste Qualität im Mittelpunkt. Wir legen großen Wert auf ein respektvolles Miteinander, kurze Entscheidungswege und eine offene Kommunikation. Teamarbeit, Eigenverantwortung und kontinuierliche Weiterentwicklung sind feste Bestandteile unserer Unternehmenskultur. Als Arbeitgeber bieten wir ein stabiles Arbeitsumfeld, langfristige Perspektiven und die Möglichkeit, aktiv an der Weiterentwicklung unseres Unternehmens mitzuwirken. Bei uns treffen Professionalität und Menschlichkeit aufeinander – wir arbeiten engagiert, lösungsorientiert und mit Freude an dem, was wir tun. ### Ihre Aufgaben: • Kommissionierung und Verpackung von Waren • Anmeldung und Abwicklung von Versandaufträgen am PC • Warenannahme und Wareneingangskontrolle • Einlagerung und Bestandskontrolle • Vorbereitung von Sendungen für den Versand • Allgemeine Lager- und Logistiktätigkeiten ### Ihr Profil: • Grundlegende PC-Kenntnisse (z.B. zur Versandabwicklung) • Sorgfältige und zuverlässige Arbeitsweise • Teamfähigkeit und Einsatzbereitschaft ### Wir bieten: • Einen sicheren Arbeitsplatz in einem wachsenden, international tätigen Unternehmen • Abwechslungsreiche Tätigkeit mit klaren Verantwortungsbereichen • Eigenverantwortliches Arbeiten • Kurze Entscheidungswege und flache Hierarchien • Kollegiales, familiäres Arbeitsumfeld • Leistungsgerechte Vergütung • Tagschicht (Mo. - Fr.) • Firmenevents",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 9.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-11-30T10:31",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 32,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 7,
+      "end_stop": "Oberachern Kirche/Löwen",
+      "dep": "06:25",
+      "arr": "06:57",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberachern Kirche/Löwen",
+        "dep": "06:33",
+        "arr": "06:50",
+        "wait": null,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberachern Kirche/Löwen",
+        "to": "работа",
+        "dep": "06:50",
+        "arr": "06:57",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 32
+     },
+     {
+      "kind": "велосипед",
+      "min": 46,
+      "changes": 0,
+      "km": 11.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 46
+       }
+      ],
+      "risky": false,
+      "score": 72
+     }
+    ],
+    "best": "транспорт",
+    "min": 32,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_10001-1004085736-S",
+   "src": "Jobbörse",
+   "title": "Lagermitarbeiter (m/w/d) in Vollzeit",
+   "firma": "Viola Direkt GmbH",
+   "ort": "Achern",
+   "street": "Oberkirchstraße 31",
+   "lat": 48.614859,
+   "lon": 8.0795475,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S",
+   "posted": "2026-11-30",
+   "desc": "### Zur Verstärkung unseres Teams suchen wir ab sofort einen Lagermitarbeiter (m/w/d) in Vollzeit Wir sind ein international tätiges Handelsunternehmen mit Schwerpunkt auf Elektroinstallation und Verbindungstechnik. Als starke Partner im Großhandel sowie im Online-Endkundengeschäft stehen wir für hochwertige, zuverlässige Produkte und erstklassigen Service – sowohl für professionelle Anwender als auch für private Kunden. Als modernes und wachstumsorientierte Unternehmen, stehen Zuverlässigkeit und höchste Qualität im Mittelpunkt. Wir legen großen Wert auf ein respektvolles Miteinander, kurze Entscheidungswege und eine offene Kommunikation. Teamarbeit, Eigenverantwortung und kontinuierliche Weiterentwicklung sind feste Bestandteile unserer Unternehmenskultur. Als Arbeitgeber bieten wir ein stabiles Arbeitsumfeld, langfristige Perspektiven und die Möglichkeit, aktiv an der Weiterentwicklung unseres Unternehmens mitzuwirken. Bei uns treffen Professionalität und Menschlichkeit aufeinander – wir arbeiten engagiert, lösungsorientiert und mit Freude an dem, was wir tun. ### Ihre Aufgaben: • Kommissionierung und Verpackung von Waren • Anmeldung und Abwicklung von Versandaufträgen am PC • Warenannahme und Wareneingangskontrolle • Einlagerung und Bestandskontrolle • Vorbereitung von Sendungen für den Versand • Allgemeine Lager- und Logistiktätigkeiten ### Ihr Profil: • Grundlegende PC-Kenntnisse (z.B. zur Versandabwicklung) • Sorgfältige und zuverlässige Arbeitsweise • Teamfähigkeit und Einsatzbereitschaft ### Wir bieten: • Einen sicheren Arbeitsplatz in einem wachsenden, international tätigen Unternehmen • Abwechslungsreiche Tätigkeit mit klaren Verantwortungsbereichen • Eigenverantwortliches Arbeiten • Kurze Entscheidungswege und flache Hierarchien • Kollegiales, familiäres Arbeitsumfeld • Leistungsgerechte Vergütung • Tagschicht (Mo. - Fr.) • Firmenevents",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "mykyta",
+   "km": 9.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-11-30T10:31",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 32,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 7,
+      "end_stop": "Oberachern Kirche/Löwen",
+      "dep": "06:25",
+      "arr": "06:57",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberachern Kirche/Löwen",
+        "dep": "06:33",
+        "arr": "06:50",
+        "wait": null,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberachern Kirche/Löwen",
+        "to": "работа",
+        "dep": "06:50",
+        "arr": "06:57",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 32
+     },
+     {
+      "kind": "велосипед",
+      "min": 46,
+      "changes": 0,
+      "km": 11.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 46
+       }
+      ],
+      "risky": false,
+      "score": 72
+     }
+    ],
+    "best": "транспорт",
+    "min": 32,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ka_3527878239",
    "src": "Kleinanzeigen",
@@ -53426,7 +54443,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-lahr-sulz-umgebung/3581914008-107-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-lahr-sulz-umgebung/3581914008-107-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-lahr-sulz-umgebung/3586503412-107-8047"
    ],
    "person": "mykyta"
   },
@@ -89679,178 +90697,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_10001-1003766900-S",
-   "src": "Jobbörse",
-   "title": "Lagerhelfer (Retoure) ab 17,28€ / Std.",
-   "firma": "Tempton Personaldienstleistungen GmbH",
-   "ort": "Lahr",
-   "street": "Schlosserstr. 4",
-   "lat": 48.340395,
-   "lon": 7.87374,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003766900-S",
-   "posted": "2026-09-25",
-   "desc": "Wir suchen ab sofort motivierte Unterstützung als Lagerhelfer - Kommissionierer (m/w/d) ab 17,-€ / Std. in Vollzeit und Festanstellung in Lahr. Wenn Sie flexibel sind, gerne Verantwortung übernehmen und in einem abwechslungsreichen Umfeld arbeiten möchten, freuen wir uns auf Ihre Bewerbung. ### Diese Vorteile erwarten Sie bei Tempton - **unbefristetes** Arbeitsverhältnis - **übertarifliche** Bezahlung - **tarifliche Zuschläge** für Überstunden, Nachtschicht, Sonn- und Feiertagsarbeit - bis zu **30 Tage Urlaub** (je nach Betriebszugehörigkeit) - **Urlaubs**- und **Weihnachtsgeld** - Zuschüsse zur **betrieblichen Altersvorsorge** - attraktive **Mitarbeiterrabatte bis zu 85 %** auf namhafte Produkte - volle **Lohnauszahlung zum 15. Bankarbeitstag** des Monats mit der Option auf **feste Abschlagszahlungen** zum 01. des Monats - kostenfreie **arbeitsmedizinische Vorsorgeuntersuchung** - kostenfreie Stellung von **Arbeitsschutzkleidung** Ihre täglichen Aufgaben: - **Auspacken** der zurückgesendeten Waren - **Qualitätskontrolle** - **Einscannen** der Ware - **Verpacken** und **Sortieren** der Waren Das bringen Sie mit: - Bereitschaft zum 2-Schichtsystem - Systematisches Abarbeiten - hohe Laufbereitschaft / Arbeiten im Stehen Erkennen Sie sich wieder? Dann freuen wir uns auf Ihre Bewerbung! Wir nehmen Ihre Bewerbungsunterlagen gerne über unser Online-Formular, per E-Mail oder postalisch entgegen. Alternativ freuen wir uns auch über Ihren Anruf unter +49 7821 95429-11. Selbstverständlich freuen wir uns auch über Ihren Besuch in unserer Tempton-Niederlassung: Tempton Personaldienstleistungen GmbH, Schlosserstr. 4, 77933 Lahr, +49 7821 954290",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": true,
-   "who": "mykyta",
-   "km": 26.1,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Urteilsplatz",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Urteilsplatz",
-        "dep": "07:27",
-        "arr": "07:36",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Urteilsplatz",
-        "to": "работа",
-        "dep": "07:36",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_14751-417A24427-S",
    "src": "Jobbörse",
    "title": "Kommissionierer (m/w/d)",
@@ -95373,112 +96219,6 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-KQOVJY49K74181WX-S"
-   ],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10001-1003878637-S",
-   "src": "Jobbörse",
-   "title": "Lagermitarbeiter (m/w/d) in Vollzeit",
-   "firma": "Viola Direkt GmbH",
-   "ort": "Achern",
-   "street": "Oberkirchstraße 31",
-   "lat": 48.614859,
-   "lon": 8.0795475,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003878637-S",
-   "posted": "2026-10-19",
-   "desc": "### Zur Verstärkung unseres Teams suchen wir ab sofort einen Lagermitarbeiter (m/w/d) in Vollzeit Wir sind ein international tätiges Handelsunternehmen mit Schwerpunkt auf Elektroinstallation und Verbindungstechnik. Als starke Partner im Großhandel sowie im Online-Endkundengeschäft stehen wir für hochwertige, zuverlässige Produkte und erstklassigen Service – sowohl für professionelle Anwender als auch für private Kunden. Als modernes und wachstumsorientierte Unternehmen, stehen Zuverlässigkeit und höchste Qualität im Mittelpunkt. Wir legen großen Wert auf ein respektvolles Miteinander, kurze Entscheidungswege und eine offene Kommunikation. Teamarbeit, Eigenverantwortung und kontinuierliche Weiterentwicklung sind feste Bestandteile unserer Unternehmenskultur. Als Arbeitgeber bieten wir ein stabiles Arbeitsumfeld, langfristige Perspektiven und die Möglichkeit, aktiv an der Weiterentwicklung unseres Unternehmens mitzuwirken. Bei uns treffen Professionalität und Menschlichkeit aufeinander – wir arbeiten engagiert, lösungsorientiert und mit Freude an dem, was wir tun. ### Ihre Aufgaben: • Kommissionierung und Verpackung von Waren • Anmeldung und Abwicklung von Versandaufträgen am PC • Warenannahme und Wareneingangskontrolle • Einlagerung und Bestandskontrolle • Vorbereitung von Sendungen für den Versand • Allgemeine Lager- und Logistiktätigkeiten ### Ihr Profil: • Grundlegende PC-Kenntnisse (z.B. zur Versandabwicklung) • Sorgfältige und zuverlässige Arbeitsweise • Teamfähigkeit und Einsatzbereitschaft ### Wir bieten: • Einen sicheren Arbeitsplatz in einem wachsenden, international tätigen Unternehmen • Abwechslungsreiche Tätigkeit mit klaren Verantwortungsbereichen • Eigenverantwortliches Arbeiten • Kurze Entscheidungswege und flache Hierarchien • Kollegiales, familiäres Arbeitsumfeld • Leistungsgerechte Vergütung • Tagschicht (Mo. - Fr.) • Firmenevents",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 9.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 32,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 7,
-      "end_stop": "Oberachern Kirche/Löwen",
-      "dep": "06:25",
-      "arr": "06:57",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Oberachern Kirche/Löwen",
-        "dep": "06:33",
-        "arr": "06:50",
-        "wait": null,
-        "min": 17
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oberachern Kirche/Löwen",
-        "to": "работа",
-        "dep": "06:50",
-        "arr": "06:57",
-        "min": 7
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 32
-     },
-     {
-      "kind": "велосипед",
-      "min": 46,
-      "changes": 0,
-      "km": 11.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 46
-       }
-      ],
-      "risky": false,
-      "score": 72
-     }
-    ],
-    "best": "транспорт",
-    "min": 32,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S"
    ],
    "person": "mykyta"
   },
@@ -123205,7 +123945,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043"
    ],
    "person": "mykyta"
   },
@@ -133598,7 +134339,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043"
    ],
    "person": "Марина"
   },
@@ -165031,178 +165773,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10001-1003766900-S",
-   "src": "Jobbörse",
-   "title": "Lagerhelfer (Retoure) ab 17,28€ / Std.",
-   "firma": "Tempton Personaldienstleistungen GmbH",
-   "ort": "Lahr",
-   "street": "Schlosserstr. 4",
-   "lat": 48.340395,
-   "lon": 7.87374,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003766900-S",
-   "posted": "2026-09-25",
-   "desc": "Wir suchen ab sofort motivierte Unterstützung als Lagerhelfer - Kommissionierer (m/w/d) ab 17,-€ / Std. in Vollzeit und Festanstellung in Lahr. Wenn Sie flexibel sind, gerne Verantwortung übernehmen und in einem abwechslungsreichen Umfeld arbeiten möchten, freuen wir uns auf Ihre Bewerbung. ### Diese Vorteile erwarten Sie bei Tempton - **unbefristetes** Arbeitsverhältnis - **übertarifliche** Bezahlung - **tarifliche Zuschläge** für Überstunden, Nachtschicht, Sonn- und Feiertagsarbeit - bis zu **30 Tage Urlaub** (je nach Betriebszugehörigkeit) - **Urlaubs**- und **Weihnachtsgeld** - Zuschüsse zur **betrieblichen Altersvorsorge** - attraktive **Mitarbeiterrabatte bis zu 85 %** auf namhafte Produkte - volle **Lohnauszahlung zum 15. Bankarbeitstag** des Monats mit der Option auf **feste Abschlagszahlungen** zum 01. des Monats - kostenfreie **arbeitsmedizinische Vorsorgeuntersuchung** - kostenfreie Stellung von **Arbeitsschutzkleidung** Ihre täglichen Aufgaben: - **Auspacken** der zurückgesendeten Waren - **Qualitätskontrolle** - **Einscannen** der Ware - **Verpacken** und **Sortieren** der Waren Das bringen Sie mit: - Bereitschaft zum 2-Schichtsystem - Systematisches Abarbeiten - hohe Laufbereitschaft / Arbeiten im Stehen Erkennen Sie sich wieder? Dann freuen wir uns auf Ihre Bewerbung! Wir nehmen Ihre Bewerbungsunterlagen gerne über unser Online-Formular, per E-Mail oder postalisch entgegen. Alternativ freuen wir uns auch über Ihren Anruf unter +49 7821 95429-11. Selbstverständlich freuen wir uns auch über Ihren Besuch in unserer Tempton-Niederlassung: Tempton Personaldienstleistungen GmbH, Schlosserstr. 4, 77933 Lahr, +49 7821 954290",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": true,
-   "who": "marina",
-   "km": 26.1,
-   "de": "?",
-   "de_txt": "",
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Urteilsplatz",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Urteilsplatz",
-        "dep": "07:27",
-        "arr": "07:36",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Urteilsplatz",
-        "to": "работа",
-        "dep": "07:36",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_14751-417A24427-S",
    "src": "Jobbörse",
    "title": "Kommissionierer (m/w/d)",
@@ -168492,112 +169062,6 @@
    },
    "status": "open",
    "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_10001-1003878637-S",
-   "src": "Jobbörse",
-   "title": "Lagermitarbeiter (m/w/d) in Vollzeit",
-   "firma": "Viola Direkt GmbH",
-   "ort": "Achern",
-   "street": "Oberkirchstraße 31",
-   "lat": 48.614859,
-   "lon": 8.0795475,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003878637-S",
-   "posted": "2026-10-19",
-   "desc": "### Zur Verstärkung unseres Teams suchen wir ab sofort einen Lagermitarbeiter (m/w/d) in Vollzeit Wir sind ein international tätiges Handelsunternehmen mit Schwerpunkt auf Elektroinstallation und Verbindungstechnik. Als starke Partner im Großhandel sowie im Online-Endkundengeschäft stehen wir für hochwertige, zuverlässige Produkte und erstklassigen Service – sowohl für professionelle Anwender als auch für private Kunden. Als modernes und wachstumsorientierte Unternehmen, stehen Zuverlässigkeit und höchste Qualität im Mittelpunkt. Wir legen großen Wert auf ein respektvolles Miteinander, kurze Entscheidungswege und eine offene Kommunikation. Teamarbeit, Eigenverantwortung und kontinuierliche Weiterentwicklung sind feste Bestandteile unserer Unternehmenskultur. Als Arbeitgeber bieten wir ein stabiles Arbeitsumfeld, langfristige Perspektiven und die Möglichkeit, aktiv an der Weiterentwicklung unseres Unternehmens mitzuwirken. Bei uns treffen Professionalität und Menschlichkeit aufeinander – wir arbeiten engagiert, lösungsorientiert und mit Freude an dem, was wir tun. ### Ihre Aufgaben: • Kommissionierung und Verpackung von Waren • Anmeldung und Abwicklung von Versandaufträgen am PC • Warenannahme und Wareneingangskontrolle • Einlagerung und Bestandskontrolle • Vorbereitung von Sendungen für den Versand • Allgemeine Lager- und Logistiktätigkeiten ### Ihr Profil: • Grundlegende PC-Kenntnisse (z.B. zur Versandabwicklung) • Sorgfältige und zuverlässige Arbeitsweise • Teamfähigkeit und Einsatzbereitschaft ### Wir bieten: • Einen sicheren Arbeitsplatz in einem wachsenden, international tätigen Unternehmen • Abwechslungsreiche Tätigkeit mit klaren Verantwortungsbereichen • Eigenverantwortliches Arbeiten • Kurze Entscheidungswege und flache Hierarchien • Kollegiales, familiäres Arbeitsumfeld • Leistungsgerechte Vergütung • Tagschicht (Mo. - Fr.) • Firmenevents",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 9.2,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 32,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 7,
-      "end_stop": "Oberachern Kirche/Löwen",
-      "dep": "06:25",
-      "arr": "06:57",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Oberachern Kirche/Löwen",
-        "dep": "06:33",
-        "arr": "06:50",
-        "wait": null,
-        "min": 17
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oberachern Kirche/Löwen",
-        "to": "работа",
-        "dep": "06:50",
-        "arr": "06:57",
-        "min": 7
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 32
-     },
-     {
-      "kind": "велосипед",
-      "min": 46,
-      "changes": 0,
-      "km": 11.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 46
-       }
-      ],
-      "risky": false,
-      "score": 72
-     }
-    ],
-    "best": "транспорт",
-    "min": 32,
-    "changes": 0
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004085736-S"
-   ],
    "person": "Марина"
   },
   {
