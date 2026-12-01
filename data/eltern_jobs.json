@@ -1,9 +1,1150 @@
 {
- "generated": "2026-12-01T10:09",
+ "generated": "2026-12-01T11:18",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1143,
+ "count": 1147,
  "items": [
+  {
+   "id": "marina:ka_3587402897",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter Montage / Wareneingang (m/w/d) (29168860)",
+   "firma": "hokify GmbH",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-montage-wareneingang-m-w-d-29168860-/3587402897-247-9037",
+   "posted": "2026-12-01",
+   "posted_time": "10:18",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/ouZrIIG ⬅️ - - - - - - - - ️ EINLEITUNG Produktionsmitarbeiter Montage / Wareneingang (m/w/d) Standort: Willstätt-Sand Werden Sie Teil unseres Teams! Die MARECHAL GmbH mit Sitz in Willstätt-Sand ist Hersteller von elektrischen Industriesteckvorrichtungen und gehört zur internationalen MARECHAL ELECTRIC GROUP. Seit über 50 Jahren entwickeln und vertreiben wir innovative Lösungen für die industrielle Stromversorgung in Deutschland, Österreich, der Schweiz sowie in Osteuropa. Zur Verstärkung unseres Produktionsteams an unserem Standort in Willstätt-Sand suchen wir zum nächstmöglichen Zeitpunkt einen engagierten Produktionsmitarbeiter Montage / Wareneingang (m/w/d). ---------------------------------------- AUFGABEN * Montage von Baugruppen und Komponenten nach Arbeitsanweisung * Durchführung von Wareneingangskontrollen * Erfassung und Buchung von Wareneingängen im ERP-System * Kontrolle der Lieferdokumente und Waren auf Vollständigkeit * Unterstützung bei Lager- und Produktions­prozessen * Mitarbeit bei der Optimierung interner Abläufe * Sicherstellung von Ordnung und Sauberkeit im Arbeitsbereich ---------------------------------------- PROFIL * Berufserfahrung in der Montage, Produktion oder im Wareneingang von Vorteil * Technisches Verständnis und handwerkliches Geschick * Sorgfältige, zuverlässige und strukturierte Arbeitsweise * Erfahrung im Umgang mit ERP-Systemen sowie den MS-Office-Anwendungen * Teamfähigkeit, Flexibilität und Belastbarkeit * Gute Deutschkenntnisse in Wort und Schrift ---------------------------------------- WIR BIETEN * Unbefristeter Arbeitsplatz in einem international erfolgreichen Unternehmen * Attraktive und leistungsgerechte Vergütung * 30 Urlaubstage pro Jahr * Kostenfreie Getränke und Mittagessen * Gründliche Einarbeitung und abwechslungsreiche Tätigkeit * Kurze Entscheidungswege und angenehmes Betriebsklima * Kollegiales Team mit gegenseitiger Unterstützung * Langfristige Entwicklungsmöglichkeiten ---------------------------------------- Bitte hier bewerben ➡️ -> https://hy.hokify.de/ouZrIIG",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587393000",
+   "src": "Kleinanzeigen",
+   "title": "Zusteller m/w/d - Minijob, Teilzeitjob in Seelbach",
+   "firma": "Zustellerkom",
+   "ort": "Seelbach",
+   "plz": "77960",
+   "street": "",
+   "lat": 48.3049855,
+   "lon": 7.9427212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-minijob-teilzeitjob-in-seelbach/3587393000-107-8037",
+   "posted": "2026-12-01",
+   "posted_time": "10:06",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Seelbach. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 27.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 14,
+      "walk_end": 3,
+      "end_stop": "Seelbach Dautenstein",
+      "dep": "06:59",
+      "arr": "08:39",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE7",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:40",
+        "arr": "07:51",
+        "wait": 14,
+        "min": 11
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Seelbach Dautenstein",
+        "dep": "08:06",
+        "arr": "08:37",
+        "wait": 15,
+        "min": 31
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Seelbach Dautenstein",
+        "to": "работа",
+        "dep": "08:37",
+        "arr": "08:39",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 3,
+      "end_stop": "Seelbach Dautenstein",
+      "dep": "05:21",
+      "arr": "06:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB27",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "05:52",
+        "arr": "06:03",
+        "wait": 4,
+        "min": 11
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Seelbach Dautenstein",
+        "dep": "06:19",
+        "arr": "06:48",
+        "wait": 16,
+        "min": 29
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Seelbach Dautenstein",
+        "to": "работа",
+        "dep": "06:48",
+        "arr": "06:50",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 180,
+      "changes": 0,
+      "km": 44.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 180
+       }
+      ],
+      "risky": false,
+      "score": 340
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 340,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 314,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "19:36",
+      "arr": "01:16",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "19:36",
+        "arr": "19:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "19:47",
+        "arr": "20:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "20:03",
+        "arr": "01:16",
+        "min": 314
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 340
+     }
+    ],
+    "best": "транспорт",
+    "min": 100,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3587402897",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter Montage / Wareneingang (m/w/d) (29168860)",
+   "firma": "hokify GmbH",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-montage-wareneingang-m-w-d-29168860-/3587402897-247-9037",
+   "posted": "2026-12-01",
+   "posted_time": "10:18",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/ouZrIIG ⬅️ - - - - - - - - ️ EINLEITUNG Produktionsmitarbeiter Montage / Wareneingang (m/w/d) Standort: Willstätt-Sand Werden Sie Teil unseres Teams! Die MARECHAL GmbH mit Sitz in Willstätt-Sand ist Hersteller von elektrischen Industriesteckvorrichtungen und gehört zur internationalen MARECHAL ELECTRIC GROUP. Seit über 50 Jahren entwickeln und vertreiben wir innovative Lösungen für die industrielle Stromversorgung in Deutschland, Österreich, der Schweiz sowie in Osteuropa. Zur Verstärkung unseres Produktionsteams an unserem Standort in Willstätt-Sand suchen wir zum nächstmöglichen Zeitpunkt einen engagierten Produktionsmitarbeiter Montage / Wareneingang (m/w/d). ---------------------------------------- AUFGABEN * Montage von Baugruppen und Komponenten nach Arbeitsanweisung * Durchführung von Wareneingangskontrollen * Erfassung und Buchung von Wareneingängen im ERP-System * Kontrolle der Lieferdokumente und Waren auf Vollständigkeit * Unterstützung bei Lager- und Produktions­prozessen * Mitarbeit bei der Optimierung interner Abläufe * Sicherstellung von Ordnung und Sauberkeit im Arbeitsbereich ---------------------------------------- PROFIL * Berufserfahrung in der Montage, Produktion oder im Wareneingang von Vorteil * Technisches Verständnis und handwerkliches Geschick * Sorgfältige, zuverlässige und strukturierte Arbeitsweise * Erfahrung im Umgang mit ERP-Systemen sowie den MS-Office-Anwendungen * Teamfähigkeit, Flexibilität und Belastbarkeit * Gute Deutschkenntnisse in Wort und Schrift ---------------------------------------- WIR BIETEN * Unbefristeter Arbeitsplatz in einem international erfolgreichen Unternehmen * Attraktive und leistungsgerechte Vergütung * 30 Urlaubstage pro Jahr * Kostenfreie Getränke und Mittagessen * Gründliche Einarbeitung und abwechslungsreiche Tätigkeit * Kurze Entscheidungswege und angenehmes Betriebsklima * Kollegiales Team mit gegenseitiger Unterstützung * Langfristige Entwicklungsmöglichkeiten ---------------------------------------- Bitte hier bewerben ➡️ -> https://hy.hokify.de/ouZrIIG",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 13.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3501615913",
+   "src": "Kleinanzeigen",
+   "title": "Nachrichtenblattzusteller (m/w/d) in Willstätt",
+   "firma": "Mittelbadische Presse Zustellservice GmbH & Co. KG",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nachrichtenblattzusteller-m-w-d-in-willstaett/3501615913-107-9037",
+   "posted": "2026-12-01",
+   "posted_time": "11:06",
+   "desc": "Wir, die Mittelbadische Presse Zustellservice GmbH & Co. KG, suchen engagierte und zuverlässige Zusteller (m/w/d) für unser wöchentlich erscheinendes Amtsblatt. Wenn Du gerne an der frischen Luft arbeitest und Teil eines wichtigen Informationsdienstes in Deiner Gemeinde sein möchtest, dann bist du bei uns genau richtig! Deine Aufgaben: - Verteilung des Amtsblattes an die Haushalte im zugewiesenen Zustellgebiet - Sicherstellung einer pünktlichen und korrekten Zustellung Dein Profil: - Zuverlässigkeit und Pünktlichkeit - Gute Ortskenntnisse oder die Bereitschaft, diese zu erwerben - Körperliche Fitness und Freude an Bewegung - Freundliches und serviceorientiertes Auftreten - Mindestalter von 14 Jahren Wir bieten Dir: - Flexible Arbeitszeiten: Du kannst Deine Zustelltouren selbstständig planen und in Deinen Alltag integrieren. - Attraktive Vergütung: Faire Bezahlung pro zugestelltem Exemplar - Gesundheit und Fitness: Die Tätigkeit an der frischen Luft fördert Deine körperliche Gesundheit und sorgt für regelmäßige Bewegung. - Unabhängigkeit: Arbeite eigenverantwortlich und genieße die Freiheit, Deine Aufgaben selbstständig zu erledigen. - Einbindung in die Gemeinde: Du leistest einen wichtigen Beitrag zur Information und Vernetzung der Bürger in Deiner Region. Interessiert? Dein Weg zu uns: Bewerbungen über: - www.zusteller-ortenau.de/jetzt-bewerben/ - direkt per E-Mail an logistik-jobATreiff.de - schreib uns per WhatsApp an 0172/7412118 Anschreiben, Lebenslauf oder Zeugnis sind nicht nötig. Wir melden uns schnellstmöglich auf dem gewählten Kontaktweg zurück. Bewerben Dich einfach und schnell! Wir freuen uns auf Dich! Dein Team der Mittelbadischen Presse Zustellservice GmbH & Co. KG",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 13.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3501615445",
+   "src": "Kleinanzeigen",
+   "title": "Nachrichtenblattzusteller (m/w/d) in Marlen",
+   "firma": "Mittelbadische Presse Zustellservice GmbH & Co. KG",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nachrichtenblattzusteller-m-w-d-in-marlen/3501615445-107-8088",
+   "posted": "2026-12-01",
+   "posted_time": "11:06",
+   "desc": "Wir, die Mittelbadische Presse Zustellservice GmbH & Co. KG, suchen engagierte und zuverlässige Zusteller (m/w/d) für unser wöchentlich erscheinendes Amtsblatt. Wenn Du gerne an der frischen Luft arbeitest und Teil eines wichtigen Informationsdienstes in Deiner Gemeinde sein möchtest, dann bist du bei uns genau richtig! Deine Aufgaben: - Verteilung des Amtsblattes an die Haushalte im zugewiesenen Zustellgebiet - Sicherstellung einer pünktlichen und korrekten Zustellung Dein Profil: - Zuverlässigkeit und Pünktlichkeit - Gute Ortskenntnisse oder die Bereitschaft, diese zu erwerben - Körperliche Fitness und Freude an Bewegung - Freundliches und serviceorientiertes Auftreten - Mindestalter von 14 Jahren Wir bieten Dir: - Flexible Arbeitszeiten: Du kannst Deine Zustelltouren selbstständig planen und in Deinen Alltag integrieren. - Attraktive Vergütung: Faire Bezahlung pro zugestelltem Exemplar - Gesundheit und Fitness: Die Tätigkeit an der frischen Luft fördert Deine körperliche Gesundheit und sorgt für regelmäßige Bewegung. - Unabhängigkeit: Arbeite eigenverantwortlich und genieße die Freiheit, Deine Aufgaben selbstständig zu erledigen. - Einbindung in die Gemeinde: Du leistest einen wichtigen Beitrag zur Information und Vernetzung der Bürger in Deiner Region. Interessiert? Dein Weg zu uns: Bewerbungen über: - www.zusteller-ortenau.de/jetzt-bewerben/ - direkt per E-Mail an logistik-jobATreiff.de - schreib uns per WhatsApp an 0172/7412118 Anschreiben, Lebenslauf oder Zeugnis sind nicht nötig. Wir melden uns schnellstmöglich auf dem gewählten Kontaktweg zurück. Bewerben Dich einfach und schnell! Wir freuen uns auf Dich! Dein Team der Mittelbadischen Presse Zustellservice GmbH & Co. KG",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587393000",
+   "src": "Kleinanzeigen",
+   "title": "Zusteller m/w/d - Minijob, Teilzeitjob in Seelbach",
+   "firma": "Zustellerkom",
+   "ort": "Seelbach",
+   "plz": "77960",
+   "street": "",
+   "lat": 48.3049855,
+   "lon": 7.9427212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-minijob-teilzeitjob-in-seelbach/3587393000-107-8037",
+   "posted": "2026-12-01",
+   "posted_time": "10:06",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Seelbach. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 27.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T10:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 14,
+      "walk_end": 3,
+      "end_stop": "Seelbach Dautenstein",
+      "dep": "06:59",
+      "arr": "08:39",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE7",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:40",
+        "arr": "07:51",
+        "wait": 14,
+        "min": 11
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Seelbach Dautenstein",
+        "dep": "08:06",
+        "arr": "08:37",
+        "wait": 15,
+        "min": 31
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Seelbach Dautenstein",
+        "to": "работа",
+        "dep": "08:37",
+        "arr": "08:39",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 3,
+      "end_stop": "Seelbach Dautenstein",
+      "dep": "05:21",
+      "arr": "06:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB27",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "05:52",
+        "arr": "06:03",
+        "wait": 4,
+        "min": 11
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Seelbach Dautenstein",
+        "dep": "06:19",
+        "arr": "06:48",
+        "wait": 16,
+        "min": 29
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Seelbach Dautenstein",
+        "to": "работа",
+        "dep": "06:48",
+        "arr": "06:50",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 180,
+      "changes": 0,
+      "km": 44.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 180
+       }
+      ],
+      "risky": false,
+      "score": 340
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 340,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 314,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "19:36",
+      "arr": "01:16",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "19:36",
+        "arr": "19:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "19:47",
+        "arr": "20:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "20:03",
+        "arr": "01:16",
+        "min": 314
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 340
+     }
+    ],
+    "best": "транспорт",
+    "min": 100,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_14751-417A26632-S",
    "src": "Jobbörse",
@@ -108161,189 +109302,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_10001-1003496841-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Produktion (m/w/d) - Berufsbekleidung",
-   "firma": "MEWA Textil-Service SE & Co. Deutschland OHG",
-   "ort": "Meißenheim",
-   "street": "Hermann-Gebauer-Str. 5",
-   "lat": 48.383406,
-   "lon": 7.814115,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003496841-S",
-   "posted": "2026-08-05",
-   "desc": "# Wir sind Mewa Seit 1908 steht Mewa als familiengeführtes Unternehmen für nachhaltige Textillösungen im Rundum-Service. Mit über 6.000 Mitarbeitenden an 53 Standorten in Europa versorgen wir unsere Kunden mit Berufs- und Schutzkleidung, Putztüchern und weiteren Betriebstextilien. Unser kontinuierliches Wachstum aus eigener Kraft, starke Werte und innovative Lösungen machen uns zu einem sicheren und zukunftsorientierten Arbeitgeber – verantwortungsvoll gegenüber Menschen und Umwelt. ## Zur Unterstützung unseres Teams suchen wir zum nächstmöglichen einen # Mitarbeiter Produktion (m/w/d) - Berufsbekleidung ### Herausforderungen für Mitmacher - MEWA vermietet neben verschiedenen Textilien auch Berufsbekleidung an Unternehmen und holt sie nach dem Gebrauch zur Reinigung in unserem Textilbetrieb wieder ab. - Dort packen Sie mit an: vor und nach dem Waschen, in der Tourenbereitstellung, in der Qualitätskontrolle oder beim Versand. ### Das Besondere an Ihnen - Sie erledigen selbstständig und sorgfältig alle Aufgaben. - Eine besondere Ausbildung ist nicht notwendig. Hauptsache Sie sind körperlich belastbar, sehr engagiert und zuverlässig. - Sie haben schon am Computer gearbeitet und freuen sich auf die Arbeit im Team? Dann los. ### Mewa Benefits im Überblick - **Familienunternehmen**: Auf Dauer angelegter, sicherer Arbeitsplatz - **Karrierechancen**:** **Intensive Einarbeitung und Weiterentwicklung - **Zusatzleistungen**: Zuschuss zu vermögenswirksamen Leistungen - **Mitarbeiter­rabatte**: Ein breites Angebot an Vergünstigungen - **Weiterbildungen**: Großes Angebot an internen Schulungen",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 25.6,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 93,
-      "changes": 3,
-      "min_wait": 4,
-      "walk_end": 6,
-      "end_stop": "Kürzell Hauptstraße",
-      "dep": "05:21",
-      "arr": "06:54",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB27",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "05:52",
-        "arr": "06:03",
-        "wait": 4,
-        "min": 11
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "106",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Linde",
-        "dep": "06:19",
-        "arr": "06:22",
-        "wait": 16,
-        "min": 3
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "109",
-        "from": "Lahr Linde",
-        "to": "Kürzell Hauptstraße",
-        "dep": "06:28",
-        "arr": "06:49",
-        "wait": 6,
-        "min": 21
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kürzell Hauptstraße",
-        "to": "работа",
-        "dep": "06:49",
-        "arr": "06:54",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 114
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 257,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 231,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:50",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:50",
-        "min": 231
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 257
-     },
-     {
-      "kind": "велосипед",
-      "min": 144,
-      "changes": 0,
-      "km": 35.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 144
-       }
-      ],
-      "risky": false,
-      "score": 268
-     }
-    ],
-    "best": "транспорт",
-    "min": 93,
-    "changes": 3
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1002997776-S",
    "src": "Jobbörse",
    "title": "Mitarbeiter Produktion (m/w/d)",
@@ -154995,189 +155953,6 @@
    "prof_txt": "",
    "help": "",
    "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_10001-1003496841-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Produktion (m/w/d) - Berufsbekleidung",
-   "firma": "MEWA Textil-Service SE & Co. Deutschland OHG",
-   "ort": "Meißenheim",
-   "street": "Hermann-Gebauer-Str. 5",
-   "lat": 48.383406,
-   "lon": 7.814115,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003496841-S",
-   "posted": "2026-08-05",
-   "desc": "# Wir sind Mewa Seit 1908 steht Mewa als familiengeführtes Unternehmen für nachhaltige Textillösungen im Rundum-Service. Mit über 6.000 Mitarbeitenden an 53 Standorten in Europa versorgen wir unsere Kunden mit Berufs- und Schutzkleidung, Putztüchern und weiteren Betriebstextilien. Unser kontinuierliches Wachstum aus eigener Kraft, starke Werte und innovative Lösungen machen uns zu einem sicheren und zukunftsorientierten Arbeitgeber – verantwortungsvoll gegenüber Menschen und Umwelt. ## Zur Unterstützung unseres Teams suchen wir zum nächstmöglichen einen # Mitarbeiter Produktion (m/w/d) - Berufsbekleidung ### Herausforderungen für Mitmacher - MEWA vermietet neben verschiedenen Textilien auch Berufsbekleidung an Unternehmen und holt sie nach dem Gebrauch zur Reinigung in unserem Textilbetrieb wieder ab. - Dort packen Sie mit an: vor und nach dem Waschen, in der Tourenbereitstellung, in der Qualitätskontrolle oder beim Versand. ### Das Besondere an Ihnen - Sie erledigen selbstständig und sorgfältig alle Aufgaben. - Eine besondere Ausbildung ist nicht notwendig. Hauptsache Sie sind körperlich belastbar, sehr engagiert und zuverlässig. - Sie haben schon am Computer gearbeitet und freuen sich auf die Arbeit im Team? Dann los. ### Mewa Benefits im Überblick - **Familienunternehmen**: Auf Dauer angelegter, sicherer Arbeitsplatz - **Karrierechancen**:** **Intensive Einarbeitung und Weiterentwicklung - **Zusatzleistungen**: Zuschuss zu vermögenswirksamen Leistungen - **Mitarbeiter­rabatte**: Ein breites Angebot an Vergünstigungen - **Weiterbildungen**: Großes Angebot an internen Schulungen",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 25.6,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 93,
-      "changes": 3,
-      "min_wait": 4,
-      "walk_end": 6,
-      "end_stop": "Kürzell Hauptstraße",
-      "dep": "05:21",
-      "arr": "06:54",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB27",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "05:52",
-        "arr": "06:03",
-        "wait": 4,
-        "min": 11
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "106",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Linde",
-        "dep": "06:19",
-        "arr": "06:22",
-        "wait": 16,
-        "min": 3
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "109",
-        "from": "Lahr Linde",
-        "to": "Kürzell Hauptstraße",
-        "dep": "06:28",
-        "arr": "06:49",
-        "wait": 6,
-        "min": 21
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kürzell Hauptstraße",
-        "to": "работа",
-        "dep": "06:49",
-        "arr": "06:54",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 114
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 257,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 231,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:50",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:50",
-        "min": 231
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 257
-     },
-     {
-      "kind": "велосипед",
-      "min": 144,
-      "changes": 0,
-      "km": 35.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 144
-       }
-      ],
-      "risky": false,
-      "score": 268
-     }
-    ],
-    "best": "транспорт",
-    "min": 93,
-    "changes": 3
-   },
    "status": "open",
    "also_urls": [],
    "person": "Марина"
