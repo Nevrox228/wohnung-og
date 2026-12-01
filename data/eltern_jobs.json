@@ -1,9 +1,2927 @@
 {
- "generated": "2026-12-01T15:20",
+ "generated": "2026-12-01T18:22",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1162,
+ "count": 1178,
  "items": [
+  {
+   "id": "marina:ba_10001-1004096169-S",
+   "src": "Jobbörse",
+   "title": "Werkzeugmacher (m/w/d) für unsere Werkzeugmontage",
+   "firma": "GMT Gummi-Metall-Technik GmbH",
+   "ort": "Bühl",
+   "street": "Liechtersmatten 5",
+   "lat": 48.7104684,
+   "lon": 8.1190769,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096169-S",
+   "posted": "2026-12-01",
+   "desc": "## Wer wir sind: Die GMT-Gruppe ist ein weltweit expandierendes Familienunternehmen mit ca. 1.100 Mitarbeitenden. Wir gehören zu den führenden Herstellern von Komponenten und Systemen der Schwingungstechnik für Anlagen- und Maschinenbau, Schienen-/ Nutzfahrzeugen, Schiffsbau und vielen weiteren Anwendungsgebieten. Wir bieten maßgefertigte Speziallösungen und suchen engagierte Unterstützung um unseren Expansionskurs mit fachlichem Wissen und Interesse an neuen Herausforderungen zu verstärken. Wir suchen einen: # Werkzeugmacher (m/w/d) für unsere Werkzeugmontage ## Ihre Aufgaben: - Verantwortung für die Werkzeugmontage unserer Neuwerkzeuge – von der Vorbereitung über den Zusammenbau bis hin zur Auslieferung - Durchführung von Reparaturen an defekten Werkzeugen, einschließlich der Zerlegung, Reinigung, Reparatur und erneuter Montage - Dokumentation und Kontrolle des jeweiligen Fertigungsverlaufs sowie der Werkzeugentnahme im EDV-System - Ihre abwechselnde Tätigkeit umfasst u. a. Tätigkeiten aus den Bereichen Sägen von Rund-/Flachmaterial auf Basis der Werkzeugstücklisten als auch vorbereitende Aufgaben des Härteprozesses - gemeinsame Verantwortung im Team für die Reinigung und Wartung der Werkzeugmaschinen ## Ihre Qualifikationen: - erfolgreich abgeschlossene Ausbildung als Werkzeugmacher (m/w/d), Industriemechaniker (m/w/d) oder eine vergleichbare Qualifikation - Erfahrung im Umgang mit Werkzeugen für die Elastomerverarbeitung ist wünschenswert - sorgfältige und genaue Arbeitsweise - Freude an der Arbeit in einem offenen und kommunikativen Team ## Wir stärken unsere Mitarbeitenden und zeigen das auch – unsere Benefits für Sie: - eine sichere, abwechslungsreiche und interessante Tätigkeit in einem international agierenden Familienunternehmen mit starker Verbundenheit zur Heimatregion Bühl - flexible Arbeitszeiten und ein Überstundenkonto sorgen für eine ausgewogene Work-Life-Balance, zusätzlich erhalten Sie 30 Urlaubstage - betriebliche Altersvorsorge zur Absicherung Ihrer Zukunft - unsere Benefits: attraktive Mitarbeiterrabatte bei örtlichen Firmen, Fahrrad-Leasing (JobRad), Aktionen im Rahmen des betrieblichen Gesundheitsmanagements sowie weitere Vorteile wie Massagen, Obst-/Gemüsekorb, Getränke und vieles mehr Auf Ihre Bewerbung freuen wir uns. Bitte nutzen Sie dafür unser Bewerbungsportal und senden Ihre aussagekräftigen Bewerbungsunterlagen mit Angabe des frühestmöglichen Eintrittstermins und Ihrer Gehaltsvorstellung.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 20.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "erfolgreich abgeschlossene Ausbildung als Werkzeugmacher (m/w/d), Industriemechaniker (m/w/d) ode",
+   "prof": true,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 72,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 28,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:44",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:44",
+        "min": 28
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 75
+     },
+     {
+      "kind": "как в приложении",
+      "min": 79,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 8,
+      "end_stop": "Vimbuch TÜV",
+      "dep": "06:32",
+      "arr": "07:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "272",
+        "from": "Bühl (Baden)",
+        "to": "Vimbuch TÜV",
+        "dep": "07:24",
+        "arr": "07:44",
+        "wait": 7,
+        "min": 20
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Vimbuch TÜV",
+        "to": "работа",
+        "dep": "07:44",
+        "arr": "07:52",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 85
+     },
+     {
+      "kind": "велосипед",
+      "min": 116,
+      "changes": 0,
+      "km": 28.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 116
+       }
+      ],
+      "risky": false,
+      "score": 212
+     }
+    ],
+    "best": "транспорт",
+    "min": 72,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_14751-417A27237-S",
+   "src": "Jobbörse",
+   "title": "Lagerhelfer (m/w/d)",
+   "firma": "Orizon GmbH, Niederlassung Oberrhein",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.3397352,
+   "lon": 7.8720187,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27237-S",
+   "posted": "2026-12-01",
+   "desc": "Unser Angebot: - Attraktive Vergütung ab 15,50 € pro Stunde - Vollzeitstelle mit 40 Stunden pro Woche - Unbefristete Perspektive im Bereich Lager und Logistik - Persönliche Betreuung und ein kollegiales Arbeitsumfeld Ihre zukünftige Arbeitsstelle als Lagermitarbeiter: Wir suchen zum nächstmöglichen Zeitpunkt Sie als Lagerhelfer (m/w/d) in Lahr/Schwarzwald. Ihre Aufgaben als Lagermitarbeiter: - Sie Be- und Entladen LKWs händisch - Sortieren von Reifen - Prüfung der Ladungssicherung Ihr Profil als Lagermitarbeiter: - Sie haben Erfahrung im Lagerbereich - Sie arbeiten zuverlässig und sorgfältig. - Sie sind körperlich belastbar und teamfähig. - Gute Deutschkenntnisse Ihr Partner: Die Orizon Gruppe ist mit über 50 Standorten einer der führenden Personaldienstleister in Deutschland und Teil des internationalen Konzerns BREXA Holdings Inc. Wir bieten Personallösungen von der klassischen Arbeitnehmerüberlassung bis zu spezialisierten Recruiting- und Outsourcing-Dienstleistungen. Unsere Tochtergesellschaften Orizon Global Talent GmbH, die jobs in time medical GmbH und die eightbit experts GmbH ergänzen das Portfolio mit Fokus auf EU-Recruiting, medizinischem Fachpersonal und hochqualifizierten IT-Fachkräften. Bewerbung und Rückfragen: Für Ihre Bewerbung und Rückfragen stehen wir Ihnen gerne zur Verfügung. Wir freuen uns auf Ihre Kontaktaufnahme und darauf, Sie kennenzulernen.",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "marina",
+   "km": 26.3,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Ihr Partner: Die Orizon Gruppe ist mit über 50 Standorten einer der führenden Personaldienstleister in Deutschland und Teil des internati",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587803823",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungs Kräfte",
+   "firma": "частное",
+   "ort": "Rheinau",
+   "plz": "77866",
+   "street": "",
+   "lat": 48.6567433,
+   "lon": 7.9354027,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungs-kraefte/3587803823-109-8667",
+   "posted": "2026-12-01",
+   "posted_time": "17:08",
+   "desc": "Such Reinigung Kräfte für ein Objekt in Rheinau Arbeitszeiten sind Dienstag und Freitag ab 17 oder 18 Uhr 6 Stunden in der Woche . Dann suchen wir auch für Samstag Sonntag Freitag Reinigungs Kräfte Sonntag 11 Uhr bis 13 Uhr Samstag ab 20:30 Freitag ab 22:15 je 2 Stunden pro Tag.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 98,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 18,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:04",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 101
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 13,
+      "end_stop": "Freistett Seniorenzentrum",
+      "dep": "06:32",
+      "arr": "08:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Freistett Seniorenzentrum",
+        "dep": "07:48",
+        "arr": "07:49",
+        "wait": 2,
+        "min": 1
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Seniorenzentrum",
+        "to": "работа",
+        "dep": "07:49",
+        "arr": "08:01",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 21.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 303,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 277,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "10:24",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "10:24",
+        "min": 277
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 303
+     }
+    ],
+    "best": "транспорт",
+    "min": 98,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3559288066",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d) für Maschinenbedienung (29157696)",
+   "firma": "hokify GmbH",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-fuer-maschinenbedienung-29157696-/3559288066-111-8670",
+   "posted": "2026-12-01",
+   "posted_time": "17:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/rAqGjwb ⬅️ - - - - - - - - ️ Wir suchen einen engagierten und motivierten Produktionsmitarbeiter (m/w/d) für Maschinenbedienung in 2-Schicht für unseren Kunden in Sasbach. In dieser Position sind Sie verantwortlich für die reibungslose Bedienung der Maschinen und tragen maßgeblich zur Qualität und Effizienz der Produktion bei. Aufgaben: - Bedienen der Stanz- und Biege-Maschinen - Überwachen des Produktionsprozesses - Entgraten der Kupferteile - Biegen der Teile und einpressen von Setzmuttern - Überprüfung auf Richtigkeit der Teile anhand der Zeichnung - Durchführen von Qualitätskontrollen - Warten und Pflegen der Maschinen - Dokumentation von Produktionsdaten - Zusammenarbeit mit anderen Teammitgliedern zur Optimierung der Abläufe Anforderungen: - Abgeschlossene Berufsausbildung im Bereich Metall oder vergleichbare Qualifikation - Erfahrung in der Maschinenbedienung ist wünschenswert - Technisches Verständnis und handwerkliches Geschick - Teamfähigkeit sowie selbständige Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/rAqGjwb",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Abgeschlossene Berufsausbildung im Bereich Metall oder vergleichbare Qualifikation",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3400634128",
+   "src": "Kleinanzeigen",
+   "title": "Gartenhelfer (m/w/d)",
+   "firma": "meinestelle.de",
+   "ort": "Rheinau",
+   "plz": "77866",
+   "street": "",
+   "lat": 48.6567433,
+   "lon": 7.9354027,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gartenhelfer-m-w-d-/3400634128-109-8667",
+   "posted": "2026-12-01",
+   "posted_time": "16:05",
+   "desc": "Haus & Garten Keller steht für Qualität, Zuverlässigkeit und Leidenschaft rund um die Gestaltung und Pflege von Außenanlagen. Als etabliertes Unternehmen im Bereich Garten- und Landschaftsbau bietet das Team seinen Kundinnen und Kunden ein breites Leistungsspektrum - von der individuellen Gartenplanung über die fachgerechte Umsetzung bis hin zur langfristigen Pflege. Dabei verbindet das Unternehmen handwerkliches Know-how mit einem hohen Anspruch an Ästhetik und Nachhaltigkeit. Als Arbeitgeber legt Haus & Garten Keller großen Wert auf ein respektvolles Miteinander, Teamgeist und eine wertschätzende Unternehmenskultur. Mitarbeitende profitieren von abwechslungsreichen Projekten, einem sicheren Arbeitsumfeld sowie der Möglichkeit, eigene Ideen einzubringen und sich fachlich weiterzuentwickeln. Die Zusammenarbeit ist geprägt von Offenheit, Verlässlichkeit und einem gemeinsamen Ziel: hochwertige Ergebnisse für zufriedene Kundinnen und Kunden zu schaffen. Zur Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt einen Gartenhelfer (m/w/d) in Vollzeit Das bieten wir Ihnen: Einen sicheren Arbeitsplatz in einem etablierten Unternehmen Abwechslungsreiche Projekte im privaten und gewerblichen Bereich Kollegiales Arbeitsumfeld mit flachen Hierarchien Moderne Arbeitsmittel und hochwertige Ausstattung Möglichkeiten zur fachlichen Weiterbildung Leistungsgerechte Vergütung Wertschätzende Unternehmenskultur und langfristige Perspektive Ihre Aufgaben: Unterstützung bei der Pflege und Instandhaltung von Gärten und Grünanlagen Mithilfe bei Pflanzarbeiten sowie Rasen- und Beetpflege Unterstützung bei der Neuanlage und Umgestaltung von Außenanlagen Zuarbeit bei der Bedienung und Pflege von Maschinen und Geräten Durchführung einfacher handwerklicher Tätigkeiten im Außenbereich Unterstützung bei saisonalen Arbeiten (z. B. Rückschnitt, Laubbeseitigung, Winterdienst) Zusammenarbeit im Team bei der Umsetzung von Kundenprojekten Das bringen Sie mit: Erste Erfahrung im Garten- und Landschaftsbau oder handwerklichen Bereich von Vorteil, aber nicht zwingend erforderlich Handwerkliches Geschick und Freude an körperlicher Arbeit im Freien Zuverlässige und sorgfältige Arbeitsweise Teamfähigkeit und Motivation Bereitschaft, neue Aufgaben zu erlernen Führerschein der Klasse B von Vorteil Sie möchten Teil eines engagierten Teams werden und aktiv bei der Gestaltung und Pflege von Außenanlagen mitwirken? Dann freuen wir uns auf Ihre Bewerbung!",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 98,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 18,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:04",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 101
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 13,
+      "end_stop": "Freistett Seniorenzentrum",
+      "dep": "06:32",
+      "arr": "08:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Freistett Seniorenzentrum",
+        "dep": "07:48",
+        "arr": "07:49",
+        "wait": 2,
+        "min": 1
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Seniorenzentrum",
+        "to": "работа",
+        "dep": "07:49",
+        "arr": "08:01",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 21.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 303,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 277,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "10:24",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "10:24",
+        "min": 277
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 303
+     }
+    ],
+    "best": "транспорт",
+    "min": 98,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587783368",
+   "src": "Kleinanzeigen",
+   "title": "Zusteller m/w/d - Minijob, Teilzeitjob in Sasbach",
+   "firma": "Zustellerkom",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-minijob-teilzeitjob-in-sasbach/3587783368-107-8670",
+   "posted": "2026-12-01",
+   "posted_time": "16:43",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Sasbach. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587782756",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Kappelrodeck",
+   "firma": "Zustellerkom",
+   "ort": "Kappelrodeck",
+   "plz": "77876",
+   "street": "",
+   "lat": 48.5821598,
+   "lon": 8.1140809,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-kappelrodeck/3587782756-107-8666",
+   "posted": "2026-12-01",
+   "posted_time": "16:42",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Kappelrodeck. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 6.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 35,
+      "changes": 0,
+      "km": 8.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 35
+       }
+      ],
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 26,
+      "end_stop": "Kappelrodeck Waldulmer Straße",
+      "dep": "06:21",
+      "arr": "07:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "06:21",
+        "arr": "06:28",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Kappelrodeck Waldulmer Straße",
+        "dep": "06:28",
+        "arr": "06:54",
+        "wait": null,
+        "min": 26
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelrodeck Waldulmer Straße",
+        "to": "работа",
+        "dep": "06:54",
+        "arr": "07:20",
+        "min": 26
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     }
+    ],
+    "best": "велосипед",
+    "min": 35,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587781603",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Ottersweier",
+   "firma": "Zustellerkom",
+   "ort": "Ottersweier",
+   "plz": "77833",
+   "street": "",
+   "lat": 48.679928,
+   "lon": 8.0864689,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-ottersweier/3587781603-107-8749",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Ottersweier. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 16.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 12,
+      "end_stop": "Breithurst Abzw. Breithurst",
+      "dep": "06:32",
+      "arr": "08:13",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "266",
+        "from": "Bühl (Baden)",
+        "to": "Breithurst Abzw. Breithurst",
+        "dep": "07:46",
+        "arr": "08:02",
+        "wait": 29,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Breithurst Abzw. Breithurst",
+        "to": "работа",
+        "dep": "08:02",
+        "arr": "08:13",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 93,
+      "changes": 0,
+      "km": 22.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 93
+       }
+      ],
+      "risky": false,
+      "score": 166
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587781079",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Bühl",
+   "firma": "Zustellerkom",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-buehl/3587781079-107-8746",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Bühl. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 19.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587706210",
+   "src": "Kleinanzeigen",
+   "title": "Minijob - Flyerverteiler (m/w/d)",
+   "firma": "Narev GmbH",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-flyerverteiler-m-w-d-/3587706210-107-9040",
+   "posted": "2026-12-01",
+   "posted_time": "15:27",
+   "desc": "Wir suchen ab sofort zuverlässige Verstärkung für die Verteilung unserer Flyer auf Minijob-Basis Aufgabe: Verteilen unserer Flyer nach kurzer Einweisung Arbeitszeit: flexibel und frei einteilbar, ideal auch für Schüler und Studenten Das bringst du mit: Sehr gute Deutschkenntnisse in Wort und Schrift (Einweisung und Absprachen laufen auf Deutsch) Zuverlässigkeit und Pünktlichkeit Ortskenntnis von Vorteil Interesse? Dann ruf einfach an unter 01579-2470367 Wir freuen uns auf dich!",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "нужен",
+   "de_txt": "Flyerverteiler (m/w/d) Wir suchen ab sofort zuverlässige Verstärkung für die Verteilung unserer Flyer auf Minijob-Basis Aufgabe: Verteilen unserer Flyer nach ku",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_14751-417A27237-S",
+   "src": "Jobbörse",
+   "title": "Lagerhelfer (m/w/d)",
+   "firma": "Orizon GmbH, Niederlassung Oberrhein",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.3397352,
+   "lon": 7.8720187,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27237-S",
+   "posted": "2026-12-01",
+   "desc": "Unser Angebot: - Attraktive Vergütung ab 15,50 € pro Stunde - Vollzeitstelle mit 40 Stunden pro Woche - Unbefristete Perspektive im Bereich Lager und Logistik - Persönliche Betreuung und ein kollegiales Arbeitsumfeld Ihre zukünftige Arbeitsstelle als Lagermitarbeiter: Wir suchen zum nächstmöglichen Zeitpunkt Sie als Lagerhelfer (m/w/d) in Lahr/Schwarzwald. Ihre Aufgaben als Lagermitarbeiter: - Sie Be- und Entladen LKWs händisch - Sortieren von Reifen - Prüfung der Ladungssicherung Ihr Profil als Lagermitarbeiter: - Sie haben Erfahrung im Lagerbereich - Sie arbeiten zuverlässig und sorgfältig. - Sie sind körperlich belastbar und teamfähig. - Gute Deutschkenntnisse Ihr Partner: Die Orizon Gruppe ist mit über 50 Standorten einer der führenden Personaldienstleister in Deutschland und Teil des internationalen Konzerns BREXA Holdings Inc. Wir bieten Personallösungen von der klassischen Arbeitnehmerüberlassung bis zu spezialisierten Recruiting- und Outsourcing-Dienstleistungen. Unsere Tochtergesellschaften Orizon Global Talent GmbH, die jobs in time medical GmbH und die eightbit experts GmbH ergänzen das Portfolio mit Fokus auf EU-Recruiting, medizinischem Fachpersonal und hochqualifizierten IT-Fachkräften. Bewerbung und Rückfragen: Für Ihre Bewerbung und Rückfragen stehen wir Ihnen gerne zur Verfügung. Wir freuen uns auf Ihre Kontaktaufnahme und darauf, Sie kennenzulernen.",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "mykyta",
+   "km": 26.3,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Ihr Partner: Die Orizon Gruppe ist mit über 50 Standorten einer der führenden Personaldienstleister in Deutschland und Teil des internati",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3559288066",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d) für Maschinenbedienung (29157696)",
+   "firma": "hokify GmbH",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-fuer-maschinenbedienung-29157696-/3559288066-111-8670",
+   "posted": "2026-12-01",
+   "posted_time": "17:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/rAqGjwb ⬅️ - - - - - - - - ️ Wir suchen einen engagierten und motivierten Produktionsmitarbeiter (m/w/d) für Maschinenbedienung in 2-Schicht für unseren Kunden in Sasbach. In dieser Position sind Sie verantwortlich für die reibungslose Bedienung der Maschinen und tragen maßgeblich zur Qualität und Effizienz der Produktion bei. Aufgaben: - Bedienen der Stanz- und Biege-Maschinen - Überwachen des Produktionsprozesses - Entgraten der Kupferteile - Biegen der Teile und einpressen von Setzmuttern - Überprüfung auf Richtigkeit der Teile anhand der Zeichnung - Durchführen von Qualitätskontrollen - Warten und Pflegen der Maschinen - Dokumentation von Produktionsdaten - Zusammenarbeit mit anderen Teammitgliedern zur Optimierung der Abläufe Anforderungen: - Abgeschlossene Berufsausbildung im Bereich Metall oder vergleichbare Qualifikation - Erfahrung in der Maschinenbedienung ist wünschenswert - Technisches Verständnis und handwerkliches Geschick - Teamfähigkeit sowie selbständige Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/rAqGjwb",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Abgeschlossene Berufsausbildung im Bereich Metall oder vergleichbare Qualifikation",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3400634128",
+   "src": "Kleinanzeigen",
+   "title": "Gartenhelfer (m/w/d)",
+   "firma": "meinestelle.de",
+   "ort": "Rheinau",
+   "plz": "77866",
+   "street": "",
+   "lat": 48.6567433,
+   "lon": 7.9354027,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gartenhelfer-m-w-d-/3400634128-109-8667",
+   "posted": "2026-12-01",
+   "posted_time": "16:05",
+   "desc": "Haus & Garten Keller steht für Qualität, Zuverlässigkeit und Leidenschaft rund um die Gestaltung und Pflege von Außenanlagen. Als etabliertes Unternehmen im Bereich Garten- und Landschaftsbau bietet das Team seinen Kundinnen und Kunden ein breites Leistungsspektrum - von der individuellen Gartenplanung über die fachgerechte Umsetzung bis hin zur langfristigen Pflege. Dabei verbindet das Unternehmen handwerkliches Know-how mit einem hohen Anspruch an Ästhetik und Nachhaltigkeit. Als Arbeitgeber legt Haus & Garten Keller großen Wert auf ein respektvolles Miteinander, Teamgeist und eine wertschätzende Unternehmenskultur. Mitarbeitende profitieren von abwechslungsreichen Projekten, einem sicheren Arbeitsumfeld sowie der Möglichkeit, eigene Ideen einzubringen und sich fachlich weiterzuentwickeln. Die Zusammenarbeit ist geprägt von Offenheit, Verlässlichkeit und einem gemeinsamen Ziel: hochwertige Ergebnisse für zufriedene Kundinnen und Kunden zu schaffen. Zur Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt einen Gartenhelfer (m/w/d) in Vollzeit Das bieten wir Ihnen: Einen sicheren Arbeitsplatz in einem etablierten Unternehmen Abwechslungsreiche Projekte im privaten und gewerblichen Bereich Kollegiales Arbeitsumfeld mit flachen Hierarchien Moderne Arbeitsmittel und hochwertige Ausstattung Möglichkeiten zur fachlichen Weiterbildung Leistungsgerechte Vergütung Wertschätzende Unternehmenskultur und langfristige Perspektive Ihre Aufgaben: Unterstützung bei der Pflege und Instandhaltung von Gärten und Grünanlagen Mithilfe bei Pflanzarbeiten sowie Rasen- und Beetpflege Unterstützung bei der Neuanlage und Umgestaltung von Außenanlagen Zuarbeit bei der Bedienung und Pflege von Maschinen und Geräten Durchführung einfacher handwerklicher Tätigkeiten im Außenbereich Unterstützung bei saisonalen Arbeiten (z. B. Rückschnitt, Laubbeseitigung, Winterdienst) Zusammenarbeit im Team bei der Umsetzung von Kundenprojekten Das bringen Sie mit: Erste Erfahrung im Garten- und Landschaftsbau oder handwerklichen Bereich von Vorteil, aber nicht zwingend erforderlich Handwerkliches Geschick und Freude an körperlicher Arbeit im Freien Zuverlässige und sorgfältige Arbeitsweise Teamfähigkeit und Motivation Bereitschaft, neue Aufgaben zu erlernen Führerschein der Klasse B von Vorteil Sie möchten Teil eines engagierten Teams werden und aktiv bei der Gestaltung und Pflege von Außenanlagen mitwirken? Dann freuen wir uns auf Ihre Bewerbung!",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 98,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 18,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:04",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 101
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 13,
+      "end_stop": "Freistett Seniorenzentrum",
+      "dep": "06:32",
+      "arr": "08:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Freistett Seniorenzentrum",
+        "dep": "07:48",
+        "arr": "07:49",
+        "wait": 2,
+        "min": 1
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Seniorenzentrum",
+        "to": "работа",
+        "dep": "07:49",
+        "arr": "08:01",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 21.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 303,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 277,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "10:24",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "10:24",
+        "min": 277
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 303
+     }
+    ],
+    "best": "транспорт",
+    "min": 98,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587783368",
+   "src": "Kleinanzeigen",
+   "title": "Zusteller m/w/d - Minijob, Teilzeitjob in Sasbach",
+   "firma": "Zustellerkom",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zusteller-m-w-d-minijob-teilzeitjob-in-sasbach/3587783368-107-8670",
+   "posted": "2026-12-01",
+   "posted_time": "16:43",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Sasbach. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587782756",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Kappelrodeck",
+   "firma": "Zustellerkom",
+   "ort": "Kappelrodeck",
+   "plz": "77876",
+   "street": "",
+   "lat": 48.5821598,
+   "lon": 8.1140809,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-kappelrodeck/3587782756-107-8666",
+   "posted": "2026-12-01",
+   "posted_time": "16:42",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Kappelrodeck. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 6.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 35,
+      "changes": 0,
+      "km": 8.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 35
+       }
+      ],
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 26,
+      "end_stop": "Kappelrodeck Waldulmer Straße",
+      "dep": "06:21",
+      "arr": "07:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "06:21",
+        "arr": "06:28",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Kappelrodeck Waldulmer Straße",
+        "dep": "06:28",
+        "arr": "06:54",
+        "wait": null,
+        "min": 26
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelrodeck Waldulmer Straße",
+        "to": "работа",
+        "dep": "06:54",
+        "arr": "07:20",
+        "min": 26
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     }
+    ],
+    "best": "велосипед",
+    "min": 35,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587781603",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Ottersweier",
+   "firma": "Zustellerkom",
+   "ort": "Ottersweier",
+   "plz": "77833",
+   "street": "",
+   "lat": 48.679928,
+   "lon": 8.0864689,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-ottersweier/3587781603-107-8749",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Ottersweier. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 16.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 12,
+      "end_stop": "Breithurst Abzw. Breithurst",
+      "dep": "06:32",
+      "arr": "08:13",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "266",
+        "from": "Bühl (Baden)",
+        "to": "Breithurst Abzw. Breithurst",
+        "dep": "07:46",
+        "arr": "08:02",
+        "wait": 29,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Breithurst Abzw. Breithurst",
+        "to": "работа",
+        "dep": "08:02",
+        "arr": "08:13",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 93,
+      "changes": 0,
+      "km": 22.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 93
+       }
+      ],
+      "risky": false,
+      "score": 166
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587781079",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Bühl",
+   "firma": "Zustellerkom",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-buehl/3587781079-107-8746",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Bühl. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 19.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587706210",
+   "src": "Kleinanzeigen",
+   "title": "Minijob - Flyerverteiler (m/w/d)",
+   "firma": "Narev GmbH",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-flyerverteiler-m-w-d-/3587706210-107-9040",
+   "posted": "2026-12-01",
+   "posted_time": "15:27",
+   "desc": "Wir suchen ab sofort zuverlässige Verstärkung für die Verteilung unserer Flyer auf Minijob-Basis Aufgabe: Verteilen unserer Flyer nach kurzer Einweisung Arbeitszeit: flexibel und frei einteilbar, ideal auch für Schüler und Studenten Das bringst du mit: Sehr gute Deutschkenntnisse in Wort und Schrift (Einweisung und Absprachen laufen auf Deutsch) Zuverlässigkeit und Pünktlichkeit Ortskenntnis von Vorteil Interesse? Dann ruf einfach an unter 01579-2470367 Wir freuen uns auf dich!",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "нужен",
+   "de_txt": "Flyerverteiler (m/w/d) Wir suchen ab sofort zuverlässige Verstärkung für die Verteilung unserer Flyer auf Minijob-Basis Aufgabe: Verteilen unserer Flyer nach ku",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_12384-987727174-S",
    "src": "Jobbörse",
@@ -86522,7 +89440,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14641-k31595.2061-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87348,9 +90268,7 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1461297-27378-1-S"
-   ],
+   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -103880,178 +106798,6 @@
     ],
     "best": "транспорт",
     "min": 76,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_11932-370-1787244-0-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (m/w/d) in 2-Schicht",
-   "firma": "erste reserve personalservice GmbH",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339974563,
-   "lon": 7.872253113,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11932-370-1787244-0-S",
-   "posted": "2026-07-28",
-   "desc": "Kommissionierer (m/w/d) in 2-Schicht Deine Benefits - Übertarifliche Bezahlung von 17,76 /h ! - Fahr-, Urlaubs- und Weihnachtsgeld gibt es auch dazu - Arbeitskleidung wird dir kostenfrei für deinen optimalen Schutz zur Verfügung gestellt - Hohe Chance auf Übernahme bei guter Leistung - Angenehmes Arbeiten mit tollem und familiärem Arbeitsklima - Direkt vor Ort gibt es genügend Parkplätze sowie den ÖPNV Deine Aufgaben - Du bist für das Kommissionieren der Ware zuständig - Außerdem übernimmst du die Verpackung, sowie die Ein-und Auslagerung - Du ent- und belädst die Ware mit deinem Stapler mit links Unsere Anforderungen - Gültiger Fahrausweis für Gabelstapler (Flurförderzeuge) mit entsprechender Fahrpraxis - Erfahrung im Hochregal ist von Vorteil, aber kein Muss - Zuverlässige sowie genaue Arbeitsweise Komm in unser Team! Bewirb dich jetzt online oder per Email an bewerbung@erste-reserve.de, gerne auch telefonisch unter 0781 28 42 51-0 oder per WhatsApp-Nachricht an die 0178 6809 185. Bitte gib bei deiner Bewerbung die Stellen-ID 370 an. Wir freuen uns auf deine Bewerbung!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 26.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
     "changes": 2
    },
    "status": "open",
@@ -146943,7 +149689,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14641-k31595.2061-S"
+   ],
    "person": "Марина"
   },
   {
@@ -147709,178 +150457,6 @@
     "best": "транспорт",
     "min": 54,
     "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_11932-370-1787244-0-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (m/w/d) in 2-Schicht",
-   "firma": "erste reserve personalservice GmbH",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339974563,
-   "lon": 7.872253113,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11932-370-1787244-0-S",
-   "posted": "2026-07-28",
-   "desc": "Kommissionierer (m/w/d) in 2-Schicht Deine Benefits - Übertarifliche Bezahlung von 17,76 /h ! - Fahr-, Urlaubs- und Weihnachtsgeld gibt es auch dazu - Arbeitskleidung wird dir kostenfrei für deinen optimalen Schutz zur Verfügung gestellt - Hohe Chance auf Übernahme bei guter Leistung - Angenehmes Arbeiten mit tollem und familiärem Arbeitsklima - Direkt vor Ort gibt es genügend Parkplätze sowie den ÖPNV Deine Aufgaben - Du bist für das Kommissionieren der Ware zuständig - Außerdem übernimmst du die Verpackung, sowie die Ein-und Auslagerung - Du ent- und belädst die Ware mit deinem Stapler mit links Unsere Anforderungen - Gültiger Fahrausweis für Gabelstapler (Flurförderzeuge) mit entsprechender Fahrpraxis - Erfahrung im Hochregal ist von Vorteil, aber kein Muss - Zuverlässige sowie genaue Arbeitsweise Komm in unser Team! Bewirb dich jetzt online oder per Email an bewerbung@erste-reserve.de, gerne auch telefonisch unter 0781 28 42 51-0 oder per WhatsApp-Nachricht an die 0178 6809 185. Bitte gib bei deiner Bewerbung die Stellen-ID 97 an. Wir freuen uns auf deine Bewerbung!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 26.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-06T14:23",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
