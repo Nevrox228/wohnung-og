@@ -1,9 +1,699 @@
 {
- "generated": "2026-12-01T04:35",
+ "generated": "2026-12-01T08:57",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1147,
  "items": [
+  {
+   "id": "marina:ba_14751-359A2324-S",
+   "src": "Jobbörse",
+   "title": "Lagerhelfer (m/w/d)*",
+   "firma": "HeiBa GmbH",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.3397352,
+   "lon": 7.8720187,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-359A2324-S",
+   "posted": "2026-12-01",
+   "desc": "HeiBa GmbH Personalvermittlung – Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Lahr/Schwarzwald als Lagerhelfer (m/w/d)* : Ihre Aufgaben: - Be- und Entladung von LKW - Transport von Waren mit Gabelstapler und Hubwagen - Kommissionierung - Qualitätskontrolle Das bringen Sie mit: - Gültiger Staplerschein - Berufserfahrung in der Logistik von Vorteil - Zuverlässigkeit und Teamfähigkeit - Körperliche Belastbarkeit Ihr Plus bei uns: - Unkomplizierter und schneller Bewerbungsprozess - Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen - Fester Ansprechpartner und persönliche Betreuung - Zugang zu einem großen und starken Unternehmensnetzwerk - Vermittlung in einen zukunftssicheren Arbeitsplatz - Geregelte und planbare Arbeitszeiten Sie können nur gewinnen: ein kurzer Anruf genügt und wir besprechen dann alles Weitere. Bewerben Sie sich auch gerne per E-Mail. Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Gültiger Staplerschein",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-01T08:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_14751-373A152997-S",
+   "src": "Jobbörse",
+   "title": "Lagerarbeiter - Lagerhelfer (m/w/d) in Dauernachtschicht",
+   "firma": "Tempton Personaldienstleistungen GmbH NL Offenburg",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.5666457,
+   "lon": 7.8524875,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152997-S",
+   "posted": "2026-12-01",
+   "desc": "Lagerarbeiter - Lagerhelfer (m/w/d) in Dauernachtschicht Wir suchen ab sofort motivierte Unterstützung als Lagerarbeiter - Lagerhelfer (m/w/d) in DauernachtschichtWenn Sie flexibel sind, gerne Verantwortung übernehmen und in einem abwechslungsreichen Umfeld arbeiten möchten, freuen wir uns auf Ihre Bewerbung. Diese Vorteile erwarten Sie bei Tempton - 200 € Startprämie, sowie 100 € für jeden neuen TEMPTON Mitarbeiter, welchen Sie uns empfehlen - unbefristeter Arbeitsvertrag - Übertarifliche Bezahlung mindestens nach GVP/DGB-Tarifvertrag - tarifliche Zuschläge für Überstunden, Nachtschicht, Sonn- und Feiertagsarbeit - bis zu 30 Tage Urlaub (je nach Betriebszugehörigkeit) - anerkannte Sozialleistungen, inkl. Urlaubs- und Weihnachtsgeld sowie Zuschüsse zur betrieblichen Altersvorsorge - persönliche Betreuung und Beratung durch einen festen Ansprechpartner in Ihrer Niederlassung - kostenfreie Stellung von Arbeitsschutzkleidung und Werkzeugen - Attraktive Mitarbeiterrabatte bis zu 85% auf namhafte Produkte - Volle Lohnauszahlung zum 15. Bankarbeitstages des Monats, mit der Option auf feste Abschlagszahlungen zum 01. des Monats - kostenfreie arbeitsmedizinische Vorsorgeuntersuchung - elektronische Zeiterfassung - sehr gute Chance auf Übernahme in den Kundenbetrieb Ihre täglichen Aufgaben: - Be- und Entladen von LKW, mittels Flurförderzeugen - Kommissionieren von Versandaufträgen - Sicherstellung der korrekten Lagerung - Wareneingangs- und Ausgangskontrolle Das bringen Sie mit: - abgeschlossene Ausbildung, idealerweise im Bereich Logistik oder eine vergleichbare Qualifikation - erste Erfahrung im Lager oder in der Logistik - Staplerschein von Vorteil - selbstständige Arbeitsweise und Flexibilität - Team- und Kommunikationsfähigkeit - Bereitschaft zur Dauernachtschicht - gute Deutschkenntnisse in Wort und Schrift Erkennen Sie sich wieder? Dann freuen wir uns auf Ihre Bewerbung! Wir nehmen Ihre Bewerbungsunterlagen gerne über unser Online-Formular, per E-Mail oder postalisch entgegen. Alternativ freuen wir uns auch über Ihren Anruf unter +49 781 932256-15.Selbstverständlich freuen wir uns auch über Ihren Besuch in unserer Tempton-Niederlassung:Offenburg, Kronenplatz 1, 77652 Offenburg, +49 781 932256-10, bewerbung-offenburg@tempton.de Über Tempton Mit über 13.000 Beschäftigten an bundesweit mehr als 250 Niederlassungen gehört Tempton zu den größten Personaldienstleistern Deutschlands. Unser gemeinsames Ziel: motivierte Jobsuchende und Unternehmen, die personelle Unterstützung suchen, zusammenzubringen.",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "marina",
+   "km": 17.3,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse in Wort und Schrift Erkennen Sie sich wieder?",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-01T08:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587333262",
+   "src": "Kleinanzeigen",
+   "title": "Lagerhelfer (m/w/d) (Lahr)",
+   "firma": "TimePartner Personalmanagement GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-lahr-/3587333262-247-8047",
+   "posted": "2026-12-01",
+   "posted_time": "08:42",
+   "desc": "TimePartner Personalmanagement GmbH sucht: Lagerhelfer (m/w/d) JETZT BEWERBEN unter https://www.timepartner.com/jobboerse/job/112026294971?utm_source=kleinanzeigen&timepartner_medium=timepartner&timepartner_source=kleinanzeigen ___________________________________________ Als Lagerhelfer (m/w/d) in Lahr stellst Du sicher, dass Waren zuverlässig bewegt, geprüft und für den nächsten Arbeitsschritt bereitgestellt werden. Die Position ermöglicht Dir einen unkomplizierten Einstieg in die Logistik und bietet vielseitige Aufgaben im täglichen Lagerablauf. -> Mithilfe beim Be- und Entladen von Waren sowie Transportmitteln. -> Sortieren, Einlagern und Bereitstellen der Waren gemäß den vorgegebenen Anforderungen. -> Kontrolle der Bestände sowie Abgleich von Warenmengen mit den Lagerbeständen. -> Überprüfung eingehender Lieferungen auf Vollständigkeit und äußerlich erkennbare Schäden. -> Sicheres Transportieren und Verpacken von Waren für die weitere Verarbeitung oder den Versand. -> Beachtung der geltenden Sicherheits-, Qualitäts- und Ordnungsvorschriften im Lager. -> Erfassung wichtiger Warenbewegungen und Unterstützung eines reibungslosen Ablaufs im Lagerbereich. __________________ Für die Tätigkeit als Lagerhelfer (m/w/d) eignen sich verlässliche und körperlich belastbare Personen, die gerne praktisch tätig sind und sich rasch in strukturierte Abläufe einarbeiten. Erfahrung in der Lagerlogistik ist von Vorteil, jedoch keine Voraussetzung. -> Körperliche Belastbarkeit und Bereitschaft, überwiegend praktische Aufgaben im Lager auszuführen. -> Gewissenhafte Arbeitsweise bei der Bestandsaufnahme, Warenkontrolle und Bereitstellung. -> Zuverlässigkeit, Teamgeist und Verantwortungsbewusstsein im täglichen Arbeitsprozess. -> Bereitschaft, Tätigkeiten bei der Be- und Entladung sowie beim innerbetrieblichen Transport von Waren zu übernehmen. -> Gutes Verständnis für Ordnung und Sicherheit sowie für den sorgfältigen Umgang mit Waren. __________________ Auf dich wartet ein zuverlässiges Arbeitsumfeld mit gründlicher Einarbeitung und attraktiven Bedingungen für deinen Einstieg in die Lagerlogistik. -> Dein Stundenlohn beträgt 15,33 €. -> Die Bezahlung erfolgt nach Tarifvertrag und ist dadurch transparent sowie zuverlässig. -> Mit Corporate Benefits profitierst du von attraktiven Angeboten verschiedener Partner. -> Ein hilfsbereites Team sorgt für eine strukturierte Einarbeitung. -> Übersichtliche Arbeitsabläufe und eine praxisorientierte Einführung machen dich mit den Aufgaben im Lager vertraut. -> Die Stelle bietet Bewerbern mit wenig oder keiner Berufserfahrung einen guten Einstieg. __________________ ___________________________________________ Um sich auf dieses Stellenangebot zu bewerben, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: https://www.timepartner.com/jobboerse/job/112026294971?utm_source=kleinanzeigen&timepartner_medium=timepartner&timepartner_source=kleinanzeigen ___________________________________________",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-01T08:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3587333262",
+   "src": "Kleinanzeigen",
+   "title": "Lagerhelfer (m/w/d) (Lahr)",
+   "firma": "TimePartner Personalmanagement GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-lahr-/3587333262-247-8047",
+   "posted": "2026-12-01",
+   "posted_time": "08:42",
+   "desc": "TimePartner Personalmanagement GmbH sucht: Lagerhelfer (m/w/d) JETZT BEWERBEN unter https://www.timepartner.com/jobboerse/job/112026294971?utm_source=kleinanzeigen&timepartner_medium=timepartner&timepartner_source=kleinanzeigen ___________________________________________ Als Lagerhelfer (m/w/d) in Lahr stellst Du sicher, dass Waren zuverlässig bewegt, geprüft und für den nächsten Arbeitsschritt bereitgestellt werden. Die Position ermöglicht Dir einen unkomplizierten Einstieg in die Logistik und bietet vielseitige Aufgaben im täglichen Lagerablauf. -> Mithilfe beim Be- und Entladen von Waren sowie Transportmitteln. -> Sortieren, Einlagern und Bereitstellen der Waren gemäß den vorgegebenen Anforderungen. -> Kontrolle der Bestände sowie Abgleich von Warenmengen mit den Lagerbeständen. -> Überprüfung eingehender Lieferungen auf Vollständigkeit und äußerlich erkennbare Schäden. -> Sicheres Transportieren und Verpacken von Waren für die weitere Verarbeitung oder den Versand. -> Beachtung der geltenden Sicherheits-, Qualitäts- und Ordnungsvorschriften im Lager. -> Erfassung wichtiger Warenbewegungen und Unterstützung eines reibungslosen Ablaufs im Lagerbereich. __________________ Für die Tätigkeit als Lagerhelfer (m/w/d) eignen sich verlässliche und körperlich belastbare Personen, die gerne praktisch tätig sind und sich rasch in strukturierte Abläufe einarbeiten. Erfahrung in der Lagerlogistik ist von Vorteil, jedoch keine Voraussetzung. -> Körperliche Belastbarkeit und Bereitschaft, überwiegend praktische Aufgaben im Lager auszuführen. -> Gewissenhafte Arbeitsweise bei der Bestandsaufnahme, Warenkontrolle und Bereitstellung. -> Zuverlässigkeit, Teamgeist und Verantwortungsbewusstsein im täglichen Arbeitsprozess. -> Bereitschaft, Tätigkeiten bei der Be- und Entladung sowie beim innerbetrieblichen Transport von Waren zu übernehmen. -> Gutes Verständnis für Ordnung und Sicherheit sowie für den sorgfältigen Umgang mit Waren. __________________ Auf dich wartet ein zuverlässiges Arbeitsumfeld mit gründlicher Einarbeitung und attraktiven Bedingungen für deinen Einstieg in die Lagerlogistik. -> Dein Stundenlohn beträgt 15,33 €. -> Die Bezahlung erfolgt nach Tarifvertrag und ist dadurch transparent sowie zuverlässig. -> Mit Corporate Benefits profitierst du von attraktiven Angeboten verschiedener Partner. -> Ein hilfsbereites Team sorgt für eine strukturierte Einarbeitung. -> Übersichtliche Arbeitsabläufe und eine praxisorientierte Einführung machen dich mit den Aufgaben im Lager vertraut. -> Die Stelle bietet Bewerbern mit wenig oder keiner Berufserfahrung einen guten Einstieg. __________________ ___________________________________________ Um sich auf dieses Stellenangebot zu bewerben, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: https://www.timepartner.com/jobboerse/job/112026294971?utm_source=kleinanzeigen&timepartner_medium=timepartner&timepartner_source=kleinanzeigen ___________________________________________",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-01T08:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3500697823",
    "src": "Kleinanzeigen",
@@ -29132,7 +29822,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3586976347-111-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3586976347-111-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3587282407-111-9035"
    ],
    "person": "Марина"
   },
@@ -29286,7 +29977,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3586903289-111-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3586903289-111-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3587282388-111-9030"
    ],
    "person": "Марина"
   },
@@ -29450,7 +30142,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3586976066-111-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3586976066-111-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3587282378-111-9032"
    ],
    "person": "Марина"
   },
@@ -30327,7 +31020,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3586902102-247-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3586902102-247-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3587282270-247-9035"
    ],
    "person": "mykyta"
   },
@@ -82360,133 +83054,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12384-967736136-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) Montage",
-   "firma": "Actief Personalmanagment GmbH Achern",
-   "ort": "Oberkirch",
-   "street": "",
-   "lat": 48.520369076,
-   "lon": 8.068269202,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-967736136-S",
-   "posted": "2026-09-01",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Für unseren Kunden in Oberkirch suchen wir einen Montagehelfer (m/w/d) Leichte Montagetätigkeiten Qualitätskontrolle Messen und Prüfen #### Anforderung Erste Erfahrung in der Produktion oder der Montage wünschenswert Bereitschaft zur 2 Schicht Deutsch ab B1, Englisch von Vorteil Mobilität ( PKW/ E-Scooter) #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 1.6,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 11,
-      "changes": 0,
-      "km": 2.3,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 11
-       }
-      ],
-      "risky": false,
-      "score": 11
-     },
-     {
-      "kind": "транспорт",
-      "min": 28,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 15,
-      "end_stop": "Oberkirch H.-Furler-Gymnasium",
-      "dep": "07:26",
-      "arr": "07:54",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "07:26",
-        "arr": "07:34",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Oberkirch H.-Furler-Gymnasium",
-        "dep": "07:34",
-        "arr": "07:40",
-        "wait": null,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oberkirch H.-Furler-Gymnasium",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:54",
-        "min": 15
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 28
-     },
-     {
-      "kind": "пешком",
-      "min": 31,
-      "changes": 0,
-      "km": 2.3,
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 31
-       }
-      ],
-      "risky": false,
-      "score": 32
-     }
-    ],
-    "best": "велосипед",
-    "min": 11,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982324868-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-971250516-S"
-   ],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_12384-982799318-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d)",
@@ -82809,7 +83376,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26632-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -82970,7 +83539,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152019-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -83783,6 +84354,169 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ba_12384-982324868-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d) - Montage",
+   "firma": "Actief Personalmanagement GmbH Lahr",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.496649515,
+   "lon": 7.936409392,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982324868-S",
+   "posted": "2026-11-10",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Für unseren Kunden im Raum Offenburg suchen wir Sie als Mitarbeiter (m/w(d) in der Produktion für die Montage. - Vormontieren, Montieren und Verpacken von Teilprodukten / Produkten / Baugruppen nach Stücklisten - Durchführen von Routineprüfungen (Sicht - und Funktionskontrolle) - Dokumentation über Prozessdatenblätter und digitale Schichtnotizen #### Anforderung - Bereitschaft zur Arbeit im Zwei- oder Dreischichtsystem - Schnelle Auffassungsgabe - Hohe Zuverlässigkeit und hohes Qualitätsbewusstsein - Gute Deutschkenntnisse in Wort und Schrift #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: lahr@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.4,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 45,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 5,
+      "end_stop": "Bühl Talackerweg",
+      "dep": "06:59",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Bühl Talackerweg",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": 8,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl Talackerweg",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:45",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 48
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 66,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 40,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:27",
+        "min": 40
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 66
+     },
+     {
+      "kind": "велосипед",
+      "min": 64,
+      "changes": 0,
+      "km": 15.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 64
+       }
+      ],
+      "risky": false,
+      "score": 108
+     }
+    ],
+    "best": "транспорт",
+    "min": 45,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-971250516-S"
+   ],
+   "person": "mykyta"
+  },
+  {
    "id": "mykyta:ba_14751-373A140447-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer - Produktionsmitarbeiter - Helfer in der Produktion (m/w/d)",
@@ -83903,7 +84637,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148642-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -84315,7 +85051,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A151989-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -84866,7 +85604,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148639-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -85315,7 +86055,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A151330-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -85593,7 +86335,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152969-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -86991,7 +87735,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152178-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87496,7 +88242,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A153247-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87657,7 +88405,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149765-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87955,7 +88705,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149774-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88804,7 +89556,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-359A2324-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89863,7 +90617,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152997-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91049,7 +91805,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152963-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91223,7 +91981,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A145962-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S"
    ],
    "person": "mykyta"
   },
@@ -91396,7 +92155,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154827-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91558,6 +92319,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149762-S",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-lagermitarbeiter-kommissionierer-m-w-d-ab-15-/3569126603-247-8037",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-lagermitarbeiter-kommissionierer-m-w-d-ab-15-/3569114634-247-8045"
    ],
@@ -91710,7 +92472,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26325-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -93322,7 +94086,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152563-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -93877,7 +94643,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148636-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -94257,7 +95025,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A150560-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -95601,6 +96371,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149761-S",
     "https://www.kleinanzeigen.de/s-anzeige/lagerist-lagermitarbeiter-kommissionierer-m-w-d-ab-15-50-/3570090518-247-8045"
    ],
    "person": "mykyta"
@@ -97276,6 +98047,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A143770-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1836-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985570791-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065035888",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-064891665",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065137523"
@@ -100053,7 +100825,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148630-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -100179,7 +100953,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26218-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -100569,7 +101345,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152041-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -101469,7 +102247,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149772-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -101802,7 +102582,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149771-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -102294,7 +103076,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26534-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -102418,7 +103202,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26450-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -103395,7 +104181,9 @@
     "changes": 3
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A153022-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -105804,189 +106592,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12384-967701174-S",
-   "src": "Jobbörse",
-   "title": "Helfer/in Textil",
-   "firma": "Actief Personalmanagment GmbH Achern",
-   "ort": "Achern",
-   "street": "",
-   "lat": 48.633746111001,
-   "lon": 8.038865135,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-967701174-S",
-   "posted": "2026-09-01",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Tapetenwechsel gefällig? Dann haben wir was für dich! Als Produktionsmitarbeiter/in in 3 Schicht. Wir freuen uns auf deine Bewerbung! Maschinenbedienung Qualitätskontrolle Warentransport intern Materialbereitstellung #### Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 11.8,
-   "de": "нужен",
-   "de_txt": "Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 39,
-      "end_stop": "Achern",
-      "dep": "06:25",
-      "arr": "07:36",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Achern",
-        "dep": "06:33",
-        "arr": "06:58",
-        "wait": null,
-        "min": 25
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Achern",
-        "to": "работа",
-        "dep": "06:58",
-        "arr": "07:36",
-        "min": 39
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 71
-     },
-     {
-      "kind": "велосипед",
-      "min": 62,
-      "changes": 0,
-      "km": 15.1,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 62
-       }
-      ],
-      "risky": false,
-      "score": 104
-     },
-     {
-      "kind": "как в приложении",
-      "min": 115,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 24,
-      "end_stop": "Großweier Seehotel",
-      "dep": "06:32",
-      "arr": "08:27",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "07:03",
-        "arr": "07:12",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Gamshurst Ziegelhütte",
-        "dep": "07:16",
-        "arr": "07:31",
-        "wait": 4,
-        "min": 15
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Gamshurst Ziegelhütte",
-        "to": "Großweier Seehotel",
-        "dep": "08:02",
-        "arr": "08:04",
-        "wait": null,
-        "min": 2
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Großweier Seehotel",
-        "to": "работа",
-        "dep": "08:04",
-        "arr": "08:27",
-        "min": 24
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 133
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1001743877-S",
    "src": "Jobbörse",
    "title": "Produktions-Technik-Helfer (m/w/d)",
@@ -107799,121 +108404,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12384-967701288-S",
-   "src": "Jobbörse",
-   "title": "Produktionsmitarbeiter (m/w/d)",
-   "firma": "Actief Personalmanagment GmbH Achern",
-   "ort": "Renchen",
-   "street": "",
-   "lat": 48.584542961,
-   "lon": 8.023170335,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-967701288-S",
-   "posted": "2026-09-01",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Für unseren Kunden in Renchen suchen wir einen Produktionsmitarbeiter (m/w/d) Maschinenbedienung Verpackung Qualitätskontrolle Teile auf- und abnehmen Sortieren #### Anforderung Erste Erfahrung in der Produktion von Vorteil Deutsch B1 Bereitschaft zur 3-Schicht #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 7.3,
-   "de": "нужен",
-   "de_txt": "Anforderung Erste Erfahrung in der Produktion von Vorteil Deutsch B1 Bereitschaft zur 3-Schicht",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 36,
-      "changes": 0,
-      "km": 8.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 36
-       }
-      ],
-      "risky": false,
-      "score": 52
-     },
-     {
-      "kind": "транспорт",
-      "min": 58,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 24,
-      "end_stop": "Renchen",
-      "dep": "06:32",
-      "arr": "07:30",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Renchen",
-        "dep": "07:03",
-        "arr": "07:07",
-        "wait": 11,
-        "min": 4
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Renchen",
-        "to": "работа",
-        "dep": "07:07",
-        "arr": "07:30",
-        "min": 24
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 61
-     }
-    ],
-    "best": "велосипед",
-    "min": 36,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1002492569-S",
    "src": "Jobbörse",
    "title": "Produktionsmitarbeiter (m/w/d)",
@@ -108808,7 +109298,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A151987-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -109280,7 +109772,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-206A16439-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -110123,7 +110617,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26211-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -110434,7 +110930,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148631-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -111898,7 +112396,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152036-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -112344,130 +112844,6 @@
     "best": "транспорт",
     "min": 71,
     "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_11119-4988260389-S",
-   "src": "Jobbörse",
-   "title": "Maschineneinrichter (m/w/d) für Verpackungsanlagen",
-   "firma": "DEKRA Arbeit GmbH",
-   "ort": "Oberkirch",
-   "street": "",
-   "lat": 48.5203691,
-   "lon": 8.0682692,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-4988260389-S",
-   "posted": "2026-11-02",
-   "desc": "Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Wir suchen einen engagierten Maschineneinrichter (m/w/d) für Verpackungsanlagen für unseren Kunden in Oberkirch. In dieser Position sind Sie verantwortlich für die Einrichtung und Optimierung der Produktionsanlagen, um sicherzustellen, dass die Produkte den höchsten Qualitätsstandards entsprechen. Wenn Sie eine Leidenschaft für Technik haben und gerne im Team arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Einrichten und Umrüsten von diversen Verpackungsanlagen - Durchführen von Wartungs- und Reparaturarbeiten an Maschinen - Überwachen des Produktionsprozesses zur Sicherstellung der Qualität - Optimieren von Arbeitsabläufen zur Effizienzsteigerung - Dokumentation der Arbeitsschritte gemäß den Vorgaben Anforderungen: - Abgeschlossene Ausbildung als Mechatroniker, Industriemechaniker oder vergleichbare Qualifikation - Berufserfahrung im Bereich Produktion / Verpackung, bzw. an Verpackungsanlagen - Technisches Verständnis und handwerkliches Geschick - Teamfähigkeit sowie selbstständige Arbeitsweise - Bereitschaft zur 2-Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen.",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 1.6,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Abgeschlossene Ausbildung als Mechatroniker, Industriemechaniker oder vergleichbare Q",
-   "prof": true,
-   "agency": true,
-   "kind": "Сортировка / упаковка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 11,
-      "changes": 0,
-      "km": 2.3,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 11
-       }
-      ],
-      "risky": false,
-      "score": 11
-     },
-     {
-      "kind": "транспорт",
-      "min": 28,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 15,
-      "end_stop": "Oberkirch H.-Furler-Gymnasium",
-      "dep": "07:26",
-      "arr": "07:54",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "07:26",
-        "arr": "07:34",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Oberkirch H.-Furler-Gymnasium",
-        "dep": "07:34",
-        "arr": "07:40",
-        "wait": null,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oberkirch H.-Furler-Gymnasium",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:54",
-        "min": 15
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 28
-     },
-     {
-      "kind": "пешком",
-      "min": 31,
-      "changes": 0,
-      "km": 2.3,
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 31
-       }
-      ],
-      "risky": false,
-      "score": 32
-     }
-    ],
-    "best": "велосипед",
-    "min": 11,
-    "changes": 0
    },
    "status": "open",
    "also_urls": [],
@@ -114877,7 +115253,9 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3580104757-247-9038",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3580103400-247-9039",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586883923-247-9039",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586973880-247-9038"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586973880-247-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3587282282-247-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3587281012-247-9039"
    ],
    "person": "mykyta"
   },
@@ -115042,7 +115420,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3580104731-247-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3586973809-247-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3586973809-247-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3587282256-247-9032"
    ],
    "person": "mykyta"
   },
@@ -115312,7 +115691,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3580104711-247-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3586977240-247-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3586977240-247-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3587282230-247-9034"
    ],
    "person": "mykyta"
   },
@@ -115467,7 +115847,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3580104734-247-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3586902094-247-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3586902094-247-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3587282259-247-9030"
    ],
    "person": "mykyta"
   },
@@ -118087,7 +118468,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3580104795-111-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3586975924-111-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3586975924-111-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3587282368-111-9034"
    ],
    "person": "mykyta"
   },
@@ -118254,7 +118636,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3571726154-111-9038",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3580104854-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3580104844-111-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587282414-111-9039"
    ],
    "person": "mykyta"
   },
@@ -118362,7 +118745,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3580104832-111-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3586976347-111-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3586976347-111-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3587282407-111-9035"
    ],
    "person": "mykyta"
   },
@@ -118527,7 +118911,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3580104815-111-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3586976066-111-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3586976066-111-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3587282378-111-9032"
    ],
    "person": "mykyta"
   },
@@ -118682,7 +119067,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3580104828-111-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3586903289-111-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3586903289-111-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3587282388-111-9030"
    ],
    "person": "mykyta"
   },
@@ -129183,7 +129569,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3580104795-111-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3586975924-111-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3586975924-111-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3587282368-111-9034"
    ],
    "person": "Марина"
   },
@@ -129349,7 +129736,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3580104854-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3580104844-111-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587282414-111-9039"
    ],
    "person": "Марина"
   },
@@ -129517,7 +129905,9 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3580104757-247-9038",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3580103400-247-9039",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586973880-247-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586883923-247-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3586883923-247-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3587282282-247-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3587281012-247-9039"
    ],
    "person": "Марина"
   },
@@ -129682,7 +130072,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3580104731-247-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3586973809-247-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3586973809-247-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3587282256-247-9032"
    ],
    "person": "Марина"
   },
@@ -129790,7 +130181,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3580104738-247-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3586902102-247-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3586902102-247-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3587282270-247-9035"
    ],
    "person": "Марина"
   },
@@ -129955,7 +130347,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3580104711-247-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3586977240-247-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3586977240-247-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3587282230-247-9034"
    ],
    "person": "Марина"
   },
@@ -130110,7 +130503,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3580104734-247-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3586902094-247-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3586902094-247-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3587282259-247-9030"
    ],
    "person": "Марина"
   },
@@ -144102,7 +144496,8 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1836-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985570791-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985847028-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986279199-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-986279199-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S"
    ],
    "person": "Марина"
   },
@@ -154224,7 +154619,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26632-S"
+   ],
    "person": "Марина"
   },
   {
@@ -154385,7 +154782,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152019-S"
+   ],
    "person": "Марина"
   },
   {
@@ -154915,7 +155314,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148642-S"
+   ],
    "person": "Марина"
   },
   {
@@ -155263,7 +155664,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A151989-S"
+   ],
    "person": "Марина"
   },
   {
@@ -155896,7 +156299,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148639-S"
+   ],
    "person": "Марина"
   },
   {
@@ -156551,7 +156956,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A151330-S"
+   ],
    "person": "Марина"
   },
   {
@@ -156677,7 +157084,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152969-S"
+   ],
    "person": "Марина"
   },
   {
@@ -157355,7 +157764,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152178-S"
+   ],
    "person": "Марина"
   },
   {
@@ -158255,7 +158666,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A153247-S"
+   ],
    "person": "Марина"
   },
   {
@@ -158416,7 +158829,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149765-S"
+   ],
    "person": "Марина"
   },
   {
@@ -158932,7 +159347,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149774-S"
+   ],
    "person": "Марина"
   },
   {
@@ -159574,7 +159991,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26534-S"
+   ],
    "person": "Марина"
   },
   {
@@ -159698,7 +160117,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26450-S"
+   ],
    "person": "Марина"
   },
   {
@@ -160503,7 +160924,9 @@
     "changes": 3
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A153022-S"
+   ],
    "person": "Марина"
   },
   {
@@ -163287,178 +163710,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_14751-359A2205-S",
-   "src": "Jobbörse",
-   "title": "Lagerhelfer (m/w/d)*",
-   "firma": "HeiBa GmbH",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.3399746,
-   "lon": 7.8722531,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-359A2205-S",
-   "posted": "2026-11-02",
-   "desc": "HeiBa GmbH Personalvermittlung – Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Lahr/Schwarzwald als Lagerhelfer (m/w/d)* : Ihre Aufgaben: - Be- und Entladung von LKW - Transport von Waren mit Gabelstapler und Hubwagen - Kommissionierung - Qualitätskontrolle Das bringen Sie mit: - Gültiger Staplerschein - Berufserfahrung in der Logistik von Vorteil - Zuverlässigkeit und Teamfähigkeit - Körperliche Belastbarkeit Ihr Plus bei uns: - Unkomplizierter und schneller Bewerbungsprozess - Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen - Fester Ansprechpartner und persönliche Betreuung - Zugang zu einem großen und starken Unternehmensnetzwerk - Vermittlung in einen zukunftssicheren Arbeitsplatz - Geregelte und planbare Arbeitszeiten Sie können nur gewinnen: ein kurzer Anruf genügt und wir besprechen dann alles Weitere. Bewerben Sie sich auch gerne per E-Mail. Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 26.2,
-   "de": "?",
-   "de_txt": "",
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": true,
-   "prof_txt": "Gültiger Staplerschein",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_14527-k61529.1773-S",
    "src": "Jobbörse",
    "title": "Lagerhelfer (m/w/d)",
@@ -164168,178 +164419,6 @@
     "best": "транспорт",
     "min": 29,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_14751-373A144371-S",
-   "src": "Jobbörse",
-   "title": "Lagerarbeiter - Lagerhelfer (m/w/d) in Dauernachtschicht",
-   "firma": "Tempton Personaldienstleistungen GmbH NL Offenburg",
-   "ort": "Kehl",
-   "street": "",
-   "lat": 48.5666457,
-   "lon": 7.8524875,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A144371-S",
-   "posted": "2026-11-02",
-   "desc": "Lagerarbeiter - Lagerhelfer (m/w/d) in Dauernachtschicht Wir suchen ab sofort motivierte Unterstützung als Lagerarbeiter - Lagerhelfer (m/w/d) in DauernachtschichtWenn Sie flexibel sind, gerne Verantwortung übernehmen und in einem abwechslungsreichen Umfeld arbeiten möchten, freuen wir uns auf Ihre Bewerbung. Diese Vorteile erwarten Sie bei Tempton - 200 € Startprämie, sowie 100 € für jeden neuen TEMPTON Mitarbeiter, welchen Sie uns empfehlen - unbefristeter Arbeitsvertrag - Übertarifliche Bezahlung mindestens nach GVP/DGB-Tarifvertrag - tarifliche Zuschläge für Überstunden, Nachtschicht, Sonn- und Feiertagsarbeit - bis zu 30 Tage Urlaub (je nach Betriebszugehörigkeit) - anerkannte Sozialleistungen, inkl. Urlaubs- und Weihnachtsgeld sowie Zuschüsse zur betrieblichen Altersvorsorge - persönliche Betreuung und Beratung durch einen festen Ansprechpartner in Ihrer Niederlassung - kostenfreie Stellung von Arbeitsschutzkleidung und Werkzeugen - Attraktive Mitarbeiterrabatte bis zu 85% auf namhafte Produkte - Volle Lohnauszahlung zum 15. Bankarbeitstages des Monats, mit der Option auf feste Abschlagszahlungen zum 01. des Monats - kostenfreie arbeitsmedizinische Vorsorgeuntersuchung - elektronische Zeiterfassung - sehr gute Chance auf Übernahme in den Kundenbetrieb Ihre täglichen Aufgaben: - Be- und Entladen von LKW, mittels Flurförderzeugen - Kommissionieren von Versandaufträgen - Sicherstellung der korrekten Lagerung - Wareneingangs- und Ausgangskontrolle Das bringen Sie mit: - abgeschlossene Ausbildung, idealerweise im Bereich Logistik oder eine vergleichbare Qualifikation - erste Erfahrung im Lager oder in der Logistik - Staplerschein von Vorteil - selbstständige Arbeitsweise und Flexibilität - Team- und Kommunikationsfähigkeit - Bereitschaft zur Dauernachtschicht - gute Deutschkenntnisse in Wort und Schrift Erkennen Sie sich wieder? Dann freuen wir uns auf Ihre Bewerbung! Wir nehmen Ihre Bewerbungsunterlagen gerne über unser Online-Formular, per E-Mail oder postalisch entgegen. Alternativ freuen wir uns auch über Ihren Anruf unter +49 781 932256-15.Selbstverständlich freuen wir uns auch über Ihren Besuch in unserer Tempton-Niederlassung:Offenburg, Kronenplatz 1, 77652 Offenburg, +49 781 932256-10, bewerbung-offenburg@tempton.de Über Tempton Mit über 13.000 Beschäftigten an bundesweit mehr als 250 Niederlassungen gehört Tempton zu den größten Personaldienstleistern Deutschlands. Unser gemeinsames Ziel: motivierte Jobsuchende und Unternehmen, die personelle Unterstützung suchen, zusammenzubringen.",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "marina",
-   "km": 17.3,
-   "de": "нужен",
-   "de_txt": "gute Deutschkenntnisse in Wort und Schrift Erkennen Sie sich wieder?",
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 76,
-      "changes": 2,
-      "min_wait": 5,
-      "walk_end": 6,
-      "end_stop": "Neumühl Am Kinzigwehr",
-      "dep": "06:59",
-      "arr": "08:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Willstätt Rössel",
-        "dep": "07:34",
-        "arr": "07:55",
-        "wait": 8,
-        "min": 21
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7136",
-        "from": "Willstätt Rössel",
-        "to": "Neumühl Am Kinzigwehr",
-        "dep": "08:00",
-        "arr": "08:10",
-        "wait": 5,
-        "min": 10
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Neumühl Am Kinzigwehr",
-        "to": "работа",
-        "dep": "08:10",
-        "arr": "08:15",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 82
-     },
-     {
-      "kind": "велосипед",
-      "min": 84,
-      "changes": 0,
-      "km": 20.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 84
-       }
-      ],
-      "risky": false,
-      "score": 148
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 219,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 193,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "09:01",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "09:01",
-        "min": 193
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 219
-     }
-    ],
-    "best": "транспорт",
-    "min": 76,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
@@ -165526,7 +165605,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152963-S"
+   ],
    "person": "Марина"
   },
   {
@@ -165870,7 +165951,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154827-S"
+   ],
    "person": "Марина"
   },
   {
@@ -166044,7 +166127,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003742191-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S"
    ],
    "person": "Марина"
   },
@@ -166367,7 +166451,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149762-S"
+   ],
    "person": "Марина"
   },
   {
@@ -166517,7 +166603,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A26325-S"
+   ],
    "person": "Марина"
   },
   {
@@ -167371,7 +167459,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152563-S"
+   ],
    "person": "Марина"
   },
   {
@@ -167753,7 +167843,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148636-S"
+   ],
    "person": "Марина"
   },
   {
@@ -167903,7 +167995,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A150560-S"
+   ],
    "person": "Марина"
   },
   {
@@ -169064,6 +169158,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A149761-S",
     "https://www.kleinanzeigen.de/s-anzeige/lagerist-lagermitarbeiter-kommissionierer-m-w-d-ab-15-50-/3570090518-247-8045"
    ],
    "person": "Марина"
@@ -171577,7 +171672,9 @@
    "help": "",
    "ru": "",
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A148631-S"
+   ],
    "person": "Марина"
   },
   {
@@ -172085,7 +172182,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152036-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174944,6 +175043,168 @@
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/17907-44405346-827-S"
    ],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3501433000",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d) in Teilzeit in Haslach i.K.",
+   "firma": "Klinikdienste Süd GmbH",
+   "ort": "Haslach im Kinzigtal",
+   "plz": "77716",
+   "street": "",
+   "lat": 48.2812336,
+   "lon": 8.0903666,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-in-teilzeit-in-haslach-i-k-/3501433000-109-18880",
+   "posted": "2026-11-01",
+   "posted_time": null,
+   "desc": "Für die Lebenshilfe Haslach in Haslach im Kinzig- und Elztal suchen wir ab sofort zuverlässige, freundliche Reinigungskräfte (m/w/d) in Teilzeit Deine Chance: • Geregelte Arbeitszeiten von Montag bis Freitag nach Absprache • Tariflicher Stundenlohn in Höhe von € 15,00 nach Gebäudereiniger-Tarifvertrag • Unkomplizierte Arbeitszeitverwaltung durch digitale Zeiterfassung • Mitarbeit in einem freundlichen Team • Einarbeitung durch erfahrene Kollegen und Kolleginnen • Objektspezifische Schulungen • Leistungsgerechte und pünktliche Vergütung – unsere Garantie: Tariftreue! Deine Tätigkeit: • Hygienische Reinigung der Räumlichkeiten • Werterhaltung unserer Ausstattung • Fachgerechte Beseitigung von Abfällen • Wirtschaftliche Energie- und Materialverwendung Dein Profil: • Sinn für Ordnung und Sauberkeit • Gewissenhafte und gründliche Arbeitsweise • Freundlichkeit und Zuverlässigkeit • Teamfähigkeit und Motivation Bitte bewerben Sie sich bei Ihrer persönlichen Ansprechperson Frau Schwab unter der Rufnummer 0176 10202659. Nutzen Sie Ihre Chance und packen Sie mit uns an!",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 27.8,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 1,
+      "min_wait": 6,
+      "walk_end": 7,
+      "end_stop": "Haslach",
+      "dep": "05:21",
+      "arr": "06:21",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Haslach",
+        "dep": "05:54",
+        "arr": "06:14",
+        "wait": 6,
+        "min": 20
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Haslach",
+        "to": "работа",
+        "dep": "06:14",
+        "arr": "06:21",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 62
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 393,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 367,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "11:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "11:55",
+        "min": 367
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 393
+     }
+    ],
+    "best": "транспорт",
+    "min": 59,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
    "person": "Марина"
   },
   {
