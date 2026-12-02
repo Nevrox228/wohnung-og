@@ -1,9 +1,112 @@
 {
- "generated": "2026-12-01T23:59",
+ "generated": "2026-12-02T01:05",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1182,
+ "count": 1183,
  "items": [
+  {
+   "id": "mykyta:jw_065078597",
+   "src": "Jobware",
+   "title": "Produktionsmitarbeiter (m/w/d/x) Vollzeit +200EUR Startbonus",
+   "firma": "iperdi GmbH",
+   "street": "",
+   "lat": 48.4695984,
+   "lon": 7.9429235,
+   "ort": "Offenburg, Lahr, Schwarzwald, Achern, Baden, Appenweier, Oberkirch, Baden",
+   "url": "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-x-vollzeit-200-eur-startbonus-065078597",
+   "posted": "2026-11-13",
+   "desc": "",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 12.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-02T00:29",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 36,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 10,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:09",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:09",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 36
+     },
+     {
+      "kind": "велосипед",
+      "min": 74,
+      "changes": 0,
+      "km": 18.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 74
+       }
+      ],
+      "risky": false,
+      "score": 128
+     }
+    ],
+    "best": "транспорт",
+    "min": 36,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3585377072",
    "src": "Kleinanzeigen",
@@ -98344,6 +98447,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-IE3OSSE90LQUFKPK-S",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-064997805",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-065317761",
+    "https://www.jobware.de/job/produktionshelfer-m-w-d-063379668",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-/3528693122-111-8045"
    ],
    "person": "mykyta"
