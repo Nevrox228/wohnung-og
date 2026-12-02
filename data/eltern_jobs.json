@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T01:05",
+ "generated": "2026-12-02T02:10",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1183,
+ "count": 1176,
  "items": [
   {
    "id": "mykyta:jw_065078597",
@@ -100324,352 +100324,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_11868-13916769-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer*in ab 17 €",
-   "firma": "I. K. Hofmann GmbH Hofmann Bühl",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13916769-S",
-   "posted": "2026-11-03",
-   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit und in Schichtarbeit (2-Schicht oder 3-Schicht) für einen unserer Kunden aus Bühl, Baden-Baden oder Rheinmünster. Diese Herausforderung wartet auf Sie: - Montagetätigkeiten - Verpackungstätigkeiten - Maschinenbedienung - Maschinenbestückung - bei Bedarf Werkzeugwechsel und Rüstarbeiten - Qualitätskontrolle Das bringen Sie mit: - Berufserfahrung in der Produktion von Vorteil - PKW Führerschein von Vorteil - Bereitschaft zur Schichtarbeit Ihr Vorteil: - Schneller und unkomplizierter Einstieg - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Chance auf Übernahme durch unsere Kunden - Arbeitsmedizinische und sicherheitstechnische Betreuung Ihr Kontakt zu Hofmann: Gerne beantworten wir Ihre Fragen telefonisch unter 07223 9791310 bzw. per E-Mail unter folgender Adresse: buehl@hofmann.info Wir freuen uns, bald von Ihnen zu hören!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_12160-13917486-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) 3-Schicht",
-   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
-   "ort": "Friesenheim",
-   "street": "",
-   "lat": 48.381191850001,
-   "lon": 7.877854369,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13917486-S",
-   "posted": "2026-11-03",
-   "desc": "Anpacken statt rumsitzen? Dann komm in unser Team! Bei unserem Kunden in Friesenheim-Schuttern hängst du Aluminiumprofile auf, bedienst Maschinen und sorgst dafür, dass alles läuft. Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 15,50EUR/Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Diese spannenden Aufgaben kommen auf Dich zu: - Aufhängen und Abnehmen von Aluminiumprofilen an Gestellen - Sichtprüfung der Oberflächen auf Beschädigungen - Unterstützung beim innerbetrieblichen Transport der Profile - Allgemeine Helfertätigkeiten im Produktionsbereich Das bringst du mit: - Zuverlässige und sorgfältige Arbeitsweise - Bereitschaft zu körperlicher Arbeit - Teamfähigkeit und Motivation - Deutschkenntnisse zur Verständigung im Team Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 #HE Unser Standort ist in Offenburg, Region Oberrhein, Baden-Württemberg cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 22.4,
-   "de": "нужен",
-   "de_txt": "Deutschkenntnisse zur Verständigung im Team Neugierig geworden?",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 98,
-      "changes": 1,
-      "min_wait": 29,
-      "walk_end": 13,
-      "end_stop": "Friesenheim Schule",
-      "dep": "05:21",
-      "arr": "06:59",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7141",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Friesenheim Schule",
-        "dep": "06:17",
-        "arr": "06:47",
-        "wait": 29,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Friesenheim Schule",
-        "to": "работа",
-        "dep": "06:47",
-        "arr": "06:59",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 101
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 211,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 185,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "08:52",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "08:52",
-        "min": 185
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 211
-     },
-     {
-      "kind": "велосипед",
-      "min": 129,
-      "changes": 0,
-      "km": 31.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 129
-       }
-      ],
-      "risky": false,
-      "score": 238
-     }
-    ],
-    "best": "транспорт",
-    "min": 98,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/produktionshelfer-m-w-d-3-schicht-064935890"
-   ],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10000-1206519964-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d) / Mitarbeiter in der Produktion (m/w/d)",
@@ -108420,156 +108074,6 @@
     "best": "транспорт",
     "min": 63,
     "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_12160-13917479-S",
-   "src": "Jobbörse",
-   "title": "Verpackungsmitarbeiterin (m/w/d)",
-   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
-   "ort": "Appenweier",
-   "street": "",
-   "lat": 48.542563334,
-   "lon": 7.990583587,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13917479-S",
-   "posted": "2026-11-03",
-   "desc": "Dein Auge für Details, unsere Qualität! Werde Teil der Pharmawelt und trage bei unserem Kunden in Appenweier mit deinem Blick fürs Detail dazu bei, dass jedes Produkt höchsten Qualitätsstandards entspricht Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 15,50EUR pro Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Das sind deine Aufgaben: - Du verpackst und etikettierst pharmazeutische Produkte - Du führst Sichtkontrollen durch und achtest auf höchste Qualität - Du dokumentierst deine Arbeitsschritte nach strengen Standards (GMP) - Du hältst alle Hygiene- und Sicherheitsvorschriften ein Das bringst du mit: - Erste Erfahrung in der Produktion oder Konfektionierung ist super, aber kein Muss - Du arbeitest sorgfältig, zuverlässig und gerne im Team - Schichtarbeit (3-Schicht) ist für dich kein Problem - Du hast gute Deutschkenntnisse in Wort und Schrift Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 Unser Standort ist in Offenburg, Region Oberrhein, Baden-Württemberg #HE cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 6.8,
-   "de": "нужен",
-   "de_txt": "Du hast gute Deutschkenntnisse in Wort und Schrift Neugierig geworden?",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Сортировка / упаковка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 13,
-      "end_stop": "Appenweier Oberkircher Straße",
-      "dep": "23:37",
-      "arr": "00:10",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Oberkircher Straße",
-        "dep": "23:44",
-        "arr": "23:58",
-        "wait": null,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Oberkircher Straße",
-        "to": "работа",
-        "dep": "23:58",
-        "arr": "00:10",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     },
-     {
-      "kind": "велосипед",
-      "min": 38,
-      "changes": 0,
-      "km": 9.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 38
-       }
-      ],
-      "risky": false,
-      "score": 56
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 145,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 119,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:46",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:46",
-        "min": 119
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 145
-     }
-    ],
-    "best": "транспорт",
-    "min": 34,
-    "changes": 0
    },
    "status": "open",
    "also_urls": [],
@@ -121154,169 +120658,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12122-218684-1793940-0-S",
-   "src": "Jobbörse",
-   "title": "Verpacker (m/w/d)",
-   "firma": "persona service AG & Co. KG Offenburg Arbeitnehmerüberlassung",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.461288252,
-   "lon": 7.924757749,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-218684-1793940-0-S",
-   "posted": "2026-09-02",
-   "desc": "Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! Verpacker (m/w/d) in Offenburg 16,00 - 18,00  je Stunde Worauf du dich bei diesem Kunden freuen kannst: - angenehmes Arbeitsklima - betriebseigene Kantine - geräumiger Mitarbeiterparkplatz - leistungsgerechte Vergütung - gute Übernahmechancen Was deine Aufgaben sind: - du verpackst und stellst die Ware für den Versand bereit - die Ware kontrollierst du auf Vollständigkeit und Unversehrtheit - Versandstücke kennzeichnest und dokumentierst du - abschließend unterstützt du bei allgemeinen Tätigkeiten im Lager und Versand Was wir uns von dir wünschen: - erste Erfahrung im Lager und in der Verpackung ist von Vorteil - ein Staplerschein ist von Vorteil - handwerkliches Geschick bringst du mit - gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus - zur Arbeit im Schichtsystem bist du bereit - außerdem bringst du körperliche Fitness mit - eine gültige Arbeitserlaubnis rundet dein Profil ab Jetzt bewerben! Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt - deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (*) Innerhalb unserer ausgeschriebenen Geschäftszeiten",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 13.9,
-   "de": "нужен",
-   "de_txt": "gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Сортировка / упаковка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/verpacker-m-w-d-/3502188637-109-9039"
-   ],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_15518-7BYIQ9JELDAZJNDO-S",
    "src": "Jobbörse",
    "title": "Helfer (m/w/d/x)",
@@ -133308,6 +132649,168 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ka_3502188637",
+   "src": "Kleinanzeigen",
+   "title": "Verpacker (m/w/d)",
+   "firma": "persona service AG & Co. KG",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/verpacker-m-w-d-/3502188637-109-9039",
+   "posted": "2026-11-02",
+   "posted_time": null,
+   "desc": "Worauf du dich bei diesem Kunden freuen kannst: ● angenehmes Arbeitsklima ● betriebseigene Kantine ● geräumiger Mitarbeiterparkplatz ● leistungsgerechte Vergütung ● gute Übernahmechancen Worauf du dich immer bei persona service verlassen kannst: ● 50 € monatlich geschenkt für deine Mobilität je nach Stelle, z. B. für das Deutschlandticket uvm. ● Prämien sowie Urlaubs- und Weihnachtsgeld ● kostenlose Nachhilfe für deine Kinder auf der Lern- und Nachhilfeplattform Ubimaster ● zahlreiche Shopping-Rabatte bei namhaften Marken über unser corporate benefits Programm ● exzellente persönliche Betreuung und regelmäßige Feedbackgespräche ● vielfältige Weiterbildungsmöglichkeiten Was deine Aufgaben sind: ● du verpackst und stellst die Ware für den Versand bereit ● die Ware kontrollierst du auf Vollständigkeit und Unversehrtheit ● Versandstücke kennzeichnest und dokumentierst du ● abschließend unterstützt du bei allgemeinen Tätigkeiten im Lager und Versand Was wir uns von dir wünschen: ● erste Erfahrung im Lager und in der Verpackung ist von Vorteil ● ein Staplerschein ist von Vorteil ● handwerkliches Geschick bringst du mit ● gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus ● zur Arbeit im Schichtsystem bist du bereit ● außerdem bringst du körperliche Fitness mit ● eine gültige Arbeitserlaubnis rundet dein Profil ab Jetzt bewerben! Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt - deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (*) Innerhalb unserer ausgeschriebenen Geschäftszeiten Dieser Job ist doch nicht das Richtige? Mit unserem Job-Newsletter jetzt viele Stellenanzeigen bekommen: Gleich anmelden! Kontakt: persona service AG & Co. KG, Niederlassung Offenburg Frau Ilknur Kalkan 0781 91480 ********************************************** Bitte bewirb Dich jetzt direkt per WhatsApp über diesen Link: https://persona.pitchyou.de/RCHXY (oder klicke einfach auf den Bewerben-Button) **********************************************",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.1,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Сортировка / упаковка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
    "id": "mykyta:ka_3364293725",
    "src": "Kleinanzeigen",
    "title": "Verpacker (m/w/d/x)",
@@ -135551,6 +135054,166 @@
    "also_urls": [
     "https://www.jobware.de/job/produktionshelfer-in-in-3-schicht-064945426"
    ],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:jw_064935890",
+   "src": "Jobware",
+   "title": "Produktionshelfer (m/w/d) 3-Schicht",
+   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
+   "street": "",
+   "lat": 48.3734866,
+   "lon": 7.882329,
+   "ort": "Friesenheim, Baden",
+   "url": "https://www.jobware.de/job/produktionshelfer-m-w-d-3-schicht-064935890",
+   "posted": "2026-11-04",
+   "desc": "",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 22.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Friesenheim Kronenstraße",
+      "dep": "05:21",
+      "arr": "06:37",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Friesenheim Kronenstraße",
+        "dep": "05:55",
+        "arr": "06:29",
+        "wait": 7,
+        "min": 34
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Friesenheim Kronenstraße",
+        "to": "работа",
+        "dep": "06:29",
+        "arr": "06:37",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 79
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 212,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 186,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:04",
+        "min": 186
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 212
+     },
+     {
+      "kind": "велосипед",
+      "min": 130,
+      "changes": 0,
+      "km": 32.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 130
+       }
+      ],
+      "risky": false,
+      "score": 240
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -152657,478 +152320,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_12160-13917479-S",
-   "src": "Jobbörse",
-   "title": "Verpackungsmitarbeiterin (m/w/d)",
-   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
-   "ort": "Appenweier",
-   "street": "",
-   "lat": 48.542563334,
-   "lon": 7.990583587,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13917479-S",
-   "posted": "2026-11-03",
-   "desc": "Dein Auge für Details, unsere Qualität! Werde Teil der Pharmawelt und trage bei unserem Kunden in Appenweier mit deinem Blick fürs Detail dazu bei, dass jedes Produkt höchsten Qualitätsstandards entspricht Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 15,50EUR pro Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Das sind deine Aufgaben: - Du verpackst und etikettierst pharmazeutische Produkte - Du führst Sichtkontrollen durch und achtest auf höchste Qualität - Du dokumentierst deine Arbeitsschritte nach strengen Standards (GMP) - Du hältst alle Hygiene- und Sicherheitsvorschriften ein Das bringst du mit: - Erste Erfahrung in der Produktion oder Konfektionierung ist super, aber kein Muss - Du arbeitest sorgfältig, zuverlässig und gerne im Team - Schichtarbeit (3-Schicht) ist für dich kein Problem - Du hast gute Deutschkenntnisse in Wort und Schrift Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 Unser Standort ist in Offenburg, Region Oberrhein, Baden-Württemberg #HE cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 6.8,
-   "de": "нужен",
-   "de_txt": "Du hast gute Deutschkenntnisse in Wort und Schrift Neugierig geworden?",
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 13,
-      "end_stop": "Appenweier Oberkircher Straße",
-      "dep": "23:37",
-      "arr": "00:10",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Oberkircher Straße",
-        "dep": "23:44",
-        "arr": "23:58",
-        "wait": null,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Oberkircher Straße",
-        "to": "работа",
-        "dep": "23:58",
-        "arr": "00:10",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     },
-     {
-      "kind": "велосипед",
-      "min": 38,
-      "changes": 0,
-      "km": 9.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 38
-       }
-      ],
-      "risky": false,
-      "score": 56
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 145,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 119,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:46",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:46",
-        "min": 119
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 145
-     }
-    ],
-    "best": "транспорт",
-    "min": 34,
-    "changes": 0
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_12160-13917514-S",
-   "src": "Jobbörse",
-   "title": "Montagemitarbeiter (m/w/d)",
-   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.496649515,
-   "lon": 7.936409392,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13917514-S",
-   "posted": "2026-11-03",
-   "desc": "Ohne dich läuft nichts! Hilf mit, dass der Strom fließt! Als Helfer in der Elektromontage bist du ein wichtiger Teil des Produktionsprozesses und sorgst dafür, dass Transformatoren zuverlässig gefertigt werden Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 16,00EUR - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Diese spannenden Aufgaben kommen auf Dich zu: - Du unterstützt bei der Montage und dem Zusammenbau von Transformatoren - Du hilfst beim Wickeln von Spulen nach technischen Vorgaben - Du führst einfache Isolier- und Lötarbeiten unter Anleitung durch Das bringst du mit: - Handwerkliches Geschick und technisches Verständnis - Idealerweise erste Erfahrung im Bereich der Elektromontage - Eine gute Feinmotorik für präzises Arbeiten - Bereitschaft zur Arbeit im Zwei- oder Drei -Schichtsystem - Gute Deutschkenntnisse Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 Unser Standort ist in Offenburg, Region Oberrhein, Baden-Württemberg #HE cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 11.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse Neugierig geworden?",
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 45,
-      "changes": 1,
-      "min_wait": 8,
-      "walk_end": 5,
-      "end_stop": "Bühl Talackerweg",
-      "dep": "06:59",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Bühl Talackerweg",
-        "dep": "07:34",
-        "arr": "07:40",
-        "wait": 8,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl Talackerweg",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:45",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 48
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 66,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 40,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:27",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:27",
-        "min": 40
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 66
-     },
-     {
-      "kind": "велосипед",
-      "min": 64,
-      "changes": 0,
-      "km": 15.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 64
-       }
-      ],
-      "risky": false,
-      "score": 108
-     }
-    ],
-    "best": "транспорт",
-    "min": 45,
-    "changes": 1
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_12160-13917486-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) 3-Schicht",
-   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
-   "ort": "Friesenheim",
-   "street": "",
-   "lat": 48.381191850001,
-   "lon": 7.877854369,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13917486-S",
-   "posted": "2026-11-03",
-   "desc": "Anpacken statt rumsitzen? Dann komm in unser Team! Bei unserem Kunden in Friesenheim-Schuttern hängst du Aluminiumprofile auf, bedienst Maschinen und sorgst dafür, dass alles läuft. Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 15,50EUR/Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Diese spannenden Aufgaben kommen auf Dich zu: - Aufhängen und Abnehmen von Aluminiumprofilen an Gestellen - Sichtprüfung der Oberflächen auf Beschädigungen - Unterstützung beim innerbetrieblichen Transport der Profile - Allgemeine Helfertätigkeiten im Produktionsbereich Das bringst du mit: - Zuverlässige und sorgfältige Arbeitsweise - Bereitschaft zu körperlicher Arbeit - Teamfähigkeit und Motivation - Deutschkenntnisse zur Verständigung im Team Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 #HE Unser Standort ist in Offenburg, Region Oberrhein, Baden-Württemberg cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 22.4,
-   "de": "нужен",
-   "de_txt": "Deutschkenntnisse zur Verständigung im Team Neugierig geworden?",
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 98,
-      "changes": 1,
-      "min_wait": 29,
-      "walk_end": 13,
-      "end_stop": "Friesenheim Schule",
-      "dep": "05:21",
-      "arr": "06:59",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7141",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Friesenheim Schule",
-        "dep": "06:17",
-        "arr": "06:47",
-        "wait": 29,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Friesenheim Schule",
-        "to": "работа",
-        "dep": "06:47",
-        "arr": "06:59",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 101
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 211,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 185,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "08:52",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "08:52",
-        "min": 185
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 211
-     },
-     {
-      "kind": "велосипед",
-      "min": 129,
-      "changes": 0,
-      "km": 31.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 129
-       }
-      ],
-      "risky": false,
-      "score": 238
-     }
-    ],
-    "best": "транспорт",
-    "min": 98,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_10001-1003174128-S",
    "src": "Jobbörse",
    "title": "Maschinen- und Anlagenbediener Produktion (m/w/d)",
@@ -154031,167 +153222,6 @@
     "best": "транспорт",
     "min": 89,
     "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_12122-218684-1793940-0-S",
-   "src": "Jobbörse",
-   "title": "Verpacker (m/w/d)",
-   "firma": "persona service AG & Co. KG Offenburg Arbeitnehmerüberlassung",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.461288252,
-   "lon": 7.924757749,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-218684-1793940-0-S",
-   "posted": "2026-09-02",
-   "desc": "Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! Verpacker (m/w/d) in Offenburg 16,00 - 18,00  je Stunde Worauf du dich bei diesem Kunden freuen kannst: - angenehmes Arbeitsklima - betriebseigene Kantine - geräumiger Mitarbeiterparkplatz - leistungsgerechte Vergütung - gute Übernahmechancen Was deine Aufgaben sind: - du verpackst und stellst die Ware für den Versand bereit - die Ware kontrollierst du auf Vollständigkeit und Unversehrtheit - Versandstücke kennzeichnest und dokumentierst du - abschließend unterstützt du bei allgemeinen Tätigkeiten im Lager und Versand Was wir uns von dir wünschen: - erste Erfahrung im Lager und in der Verpackung ist von Vorteil - ein Staplerschein ist von Vorteil - handwerkliches Geschick bringst du mit - gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus - zur Arbeit im Schichtsystem bist du bereit - außerdem bringst du körperliche Fitness mit - eine gültige Arbeitserlaubnis rundet dein Profil ab Jetzt bewerben! Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt - deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (*) Innerhalb unserer ausgeschriebenen Geschäftszeiten",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 13.9,
-   "de": "нужен",
-   "de_txt": "gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
    },
    "status": "open",
    "also_urls": [],
@@ -165249,189 +164279,6 @@
    "prof_txt": "",
    "help": "",
    "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_11868-13916769-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer*in ab 17 €",
-   "firma": "I. K. Hofmann GmbH Hofmann Bühl",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13916769-S",
-   "posted": "2026-11-03",
-   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit und in Schichtarbeit (2-Schicht oder 3-Schicht) für einen unserer Kunden aus Bühl, Baden-Baden oder Rheinmünster. Diese Herausforderung wartet auf Sie: - Montagetätigkeiten - Verpackungstätigkeiten - Maschinenbedienung - Maschinenbestückung - bei Bedarf Werkzeugwechsel und Rüstarbeiten - Qualitätskontrolle Das bringen Sie mit: - Berufserfahrung in der Produktion von Vorteil - PKW Führerschein von Vorteil - Bereitschaft zur Schichtarbeit Ihr Vorteil: - Schneller und unkomplizierter Einstieg - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Chance auf Übernahme durch unsere Kunden - Arbeitsmedizinische und sicherheitstechnische Betreuung Ihr Kontakt zu Hofmann: Gerne beantworten wir Ihre Fragen telefonisch unter 07223 9791310 bzw. per E-Mail unter folgender Adresse: buehl@hofmann.info Wir freuen uns, bald von Ihnen zu hören!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
    "status": "open",
    "also_urls": [],
    "person": "Марина"
