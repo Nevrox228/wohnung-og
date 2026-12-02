@@ -1,9 +1,742 @@
 {
- "generated": "2026-12-02T15:55",
+ "generated": "2026-12-02T17:03",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1198,
+ "count": 1201,
  "items": [
+  {
+   "id": "marina:ba_11119-5017488477-S",
+   "src": "Jobbörse",
+   "title": "Helfer (m/w/d) Produktion (ab 18,49 €/ Std.) mit Wochenendschicht",
+   "firma": "DEKRA Arbeit GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5017488477-S",
+   "posted": "2026-12-02",
+   "desc": "Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Wir suchen engagierte Produktionshelfer (m/w/d) mit Wochenendschicht für unseren Kunden in Bühl. In dieser Rolle unterstützen Sie aktiv die Produktionsabläufe und tragen zur Effizienz und Qualität der Produkte bei. Aufgaben: - Bedienung und Überwachung von Maschinen und Reinigungsanlagen - Maschinenbestückung - Montagearbeiten - Qualitätskontrolle - Verpackungstätigkeiten - Kommissionierung Anforderungen: - Erfahrung in der Produktion, idealerweise in der Automobilbranche oder ähnlichem Umfeld - Bereitschaft zur Wochenendschicht: jeden Samstag, jeden Sonntag jeweils 10 Stunden (11,25 Std. Anwesenheit), unter der Woche 2 oder 3 Tage je 8 Stunden im 3- Schicht-System - Fingerfertigkeit/Feinmotorik - Teamfähigkeit sowie eine selbstständige und zuverlässige Arbeitsweise - Gute Deutschkenntnisse in Wort und Schrift Wir bieten - Festanstellung bei der DEKRA Arbeit Gruppe nach DGB/GVP-Tarifvertrag - Attraktive Vergütung nach Tarif mit sämtlichen Sozialleistungen - Entwicklungsmöglichkeiten und Weiterbildungsoptionen Sie haben Interesse? Dann nutzen Sie Ihre Chance und senden Sie uns Ihre aussagekräftigen Bewerbungs- unterlagen noch heute zu oder rufen Sie uns an! Wir freuen uns darauf, Sie kennen zu lernen!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift Wir bieten",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-02T16:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_11119-5017488477-S",
+   "src": "Jobbörse",
+   "title": "Helfer (m/w/d) Produktion (ab 18,49 €/ Std.) mit Wochenendschicht",
+   "firma": "DEKRA Arbeit GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5017488477-S",
+   "posted": "2026-12-02",
+   "desc": "Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Wir suchen engagierte Produktionshelfer (m/w/d) mit Wochenendschicht für unseren Kunden in Bühl. In dieser Rolle unterstützen Sie aktiv die Produktionsabläufe und tragen zur Effizienz und Qualität der Produkte bei. Aufgaben: - Bedienung und Überwachung von Maschinen und Reinigungsanlagen - Maschinenbestückung - Montagearbeiten - Qualitätskontrolle - Verpackungstätigkeiten - Kommissionierung Anforderungen: - Erfahrung in der Produktion, idealerweise in der Automobilbranche oder ähnlichem Umfeld - Bereitschaft zur Wochenendschicht: jeden Samstag, jeden Sonntag jeweils 10 Stunden (11,25 Std. Anwesenheit), unter der Woche 2 oder 3 Tage je 8 Stunden im 3- Schicht-System - Fingerfertigkeit/Feinmotorik - Teamfähigkeit sowie eine selbstständige und zuverlässige Arbeitsweise - Gute Deutschkenntnisse in Wort und Schrift Wir bieten - Festanstellung bei der DEKRA Arbeit Gruppe nach DGB/GVP-Tarifvertrag - Attraktive Vergütung nach Tarif mit sämtlichen Sozialleistungen - Entwicklungsmöglichkeiten und Weiterbildungsoptionen Sie haben Interesse? Dann nutzen Sie Ihre Chance und senden Sie uns Ihre aussagekräftigen Bewerbungs- unterlagen noch heute zu oder rufen Sie uns an! Wir freuen uns darauf, Sie kennen zu lernen!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift Wir bieten",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-02T16:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10000-1208885719-S",
+   "src": "Jobbörse",
+   "title": "Maschinenbediener/ Allrounder (m/w/d)",
+   "firma": "Rapp Präzisionstechnik GmbH",
+   "ort": "Bad Rippoldsau-Schapbach",
+   "street": "Rippoldsauer Str. 49",
+   "lat": 48.396627,
+   "lon": 8.3110675,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208885719-S",
+   "posted": "2026-12-02",
+   "desc": "Wir suchen zum nächstmöglichen Zeitpunkt einen **Maschinenbediener/ Allrounder (m/w/d) für unsere CNC-Fertigung** Sie sind für das Bedienen unserer CNC-Maschinen und für allgemein anfallende Tätigkeiten in der Fertigung zuständig. Haben Sie Interesse? Dann freuen wir uns auf Ihre Bewerbungsunterlagen.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 22.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-02T16:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 134,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 2,
+      "end_stop": "Schapbach Fabrik",
+      "dep": "05:21",
+      "arr": "07:35",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "05:54",
+        "arr": "06:26",
+        "wait": 6,
+        "min": 32
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7266",
+        "from": "Wolfach",
+        "to": "Schapbach Fabrik",
+        "dep": "07:10",
+        "arr": "07:34",
+        "wait": 44,
+        "min": 24
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Schapbach Fabrik",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:35",
+        "min": 2
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 140
+     },
+     {
+      "kind": "как в приложении",
+      "min": 127,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 2,
+      "end_stop": "Schapbach Fabrik",
+      "dep": "17:36",
+      "arr": "19:43",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "17:36",
+        "arr": "17:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "17:47",
+        "arr": "18:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "18:41",
+        "arr": "19:14",
+        "wait": 38,
+        "min": 33
+       },
+       {
+        "walk": false,
+        "mode": "Freizeitbus",
+        "line": "F 13",
+        "from": "Wolfach",
+        "to": "Schapbach Fabrik",
+        "dep": "19:18",
+        "arr": "19:42",
+        "wait": 4,
+        "min": 24
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Schapbach Fabrik",
+        "to": "работа",
+        "dep": "19:42",
+        "arr": "19:43",
+        "min": 2
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 145
+     },
+     {
+      "kind": "велосипед",
+      "min": 141,
+      "changes": 0,
+      "km": 34.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 141
+       }
+      ],
+      "risky": false,
+      "score": 262
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 620,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 594,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "17:36",
+      "arr": "03:56",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "17:36",
+        "arr": "17:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "17:47",
+        "arr": "18:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "18:03",
+        "arr": "03:56",
+        "min": 594
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 620
+     }
+    ],
+    "best": "транспорт",
+    "min": 134,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3560200145",
+   "src": "Kleinanzeigen",
+   "title": "Lagerist / Staplerfahrer (m/w/d) (29145932)",
+   "firma": "hokify GmbH",
+   "ort": "Ottenhöfen",
+   "plz": "77883",
+   "street": "",
+   "lat": 48.5574165,
+   "lon": 8.1595176,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagerist-staplerfahrer-m-w-d-29145932-/3560200145-247-8222",
+   "posted": "2026-12-02",
+   "posted_time": "16:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/7SbiUfh ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Lagerist / Staplerfahrer (m/w/d) für unseren Kunden in Ottenhöfen im Schwarzwald. In dieser Position sind Sie für die effiziente und sichere Handhabung von Waren sowie die Unterstützung der Logistikprozesse verantwortlich. Wenn Sie eine Leidenschaft für Logistik haben und gerne im Team arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Be- und Entladen von LKW mit Schnittholz und Holzverpackungen - Wareneingang kontrollieren und buchen - Überwachung und Organisation des Lagerbestandes - Beliefern der Maschinen mit Rohware - Fertigprodukte einlagern und kommissionieren Anforderungen: - Staplerführerschein erforderlich - Selbstständig, zielorientiert und zuverlässig - Teamfähigkeit und Flexibilität Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/7SbiUfh",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 6.4,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-02T16:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 49,
+      "changes": 0,
+      "km": 11.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 49
+       }
+      ],
+      "risky": false,
+      "score": 78
+     },
+     {
+      "kind": "транспорт",
+      "min": 91,
+      "changes": 2,
+      "min_wait": 8,
+      "walk_end": 26,
+      "end_stop": "Ottenhöfen",
+      "dep": "06:32",
+      "arr": "08:03",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS3",
+        "from": "Achern",
+        "to": "Ottenhöfen",
+        "dep": "07:20",
+        "arr": "07:38",
+        "wait": 8,
+        "min": 18
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Ottenhöfen",
+        "to": "работа",
+        "dep": "07:38",
+        "arr": "08:03",
+        "min": 26
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 97
+     }
+    ],
+    "best": "велосипед",
+    "min": 49,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_12384-987940760-S",
    "src": "Jobbörse",
@@ -97684,235 +98417,6 @@
     ],
     "best": "транспорт",
     "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10001-1003619033-S",
-   "src": "Jobbörse",
-   "title": "WERKSTUDENT (M/W/D) QUALITÄTS- UND ENERGIEMANAGEMENT",
-   "firma": "J. Ketterer Transporte e.K. Inh.Thomas Ketterer",
-   "ort": "Zell am Harmersbach",
-   "street": "Am Erlenbach 10",
-   "lat": 48.33261,
-   "lon": 8.0403975,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003619033-S",
-   "posted": "2026-08-28",
-   "desc": "Du studierst und möchtest mehr als nur Theorie aus dem Hörsaal? Perfekt denn bei uns kannst du dein Wissen direkt in die Praxis bringen. Wir suchen jemanden, der Lust darauf hat, Prozesse zu verstehen, Daten zu analysieren und gemeinsam mit uns Qualität und Nachhaltigkeit weiter voranzutreiben. Bei Josef Ketterer Transporte e.K. bekommst du nicht nur einen Einblick in die Welt von Transport und Logistik, sondern kannst aktiv mitgestalten und eigene Ideen einbringen. ## Deine Mission: - Du unterstützt uns im Qualitäts- und Energiemanagement und entwickelst diese Bereiche gemeinsam mit uns weiter - Du sammelst, strukturierst und analysierst Unternehmens- und Energiedaten - Du erstellst Berichte, Auswertungen und Kennzahlen und bereitest diese verständlich auf - Du unterstützt bei der Dokumentation und Optimierung von Prozessen - Du wirkst bei der Vorbereitung und Durchführung von Audits mit - Du identifizierst Verbesserungspotenziale und hilfst dabei, konkrete Maßnahmen umzusetzen - Du unterstützt bei der Überwachung und Weiterentwicklung unserer Qualitäts- und Energieziele - Du recherchierst zu Normen, gesetzlichen Anforderungen und Nachhaltigkeitsthemen - Du bringst dich in Projekte rund um Energieeffizienz, Nachhaltigkeit und Digitalisierung ein - Und wenn du möchtest: Deine Bachelorarbeit kann bei uns entstehen natürlich mit einem praxisnahen Thema und direktem Bezug zu unserem Unternehmen ## Was du mitbringst: - Du bist immatrikuliert, z. B. in BWL, Spedition/Transport/Logistik, Wirtschaftsingenieurwesen, Umweltmanagement oder einem vergleichbaren Studiengang - Du hast Interesse an Qualität, Energie, Nachhaltigkeit und Prozessoptimierung - Du arbeitest strukturiert, sorgfältig und selbstständig - Du hast Spaß daran, mit Zahlen und Daten zu arbeiten und Zusammenhänge zu erkennen - Gute MS-Office-Kenntnisse - Du denkst mit, stellst Fragen und hast keine Scheu, eigene Ideen einzubringen - Teamgeist, Zuverlässigkeit und eine Hands-on-Mentalität ## Was dich bei uns erwartet: - Ein abwechslungsreicher Werkstudentenjob mit echtem Praxisbezug - Kein Kaffee-Kochen und keine Ablage-Marathons bei uns kannst du wirklich etwas bewegen - Flexible Arbeitszeiten, die sich mit deinem Studium vereinbaren lassen - Ein familiäres Umfeld mit kurzen Entscheidungswegen - Direkter Einblick in die Abläufe eines modernen Transport- und Logistikunternehmens - Spannende Themen rund um Qualität, Energie, Nachhaltigkeit und Digitalisierung - Die Möglichkeit, eigene Projekte zu übernehmen - Unterstützung bei deiner Bachelorarbeit und die Chance, Theorie und Praxis miteinander zu verbinden - Ein moderner Fuhrpark wir setzen Schritt für Schritt auf E-Fahrzeuge und Zukunftstechnologien **Und das Wichtigste:** Bei uns sollst du nicht einfach nur mitlaufen. Wir wollen, dass du mitdenkst, mitgestaltest und mit uns besser wirst. Denn Qualität bedeutet für uns nicht nur, Standards einzuhalten. Qualität bedeutet, jeden Tag ein bisschen besser zu werden. Klingt gut? Dann werde Teil unseres Teams und bewirb dich jetzt!",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 22.3,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Другое",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 69,
-      "changes": 1,
-      "min_wait": 6,
-      "walk_end": 24,
-      "end_stop": "Biberach",
-      "dep": "05:21",
-      "arr": "06:30",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Biberach",
-        "dep": "05:54",
-        "arr": "06:07",
-        "wait": 6,
-        "min": 13
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Biberach",
-        "to": "работа",
-        "dep": "06:07",
-        "arr": "06:30",
-        "min": 24
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "как в приложении",
-      "min": 75,
-      "changes": 2,
-      "min_wait": 10,
-      "walk_end": 9,
-      "end_stop": "Zell a. H. Eisensprung",
-      "dep": "06:59",
-      "arr": "08:14",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Biberach",
-        "dep": "07:41",
-        "arr": "07:54",
-        "wait": 15,
-        "min": 13
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7132",
-        "from": "Biberach",
-        "to": "Zell a. H. Eisensprung",
-        "dep": "08:04",
-        "arr": "08:06",
-        "wait": 10,
-        "min": 2
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Zell a. H. Eisensprung",
-        "to": "работа",
-        "dep": "08:06",
-        "arr": "08:14",
-        "min": 9
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 81
-     },
-     {
-      "kind": "велосипед",
-      "min": 121,
-      "changes": 0,
-      "km": 29.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 121
-       }
-      ],
-      "risky": false,
-      "score": 222
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 301,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 275,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "10:22",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "10:22",
-        "min": 275
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 301
-     }
-    ],
-    "best": "транспорт",
-    "min": 69,
     "changes": 1
    },
    "status": "open",
