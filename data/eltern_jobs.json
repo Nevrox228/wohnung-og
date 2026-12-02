@@ -1,9 +1,375 @@
 {
- "generated": "2026-12-02T12:09",
+ "generated": "2026-12-02T14:52",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1197,
+ "count": 1198,
  "items": [
+  {
+   "id": "marina:ba_12384-987940760-S",
+   "src": "Jobbörse",
+   "title": "Helfer/in Textil",
+   "firma": "Actief Personalmanagment GmbH Achern",
+   "ort": "Achern",
+   "street": "",
+   "lat": 48.633746111001,
+   "lon": 8.038865135,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940760-S",
+   "posted": "2026-12-02",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Tapetenwechsel gefällig? Dann haben wir was für dich! Als Produktionsmitarbeiter/in in 3 Schicht. Wir freuen uns auf deine Bewerbung! Maschinenbedienung Qualitätskontrolle Warentransport intern Materialbereitstellung #### Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 11.8,
+   "de": "нужен",
+   "de_txt": "Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-02T12:48",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 71,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Achern",
+      "dep": "06:25",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Achern",
+        "to": "работа",
+        "dep": "06:58",
+        "arr": "07:36",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 71
+     },
+     {
+      "kind": "велосипед",
+      "min": 62,
+      "changes": 0,
+      "km": 15.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 62
+       }
+      ],
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 115,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 24,
+      "end_stop": "Großweier Seehotel",
+      "dep": "06:32",
+      "arr": "08:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Gamshurst Ziegelhütte",
+        "dep": "07:16",
+        "arr": "07:31",
+        "wait": 4,
+        "min": 15
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Gamshurst Ziegelhütte",
+        "to": "Großweier Seehotel",
+        "dep": "08:02",
+        "arr": "08:04",
+        "wait": null,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Großweier Seehotel",
+        "to": "работа",
+        "dep": "08:04",
+        "arr": "08:27",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 133
+     }
+    ],
+    "best": "транспорт",
+    "min": 71,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_12384-987940760-S",
+   "src": "Jobbörse",
+   "title": "Helfer/in Textil",
+   "firma": "Actief Personalmanagment GmbH Achern",
+   "ort": "Achern",
+   "street": "",
+   "lat": 48.633746111001,
+   "lon": 8.038865135,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940760-S",
+   "posted": "2026-12-02",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Tapetenwechsel gefällig? Dann haben wir was für dich! Als Produktionsmitarbeiter/in in 3 Schicht. Wir freuen uns auf deine Bewerbung! Maschinenbedienung Qualitätskontrolle Warentransport intern Materialbereitstellung #### Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.8,
+   "de": "нужен",
+   "de_txt": "Anforderung Gute Deutschkenntnisse Bereitschaft zur 3-Schicht Erfahrung in der Produktion wünschenswert",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-02T12:48",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 71,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Achern",
+      "dep": "06:25",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Achern",
+        "to": "работа",
+        "dep": "06:58",
+        "arr": "07:36",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 71
+     },
+     {
+      "kind": "велосипед",
+      "min": 62,
+      "changes": 0,
+      "km": 15.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 62
+       }
+      ],
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 115,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 24,
+      "end_stop": "Großweier Seehotel",
+      "dep": "06:32",
+      "arr": "08:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Gamshurst Ziegelhütte",
+        "dep": "07:16",
+        "arr": "07:31",
+        "wait": 4,
+        "min": 15
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Gamshurst Ziegelhütte",
+        "to": "Großweier Seehotel",
+        "dep": "08:02",
+        "arr": "08:04",
+        "wait": null,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Großweier Seehotel",
+        "to": "работа",
+        "dep": "08:04",
+        "arr": "08:27",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 133
+     }
+    ],
+    "best": "транспорт",
+    "min": 71,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3588319027",
    "src": "Kleinanzeigen",
@@ -101867,7 +102233,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-971250516-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-971250516-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940819-S"
    ],
    "person": "mykyta"
   },
@@ -116004,7 +116371,11 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941141-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941386-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941147-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940866-S"
    ],
    "person": "mykyta"
   },
@@ -118896,7 +119267,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940900-S"
    ],
    "person": "mykyta"
   },
@@ -121001,7 +121373,8 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727341-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727423-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987721962-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727129-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727129-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940835-S"
    ],
    "person": "mykyta"
   },
@@ -122386,246 +122759,6 @@
     "best": "велосипед",
     "min": 11,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10000-1203722907-S",
-   "src": "Jobbörse",
-   "title": "Maschinenbediener/ Allrounder (m/w/d)",
-   "firma": "Rapp Präzisionstechnik GmbH",
-   "ort": "Bad Rippoldsau-Schapbach",
-   "street": "Rippoldsauer Str. 49",
-   "lat": 48.3966271,
-   "lon": 8.3110676,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1203722907-S",
-   "posted": "2025-09-10",
-   "desc": "Wir suchen zum nächstmöglichen Zeitpunkt einen **Maschinenbediener/ Allrounder (m/w/d) für unsere CNC-Fertigung** Sie sind für das Bedienen unserer CNC-Maschinen und für allgemein anfallende Tätigkeiten in der Fertigung zuständig. Haben Sie Interesse? Dann freuen wir uns auf Ihre Bewerbungsunterlagen.",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 22.5,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 134,
-      "changes": 2,
-      "min_wait": 6,
-      "walk_end": 2,
-      "end_stop": "Schapbach Fabrik",
-      "dep": "05:21",
-      "arr": "07:35",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Wolfach",
-        "dep": "05:54",
-        "arr": "06:26",
-        "wait": 6,
-        "min": 32
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7266",
-        "from": "Wolfach",
-        "to": "Schapbach Fabrik",
-        "dep": "07:10",
-        "arr": "07:34",
-        "wait": 44,
-        "min": 24
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Schapbach Fabrik",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:35",
-        "min": 2
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 140
-     },
-     {
-      "kind": "как в приложении",
-      "min": 127,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 2,
-      "end_stop": "Schapbach Fabrik",
-      "dep": "17:36",
-      "arr": "19:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "17:36",
-        "arr": "17:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "17:47",
-        "arr": "18:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Wolfach",
-        "dep": "18:41",
-        "arr": "19:14",
-        "wait": 38,
-        "min": 33
-       },
-       {
-        "walk": false,
-        "mode": "Freizeitbus",
-        "line": "F 13",
-        "from": "Wolfach",
-        "to": "Schapbach Fabrik",
-        "dep": "19:18",
-        "arr": "19:42",
-        "wait": 4,
-        "min": 24
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Schapbach Fabrik",
-        "to": "работа",
-        "dep": "19:42",
-        "arr": "19:43",
-        "min": 2
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 145
-     },
-     {
-      "kind": "велосипед",
-      "min": 141,
-      "changes": 0,
-      "km": 34.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 141
-       }
-      ],
-      "risky": false,
-      "score": 262
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 620,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 594,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "17:36",
-      "arr": "03:56",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "17:36",
-        "arr": "17:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "17:47",
-        "arr": "18:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "18:03",
-        "arr": "03:56",
-        "min": 594
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 620
-     }
-    ],
-    "best": "транспорт",
-    "min": 134,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
@@ -136476,7 +136609,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3579274916-247-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3583778795-247-8038"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3583778795-247-8038",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3588502658-247-8045"
    ],
    "person": "mykyta"
   },
@@ -136652,7 +136786,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045"
    ],
    "person": "mykyta"
   },
@@ -147794,7 +147929,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045"
    ],
    "person": "Марина"
   },
@@ -167092,7 +167228,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982324868-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-982324868-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940819-S"
    ],
    "person": "Марина"
   },
@@ -169083,7 +169220,11 @@
    "ru": "",
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968176143-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941141-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941386-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987941147-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940866-S"
    ],
    "person": "Марина"
   },
@@ -170844,7 +170985,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-968175906-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940900-S"
    ],
    "person": "Марина"
   },
@@ -172032,7 +172174,8 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727341-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727423-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987721962-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727129-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727129-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987940835-S"
    ],
    "person": "Марина"
   },
