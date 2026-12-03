@@ -1,9 +1,259 @@
 {
- "generated": "2026-12-03T18:59",
+ "generated": "2026-12-03T21:28",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1223,
+ "count": 1225,
  "items": [
+  {
+   "id": "marina:ka_3589571321",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Oberkirch",
+   "firma": "Talentspring Academy",
+   "ort": "Oberkirch",
+   "plz": "77704",
+   "street": "",
+   "lat": 48.5216194,
+   "lon": 8.0670732,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-oberkirch/3589571321-247-8226",
+   "posted": "2026-12-03",
+   "posted_time": "19:04",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. DAS BRINGST DU MIT ✓ Mindestens 18 Jahre ✓ Gute Deutschkenntnisse Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Oberkirch und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 1.6,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Lust drauf?",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-03T20:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 11,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 11
+       }
+      ],
+      "risky": false,
+      "score": 11
+     },
+     {
+      "kind": "транспорт",
+      "min": 26,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 12,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:26",
+      "arr": "07:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:26",
+        "arr": "07:34",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": null,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:52",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 26
+     },
+     {
+      "kind": "пешком",
+      "min": 29,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 29
+       }
+      ],
+      "risky": false,
+      "score": 29
+     }
+    ],
+    "best": "велосипед",
+    "min": 11,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3589571321",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Oberkirch",
+   "firma": "Talentspring Academy",
+   "ort": "Oberkirch",
+   "plz": "77704",
+   "street": "",
+   "lat": 48.5216194,
+   "lon": 8.0670732,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-oberkirch/3589571321-247-8226",
+   "posted": "2026-12-03",
+   "posted_time": "19:04",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. DAS BRINGST DU MIT ✓ Mindestens 18 Jahre ✓ Gute Deutschkenntnisse Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Oberkirch und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 1.6,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Lust drauf?",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-03T20:08",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 11,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 11
+       }
+      ],
+      "risky": false,
+      "score": 11
+     },
+     {
+      "kind": "транспорт",
+      "min": 26,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 12,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:26",
+      "arr": "07:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:26",
+        "arr": "07:34",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": null,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:52",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 26
+     },
+     {
+      "kind": "пешком",
+      "min": 29,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 29
+       }
+      ],
+      "risky": false,
+      "score": 29
+     }
+    ],
+    "best": "велосипед",
+    "min": 11,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_14471-2GOC61GMBP4Y8D2E-S",
    "src": "Jobbörse",
