@@ -1,9 +1,159 @@
 {
- "generated": "2026-12-03T17:54",
+ "generated": "2026-12-03T18:59",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1222,
+ "count": 1223,
  "items": [
+  {
+   "id": "marina:ba_14471-2GOC61GMBP4Y8D2E-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) ab 15,00€/h",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Appenweier",
+   "street": "",
+   "lat": 48.542563334,
+   "lon": 7.990583587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-2GOC61GMBP4Y8D2E-S",
+   "posted": "2026-12-03",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Appenweier suchen wir Dich als Produktionsmitarbeiter (m/w/d) Standort: Appenweier Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Bedienung und Überwachung der Produktionsanlagen - Durchführung von Prüfungen und Materialabrechnungen sowie Sicherstellung der Dokumentation - Reinigung der benutzten Anlagen, Geräte und Räume Das bringst Du mit: - Technische Kenntnisse sind von Vorteil - Gute Deutschkenntnisse - Bereitschaft zur Arbeit im Drei-Schicht-Betrieb Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 6.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-03T18:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 34,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 13,
+      "end_stop": "Appenweier Oberkircher Straße",
+      "dep": "23:37",
+      "arr": "00:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "23:37",
+        "arr": "23:44",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Appenweier Oberkircher Straße",
+        "dep": "23:44",
+        "arr": "23:58",
+        "wait": null,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier Oberkircher Straße",
+        "to": "работа",
+        "dep": "23:58",
+        "arr": "00:10",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 34
+     },
+     {
+      "kind": "велосипед",
+      "min": 38,
+      "changes": 0,
+      "km": 9.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 38
+       }
+      ],
+      "risky": false,
+      "score": 56
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 145,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 119,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "07:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "07:46",
+        "min": 119
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 145
+     }
+    ],
+    "best": "транспорт",
+    "min": 34,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ba_14471-FW7C41OAU7UM6Z34-S",
    "src": "Jobbörse",
@@ -161453,9 +161603,7 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-984825298-S"
-   ],
+   "also_urls": [],
    "person": "Марина"
   },
   {
@@ -166021,156 +166169,6 @@
     "min": 47,
     "changes": 1
    },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_14471-AGH9UL0VQBBIE0IV-S",
-   "src": "Jobbörse",
-   "title": "Produktionsmitarbeiter (m/w/d) ab 15,00€/h",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Appenweier",
-   "street": "",
-   "lat": 48.542563334,
-   "lon": 7.990583587,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-AGH9UL0VQBBIE0IV-S",
-   "posted": "2026-11-03",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Appenweier suchen wir Dich als Produktionsmitarbeiter (m/w/d) Standort: Appenweier Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Bedienung und Überwachung der Produktionsanlagen - Durchführung von Prüfungen und Materialabrechnungen sowie Sicherstellung der Dokumentation - Reinigung der benutzten Anlagen, Geräte und Räume Das bringst Du mit: - Technische Kenntnisse sind von Vorteil - Gute Deutschkenntnisse - Bereitschaft zur Arbeit im Drei-Schicht-Betrieb Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 6.8,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 13,
-      "end_stop": "Appenweier Oberkircher Straße",
-      "dep": "23:37",
-      "arr": "00:10",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Oberkircher Straße",
-        "dep": "23:44",
-        "arr": "23:58",
-        "wait": null,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Oberkircher Straße",
-        "to": "работа",
-        "dep": "23:58",
-        "arr": "00:10",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     },
-     {
-      "kind": "велосипед",
-      "min": 38,
-      "changes": 0,
-      "km": 9.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 38
-       }
-      ],
-      "risky": false,
-      "score": 56
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 145,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 119,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:46",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:46",
-        "min": 119
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 145
-     }
-    ],
-    "best": "транспорт",
-    "min": 34,
-    "changes": 0
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "Deiner Sprache",
-   "ru": "",
    "status": "open",
    "also_urls": [],
    "person": "Марина"
@@ -186474,6 +186472,190 @@
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/17907-44405346-827-S"
    ],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3560401387",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d) in Schwanau in Teilzeit",
+   "firma": "Geiger FM Süd-West GmbH",
+   "ort": "Schwanau",
+   "plz": "77963",
+   "street": "",
+   "lat": 48.3649357,
+   "lon": 7.7639382,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-in-schwanau-in-teilzeit/3560401387-109-8038",
+   "posted": "2026-11-03",
+   "posted_time": "10:38",
+   "desc": "Für unser Objekt in Schwanau suchen wir eine zuverlässige, freundliche Reinigungskraft in Teilzeit. Ihre Chance: • Arbeitszeiten Montag bis Freitag ab 15.00 Uhr • Unkomplizierte Arbeitszeitverwaltung durch digitale Zeiterfassung • Mitarbeit in einem freundlichen Team • Einarbeitung durch erfahrene Kollegen und Kolleginnen • Objektspezifische Schulungen • Leistungsgerechte und pünktliche Vergütung – unsere Garantie: Tariftreue! Ihre Tätigkeit: • Hygienische Reinigung der Räumlichkeiten • Werterhaltung unserer Ausstattung • Fachgerechte Beseitigung von Abfällen • Wirtschaftliche Energie und Materialverwendung Ihr Profil: • Sinn für Ordnung und Sauberkeit • Gewissenhafte und gründliche Arbeitsweise • Freundlichkeit und Zuverlässigkeit • Teamfähigkeit und Motivation Bitte bewerben Sie sich bei Ihrer persönlichen Ansprechperson Herr Kotaranin unter der Rufnummer 0171 8336 976. Wenn Sie sich per Mail bewerben, nennen Sie bitte auch Ihre Telefonnummer, damit wir Sie persönlich kontaktieren können. Vielen Dank.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 29.8,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 102,
+      "changes": 2,
+      "min_wait": 3,
+      "walk_end": 11,
+      "end_stop": "Allmannsweier Oberdorf",
+      "dep": "17:36",
+      "arr": "19:19",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "17:36",
+        "arr": "17:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "17:47",
+        "arr": "18:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "18:06",
+        "arr": "18:16",
+        "wait": 3,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Ottenheim Schule",
+        "dep": "18:44",
+        "arr": "18:57",
+        "wait": 28,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Ottenheim Schule",
+        "to": "Allmannsweier Oberdorf",
+        "dep": "18:59",
+        "arr": "19:08",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Allmannsweier Oberdorf",
+        "to": "работа",
+        "dep": "19:08",
+        "arr": "19:19",
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 120
+     },
+     {
+      "kind": "велосипед",
+      "min": 172,
+      "changes": 0,
+      "km": 42.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 172
+       }
+      ],
+      "risky": false,
+      "score": 324
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 324,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 298,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "20:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "20:01",
+        "min": 298
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 324
+     }
+    ],
+    "best": "транспорт",
+    "min": 102,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
    "person": "Марина"
   },
   {
