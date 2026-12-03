@@ -1,9 +1,631 @@
 {
- "generated": "2026-12-03T14:26",
+ "generated": "2026-12-03T15:34",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1214,
+ "count": 1218,
  "items": [
+  {
+   "id": "marina:ba_12384-988227564-S",
+   "src": "Jobbörse",
+   "title": "Lagerhelfer (m/w/d)",
+   "firma": "Actief Personalmanagment GmbH Achern",
+   "ort": "Appenweier",
+   "street": "",
+   "lat": 48.542563334,
+   "lon": 7.990583587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988227564-S",
+   "posted": "2026-12-03",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Für unseren Kunden im Raum Appenweier suchen wir einen Lagerhelfer (m/w/d) Warenannahme und -kontrolle Ein- und Auslagerung von Gütern Bestandsverwaltung und -überwachung Kommissionierung von Bestellungen Unterstützung bei Inventur und Verpackung Sicherstellung der Sauberkeit und Ordnung im Lager #### Anforderung `Erfahrung im Lagerbetrieb Flexibilität für 3-Schicht-System Zuverlässigkeit und Teamfähigkeit Deutschkenntnisse ab B2 ` #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 6.8,
+   "de": "нужен",
+   "de_txt": "Anforderung `Erfahrung im Lagerbetrieb Flexibilität für 3-Schicht-System Zuverlässigkeit und Teamfähigkeit Deutschkenntnisse ab B2 `",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-03T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 34,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 13,
+      "end_stop": "Appenweier Oberkircher Straße",
+      "dep": "23:37",
+      "arr": "00:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "23:37",
+        "arr": "23:44",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Appenweier Oberkircher Straße",
+        "dep": "23:44",
+        "arr": "23:58",
+        "wait": null,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier Oberkircher Straße",
+        "to": "работа",
+        "dep": "23:58",
+        "arr": "00:10",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 34
+     },
+     {
+      "kind": "велосипед",
+      "min": 38,
+      "changes": 0,
+      "km": 9.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 38
+       }
+      ],
+      "risky": false,
+      "score": 56
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 145,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 119,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "07:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "07:46",
+        "min": 119
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 145
+     }
+    ],
+    "best": "транспорт",
+    "min": 34,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_10001-1004108550-S",
+   "src": "Jobbörse",
+   "title": "Referent Verpackungsmanagement & Regulatory Affairs (m/w/d)",
+   "firma": "VIVIL A.Müller",
+   "ort": "Offenburg",
+   "street": "Moltkestr. 33",
+   "lat": 48.467174311,
+   "lon": 7.955432361,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108550-S",
+   "posted": "2026-12-03",
+   "desc": "## **Gestalten Sie die Verpackung von morgen!** Seit 1903 sorgt VIVIL für Erfrischung und Vitalität – unterwegs, im Büro und für zwischendurch. Als familiengeführtes Unternehmen verbinden wir Tradition mit modernen Ideen und entwickeln unsere Produkte und Prozesse kontinuierlich weiter. Für unseren Standort in Offenburg suchen wir eine engagierte Persönlichkeit, die unser Verpackungsmanagement zukunftsorientiert gestaltet. Im Mittelpunkt steht die Umsetzung der neuen EU-Verpackungsverordnung (PPWR). Darüber hinaus übernehmen Sie Verantwortung für lebensmittelrechtliche Anforderungen, Verpackungskonformität und Druckdatenfreigaben. ## **Ihre Aufgaben** **Verpackungsmanagement & Nachhaltigkeit – Sie machen unsere Verpackungen fit für die Zukunft** - Sie verantworten die Umsetzung der EU-Verpackungsverordnung (PPWR) bei VIVIL. Dazu analysieren Sie unser Verpackungsportfolio, schaffen eine zentrale Datenbasis für alle Packmittel, entwickeln eine Umsetzungsroadmap und behalten relevante Fristen im Blick. - Sie treiben die Recyclingfähigkeit unserer Verpackungen voran und setzen Anforderungen an Rezyklatanteile, Leerraum und Kennzeichnung um. - Gemeinsam mit unseren Lieferanten entwickeln Sie materialreduzierte und recyclingfähige Verpackungslösungen und begleiten deren Erprobung auf unseren Verpackungsanlagen. - Sie optimieren unsere Lizenzentgelte im dualen System, liefern Daten für die Nachhaltigkeitsberichterstattung und bewerten Umweltaussagen auf unseren Verpackungen. **Regulatory Affairs – Sie behalten den rechtlichen Überblick** - Sie prüfen Verpackungstexte, Zutatenlisten, Nährwertangaben und Werbeaussagen wie „ohne Zucker“ auf ihre lebensmittelrechtliche Konformität. - Sie bewerten Konformitätserklärungen und Spezifikationen unserer Lieferanten und stellen sicher, dass unsere Packmittel für den Lebensmittelkontakt geeignet sind. - Sie beobachten relevante gesetzliche Entwicklungen, insbesondere im Verpackungs- und Lebensmittelrecht sowie in unseren Exportmärkten, und leiten daraus konkrete Maßnahmen ab. - Sie bündeln rechtliche Fragestellungen aus den Fachabteilungen und koordinieren bei Bedarf die Zusammenarbeit mit externen Fachanwälten. - Sie sind Ansprechpartner bei Behördenanfragen und Beanstandungen. **Drucktechnik & Artwork – Sie sorgen für einen überzeugenden Auftritt** - Sie begleiten und bewerten unterschiedliche Druckverfahren wie Tief-, Flexo-, Offset- und Digitaldruck. - Sie beurteilen Druckfarben und Lacke hinsichtlich ihrer Eignung für Lebensmittelverpackungen. Sie koordinieren die Freigabe von Druckdaten und stimmen Pflichtangaben, Farben und Codes mit Marketing, Agenturen und Druckereien ab. ## **Das bringen Sie mit** - Sie haben ein Studium der Verpackungstechnik, Druck- und Medientechnik, Lebensmitteltechnologie oder Lebensmittelchemie mit entsprechendem Verpackungsbezug abgeschlossen. - Alternativ verfügen Sie über eine Ausbildung als Packmitteltechnologe oder Medientechnologe Druck, ergänzt durch eine passende Weiterbildung, beispielsweise zum Techniker. - Sie bringen mehrjährige Berufserfahrung, idealerweise rund fünf Jahre, in der Verpackungsentwicklung, im Regulatory Affairs oder Qualitätsmanagement mit – vorzugsweise in der Lebensmittelindustrie. - Sie kennen die PPWR, Design-for-Recycling-Anforderungen und die Nachhaltigkeitsbewertung von Verpackungen. - Sie verfügen über fundiertes Praxiswissen zu unterschiedlichen Packmitteln wie Folien, Faltschachteln und Verbunden sowie zu gängigen Druckverfahren. - Sie besitzen Kenntnisse im Lebensmittel- und Verpackungsrecht oder sind motiviert, sich gezielt in diese Themen einzuarbeiten. - Sie arbeiten strukturiert, eigenständig und lösungsorientiert und verstehen es, unterschiedliche Fachbereiche zusammenzubringen. - Sie arbeiten strukturiert, eigenständig und lösungsorientiert und verstehen es, unterschiedliche Fachbereiche zusammenzubringen. - Sie kommunizieren sicher mit Lieferanten, Agenturen, Behörden und Kollegen – auf Deutsch und Englisch. ## **Das erwartet Sie bei VIVIL** - Ein namhafter Arbeitgeber mit über 120 Jahren Tradition - Ein zukunftsorientierter Arbeitsplatz mit viel Gestaltungsspielraum - Die Möglichkeit, die nachhaltige Weiterentwicklung unserer Verpackungen aktiv voranzutreiben. - Individuelle Aus-, Fort- und Weiterbildungsmöglichkeiten - Ein familiengeführtes Unternehmen mit kurzen Wegen und einem kollegialen Miteinander. - Leistungsgerechte Vergütung - Flexible Arbeitszeiten - Einen festen Arbeitsplatz an unserem Standort in Offenburg. Die Position ist ausschließlich vor Ort vorgesehen; Homeoffice ist nicht möglich. ## **Lust auf eine Aufgabe mit Geschmack?** Dann werden Sie Teil unseres Teams und gestalten Sie die Zukunft von VIVIL aktiv mit. Wir freuen uns auf Ihre Bewerbung.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 11.7,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "rnativ verfügen Sie über eine Ausbildung als Packmitteltechnologe oder Medientechnologe Druck, ergänzt d",
+   "prof": true,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-03T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 18,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:06",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 44,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 3,
+      "end_stop": "Offenburg Kulturforum",
+      "dep": "07:23",
+      "arr": "08:08",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:34",
+        "arr": "07:50",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Kulturforum",
+        "dep": "08:00",
+        "arr": "08:05",
+        "wait": 10,
+        "min": 5
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Kulturforum",
+        "to": "работа",
+        "dep": "08:05",
+        "arr": "08:08",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 47
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_12384-988227564-S",
+   "src": "Jobbörse",
+   "title": "Lagerhelfer (m/w/d)",
+   "firma": "Actief Personalmanagment GmbH Achern",
+   "ort": "Appenweier",
+   "street": "",
+   "lat": 48.542563334,
+   "lon": 7.990583587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988227564-S",
+   "posted": "2026-12-03",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Für unseren Kunden im Raum Appenweier suchen wir einen Lagerhelfer (m/w/d) Warenannahme und -kontrolle Ein- und Auslagerung von Gütern Bestandsverwaltung und -überwachung Kommissionierung von Bestellungen Unterstützung bei Inventur und Verpackung Sicherstellung der Sauberkeit und Ordnung im Lager #### Anforderung `Erfahrung im Lagerbetrieb Flexibilität für 3-Schicht-System Zuverlässigkeit und Teamfähigkeit Deutschkenntnisse ab B2 ` #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: achern@actief-personal.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 6.8,
+   "de": "нужен",
+   "de_txt": "Anforderung `Erfahrung im Lagerbetrieb Flexibilität für 3-Schicht-System Zuverlässigkeit und Teamfähigkeit Deutschkenntnisse ab B2 `",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-03T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 34,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 13,
+      "end_stop": "Appenweier Oberkircher Straße",
+      "dep": "23:37",
+      "arr": "00:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "23:37",
+        "arr": "23:44",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Appenweier Oberkircher Straße",
+        "dep": "23:44",
+        "arr": "23:58",
+        "wait": null,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier Oberkircher Straße",
+        "to": "работа",
+        "dep": "23:58",
+        "arr": "00:10",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 34
+     },
+     {
+      "kind": "велосипед",
+      "min": 38,
+      "changes": 0,
+      "km": 9.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 38
+       }
+      ],
+      "risky": false,
+      "score": 56
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 145,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 119,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "07:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "07:46",
+        "min": 119
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 145
+     }
+    ],
+    "best": "транспорт",
+    "min": 34,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10001-1004108550-S",
+   "src": "Jobbörse",
+   "title": "Referent Verpackungsmanagement & Regulatory Affairs (m/w/d)",
+   "firma": "VIVIL A.Müller",
+   "ort": "Offenburg",
+   "street": "Moltkestr. 33",
+   "lat": 48.467174311,
+   "lon": 7.955432361,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004108550-S",
+   "posted": "2026-12-03",
+   "desc": "## **Gestalten Sie die Verpackung von morgen!** Seit 1903 sorgt VIVIL für Erfrischung und Vitalität – unterwegs, im Büro und für zwischendurch. Als familiengeführtes Unternehmen verbinden wir Tradition mit modernen Ideen und entwickeln unsere Produkte und Prozesse kontinuierlich weiter. Für unseren Standort in Offenburg suchen wir eine engagierte Persönlichkeit, die unser Verpackungsmanagement zukunftsorientiert gestaltet. Im Mittelpunkt steht die Umsetzung der neuen EU-Verpackungsverordnung (PPWR). Darüber hinaus übernehmen Sie Verantwortung für lebensmittelrechtliche Anforderungen, Verpackungskonformität und Druckdatenfreigaben. ## **Ihre Aufgaben** **Verpackungsmanagement & Nachhaltigkeit – Sie machen unsere Verpackungen fit für die Zukunft** - Sie verantworten die Umsetzung der EU-Verpackungsverordnung (PPWR) bei VIVIL. Dazu analysieren Sie unser Verpackungsportfolio, schaffen eine zentrale Datenbasis für alle Packmittel, entwickeln eine Umsetzungsroadmap und behalten relevante Fristen im Blick. - Sie treiben die Recyclingfähigkeit unserer Verpackungen voran und setzen Anforderungen an Rezyklatanteile, Leerraum und Kennzeichnung um. - Gemeinsam mit unseren Lieferanten entwickeln Sie materialreduzierte und recyclingfähige Verpackungslösungen und begleiten deren Erprobung auf unseren Verpackungsanlagen. - Sie optimieren unsere Lizenzentgelte im dualen System, liefern Daten für die Nachhaltigkeitsberichterstattung und bewerten Umweltaussagen auf unseren Verpackungen. **Regulatory Affairs – Sie behalten den rechtlichen Überblick** - Sie prüfen Verpackungstexte, Zutatenlisten, Nährwertangaben und Werbeaussagen wie „ohne Zucker“ auf ihre lebensmittelrechtliche Konformität. - Sie bewerten Konformitätserklärungen und Spezifikationen unserer Lieferanten und stellen sicher, dass unsere Packmittel für den Lebensmittelkontakt geeignet sind. - Sie beobachten relevante gesetzliche Entwicklungen, insbesondere im Verpackungs- und Lebensmittelrecht sowie in unseren Exportmärkten, und leiten daraus konkrete Maßnahmen ab. - Sie bündeln rechtliche Fragestellungen aus den Fachabteilungen und koordinieren bei Bedarf die Zusammenarbeit mit externen Fachanwälten. - Sie sind Ansprechpartner bei Behördenanfragen und Beanstandungen. **Drucktechnik & Artwork – Sie sorgen für einen überzeugenden Auftritt** - Sie begleiten und bewerten unterschiedliche Druckverfahren wie Tief-, Flexo-, Offset- und Digitaldruck. - Sie beurteilen Druckfarben und Lacke hinsichtlich ihrer Eignung für Lebensmittelverpackungen. Sie koordinieren die Freigabe von Druckdaten und stimmen Pflichtangaben, Farben und Codes mit Marketing, Agenturen und Druckereien ab. ## **Das bringen Sie mit** - Sie haben ein Studium der Verpackungstechnik, Druck- und Medientechnik, Lebensmitteltechnologie oder Lebensmittelchemie mit entsprechendem Verpackungsbezug abgeschlossen. - Alternativ verfügen Sie über eine Ausbildung als Packmitteltechnologe oder Medientechnologe Druck, ergänzt durch eine passende Weiterbildung, beispielsweise zum Techniker. - Sie bringen mehrjährige Berufserfahrung, idealerweise rund fünf Jahre, in der Verpackungsentwicklung, im Regulatory Affairs oder Qualitätsmanagement mit – vorzugsweise in der Lebensmittelindustrie. - Sie kennen die PPWR, Design-for-Recycling-Anforderungen und die Nachhaltigkeitsbewertung von Verpackungen. - Sie verfügen über fundiertes Praxiswissen zu unterschiedlichen Packmitteln wie Folien, Faltschachteln und Verbunden sowie zu gängigen Druckverfahren. - Sie besitzen Kenntnisse im Lebensmittel- und Verpackungsrecht oder sind motiviert, sich gezielt in diese Themen einzuarbeiten. - Sie arbeiten strukturiert, eigenständig und lösungsorientiert und verstehen es, unterschiedliche Fachbereiche zusammenzubringen. - Sie arbeiten strukturiert, eigenständig und lösungsorientiert und verstehen es, unterschiedliche Fachbereiche zusammenzubringen. - Sie kommunizieren sicher mit Lieferanten, Agenturen, Behörden und Kollegen – auf Deutsch und Englisch. ## **Das erwartet Sie bei VIVIL** - Ein namhafter Arbeitgeber mit über 120 Jahren Tradition - Ein zukunftsorientierter Arbeitsplatz mit viel Gestaltungsspielraum - Die Möglichkeit, die nachhaltige Weiterentwicklung unserer Verpackungen aktiv voranzutreiben. - Individuelle Aus-, Fort- und Weiterbildungsmöglichkeiten - Ein familiengeführtes Unternehmen mit kurzen Wegen und einem kollegialen Miteinander. - Leistungsgerechte Vergütung - Flexible Arbeitszeiten - Einen festen Arbeitsplatz an unserem Standort in Offenburg. Die Position ist ausschließlich vor Ort vorgesehen; Homeoffice ist nicht möglich. ## **Lust auf eine Aufgabe mit Geschmack?** Dann werden Sie Teil unseres Teams und gestalten Sie die Zukunft von VIVIL aktiv mit. Wir freuen uns auf Ihre Bewerbung.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.7,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "rnativ verfügen Sie über eine Ausbildung als Packmitteltechnologe oder Medientechnologe Druck, ergänzt d",
+   "prof": true,
+   "agency": false,
+   "kind": "Сортировка / упаковка",
+   "first_seen": "2026-12-03T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 18,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:06",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 44,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 3,
+      "end_stop": "Offenburg Kulturforum",
+      "dep": "07:23",
+      "arr": "08:08",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:34",
+        "arr": "07:50",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Kulturforum",
+        "dep": "08:00",
+        "arr": "08:05",
+        "wait": 10,
+        "min": 5
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Kulturforum",
+        "to": "работа",
+        "dep": "08:05",
+        "arr": "08:08",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 47
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10000-1208897427-S",
    "src": "Jobbörse",
@@ -4605,7 +5227,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988226428-S"
+   ],
    "person": "Марина"
   },
   {
@@ -5099,7 +5723,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988226428-S"
+   ],
    "person": "mykyta"
   },
   {
