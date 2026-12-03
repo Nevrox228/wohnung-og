@@ -1,9 +1,193 @@
 {
- "generated": "2026-12-03T15:34",
+ "generated": "2026-12-03T16:47",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1218,
+ "count": 1220,
  "items": [
+  {
+   "id": "mykyta:ka_3530766624",
+   "src": "Kleinanzeigen",
+   "title": "Nebenjob / Minijob als Schwimmtrainer (m/w/d) in Baiersbronn",
+   "firma": "WasserChampions - Nordic Consulting GmbH",
+   "ort": "Baiersbronn",
+   "plz": "72270",
+   "street": "",
+   "lat": 48.5416972,
+   "lon": 8.3252756,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nebenjob-minijob-als-schwimmtrainer-m-w-d-in-baiersbronn/3530766624-107-8719",
+   "posted": "2026-12-03",
+   "posted_time": "16:07",
+   "desc": "Du bist gerne im Wasser, magst Kinder und suchst einen Nebenjob, der dir Spaß macht? Bei uns verdienst du 18 bis 22 Euro pro Stunde und bringst Kindern das Schwimmen bei. Du hast noch nie einen Schwimmkurs gegeben? Kein Problem. Wir zeigen dir, wie du Kindern das Schwimmen beibringst, und bereiten dich gezielt auf deinen ersten Einsatz vor. Für unsere geplanten Kinderschwimmkurse in Baiersbronn suchen wir Schwimmtrainer (m/w/d) auf Minijobbasis. Das erwartet dich bei uns • 18 bis 22 Euro pro Stunde • Feste, gemeinsam abgestimmte Arbeitszeiten • Einsätze am Nachmittag oder am Wochenende • Schulung und persönliche Vorbereitung auf deine Tätigkeit als Schwimmtrainer • Kleine Kindergruppen mit jeweils zwei Schwimmtrainern • Feste Ansprechpartner, die dich bei deiner Arbeit unterstützen Deine Aufgaben Gemeinsam mit einem zweiten Schwimmtrainer begleitest du Kinder auf ihrem Weg zum sicheren Schwimmen. Du bist mit ihnen im Wasser, zeigst ihnen Übungen, hilfst ihnen bei den ersten Schwimmbewegungen und ermutigst sie, sich immer mehr zuzutrauen. Die Organisation der Kurse, die Buchungen und die allgemeine Kommunikation mit den Eltern übernimmt unsere Zentrale. Du kannst dich auf die Kinder und deinen Schwimmkurs konzentrieren. Das solltest du mitbringen • Du bist mindestens 18 Jahre alt. • Du kannst sicher schwimmen. • Du hast Freude am Umgang mit Kindern. • Du bist geduldig, aufmerksam und zuverlässig. Du benötigst bei deiner Bewerbung weder eine Schwimmlehrerausbildung noch einen Rettungsschwimmerschein. In unserer WasserChampions Akademie vermitteln wir dir das notwendige Wissen und bereiten dich auf deine Tätigkeit vor. Wir unterstützen dich dabei, die erforderlichen Nachweise zur Rettungsfähigkeit und Ersten Hilfe zu erwerben. Diese benötigst du vor deinem ersten Einsatz. Wer wir sind WasserChampions ist eine deutschlandweit tätige Schwimmschule für Kinder. Wir möchten Kindern frühzeitig die Möglichkeit geben, schwimmen zu lernen und Vertrauen ins Wasser zu entwickeln. Dafür bauen wir unser Team an zahlreichen Standorten aus. Interesse? Dann lernen wir uns kennen. Ob Student, Berufstätiger oder Wiedereinsteiger: Wenn du gerne mit Kindern arbeitest und dich im Wasser wohlfühlst, freuen wir uns auf deine Bewerbung. Die Bewerbung dauert nur 60 Sekunden. Einen Lebenslauf oder ein Anschreiben benötigst du zunächst nicht. Bewirb dich direkt über den Bewerbungslink in dieser Anzeige.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-03T16:10",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 190,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 59,
+      "end_stop": "Mitteltal Lamm",
+      "dep": "16:36",
+      "arr": "19:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:15",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Ruhestein",
+        "dep": "17:21",
+        "arr": "18:00",
+        "wait": 6,
+        "min": 39
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "200",
+        "from": "Ruhestein",
+        "to": "Mitteltal Lamm",
+        "dep": "18:32",
+        "arr": "18:48",
+        "wait": 32,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Mitteltal Lamm",
+        "to": "работа",
+        "dep": "18:48",
+        "arr": "19:46",
+        "min": 59
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 199
+     },
+     {
+      "kind": "велосипед",
+      "min": 121,
+      "changes": 0,
+      "km": 29.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 121
+       }
+      ],
+      "risky": false,
+      "score": 222
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 570,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 544,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "14:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "14:52",
+        "min": 544
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 570
+     }
+    ],
+    "best": "транспорт",
+    "min": 190,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_12384-988227564-S",
    "src": "Jobbörse",
@@ -106620,7 +106804,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727293-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727293-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988230196-S"
    ],
    "person": "mykyta"
   },
@@ -113607,191 +113792,6 @@
    },
    "status": "open",
    "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_14471-7J9FJX5L7LL2LTI1-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer/Staplerfahrer (m/w/d)",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-7J9FJX5L7LL2LTI1-S",
-   "posted": "2026-11-03",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Kommissionierer/Staplerfahrer (m/w/d) Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Kommissionieren von Kundenaufträgen nach Vorgabe - Arbeiten mit Pick-up- oder Lagerverwaltungssystemen - Sortier- und Verpackungsarbeiten - Fahren von Staplern im Hochregallager - Ein- und Auslagern von Waren im Hochregal - Sicherstellung von Ordnung und Sauberkeit im Lagerbereich Das bringst Du mit: - Erfahrung im Lager oder in der Kommissionierung wünschenswert - Gültiger Staplerschein erforderlich - Sorgfältige, zuverlässige und selbstständige Arbeitsweise - Teamfähigkeit und Flexibilität - Bereitschaft zur Schichtarbeit - Gute Deutschkenntnisse von Vorteil Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 18.4,
-   "de": "немного",
-   "de_txt": "Gute Deutschkenntnisse von Vorteil Unser Angebot:",
-   "help": "Deiner Sprache",
-   "ru": "",
-   "prof_txt": "Gültiger Staplerschein erforderlich",
-   "prof": true,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/kommissionierer-staplerfahrer-m-w-d-064947817"
-   ],
    "person": "mykyta"
   },
   {
@@ -144028,6 +144028,191 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ba_14471-6MSFGJ2M7BNET4CJ-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer/Staplerfahrer (m/w/d)",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-6MSFGJ2M7BNET4CJ-S",
+   "posted": "2026-12-03",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Kommissionierer/Staplerfahrer (m/w/d) Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Kommissionieren von Kundenaufträgen nach Vorgabe - Arbeiten mit Pick-up- oder Lagerverwaltungssystemen - Sortier- und Verpackungsarbeiten - Fahren von Staplern im Hochregallager - Ein- und Auslagern von Waren im Hochregal - Sicherstellung von Ordnung und Sauberkeit im Lagerbereich Das bringst Du mit: - Erfahrung im Lager oder in der Kommissionierung wünschenswert - Gültiger Staplerschein erforderlich - Sorgfältige, zuverlässige und selbstständige Arbeitsweise - Teamfähigkeit und Flexibilität - Bereitschaft zur Schichtarbeit - Gute Deutschkenntnisse von Vorteil Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "немного",
+   "de_txt": "Gute Deutschkenntnisse von Vorteil Unser Angebot:",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "Gültiger Staplerschein erforderlich",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.jobware.de/job/kommissionierer-staplerfahrer-m-w-d-064947817"
+   ],
+   "person": "mykyta"
+  },
+  {
    "id": "marina:ka_3542223589",
    "src": "Kleinanzeigen",
    "title": "Produktionsmitarbeiter (m/w/d) in 2-3 Schicht (29145404)",
@@ -170406,7 +170591,8 @@
    "ru": "",
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727293-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-987727293-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-988230196-S"
    ],
    "person": "Марина"
   },
@@ -187999,6 +188185,190 @@
     "best": "транспорт",
     "min": 90,
     "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3530766624",
+   "src": "Kleinanzeigen",
+   "title": "Nebenjob/Minijob Schwimmlehrer & Helfer (m/w/d) in Baiersbronn",
+   "firma": "WasserChampions - Nordic Consulting GmbH",
+   "ort": "Baiersbronn",
+   "plz": "72270",
+   "street": "",
+   "lat": 48.5416972,
+   "lon": 8.3252756,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nebenjob-minijob-schwimmlehrer-helfer-m-w-d-in-baiersbronn/3530766624-107-8719",
+   "posted": "2026-11-03",
+   "posted_time": "16:08",
+   "desc": "Du bist gerne im Wasser und kannst gut mit Kindern umgehen? Dann haben wir bei WasserChampions vielleicht den richtigen Nebenjob für dich. Für unsere geplanten Kinderschwimmkurse in Baiersbronn suchen wir Schwimmlehrer und Schwimmlehrer-Helfer (m/w/d). Beide Tätigkeiten sind als Minijob vorgesehen. Du besitzt Rettungsschwimmer Silber und einen gültigen Erste-Hilfe-Nachweis? Dann kannst du bei uns Schwimmkurse leiten. Du schwimmst sicher und hast Freude daran, Kinder zu begleiten? Dann kommt die Helferrolle auch ohne Schwimmlehrerausbildung für dich infrage. Bei WasserChampions helfen wir Kindern, Vertrauen ins Wasser zu entwickeln und Schritt für Schritt schwimmen zu lernen. Dabei stehen Sicherheit, Geduld und verständliche Erklärungen im Mittelpunkt. Als Schwimmlehrer (m/w/d) Du übernimmst eine Kindergruppe und leitest die Schwimmstunden. Du erklärst Übungen, zeigst Bewegungen und unterstützt die Kinder entsprechend ihren Fähigkeiten. Du behältst die Gruppe aufmerksam im Blick, sorgst für einen sicheren Ablauf und trägst die fachliche Verantwortung. Ein Schwimmlehrer-Helfer steht dir dabei zur Seite. Voraussetzung sind Rettungsschwimmer Silber oder ein gleichwertiger anerkannter Nachweis sowie ein gültiger Erste-Hilfe-Nachweis. Beide Nachweise sind zwingend erforderlich. Du musst bisher nicht beruflich als Schwimmlehrer gearbeitet haben. Wichtig sind ein sicherer Umgang im Wasser, Verantwortungsbewusstsein und Zuverlässigkeit. Als Schwimmlehrer-Helfer (m/w/d) Du unterstützt die Kursleitung direkt im Wasser und hilfst den Kindern bei ihren Übungen. Vielleicht braucht ein Kind etwas mehr Zeit, um den Kopf unter Wasser zu nehmen. Ein anderes traut sich noch nicht, ohne Hilfe loszuschwimmen. Du begleitest solche Situationen geduldig und ermutigst die Kinder. Du setzt die Anweisungen der Kursleitung um und leitest keinen Schwimmkurs allein. Du solltest sicher schwimmen, aufmerksam sein und gerne mit Kindern arbeiten. Rettungsschwimmer Silber und ein Erste-Hilfe-Nachweis sind für Helfer keine Pflicht. Was dich bei WasserChampions erwartet Deine Einsatzzeiten stimmen wir miteinander ab. Die Kursbuchungen und die allgemeine Kommunikation mit den Eltern übernimmt unsere Zentrale. Du bekommst klare Kursabläufe und feste Ansprechpartner. Als Helfer wirst du vor deinem ersten Einsatz in deine Aufgaben eingewiesen. Direkt bewerben Du möchtest als Schwimmlehrer oder Helfer bei uns mitmachen? Dann bewirb dich direkt über den Bewerbungslink in dieser Anzeige. Du kennst jemanden, der gerne mit Kindern arbeitet oder sogar Rettungsschwimmer Silber hat? Dann leite die Anzeige gerne weiter.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.9,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 190,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 59,
+      "end_stop": "Mitteltal Lamm",
+      "dep": "16:36",
+      "arr": "19:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:15",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Ruhestein",
+        "dep": "17:21",
+        "arr": "18:00",
+        "wait": 6,
+        "min": 39
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "200",
+        "from": "Ruhestein",
+        "to": "Mitteltal Lamm",
+        "dep": "18:32",
+        "arr": "18:48",
+        "wait": 32,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Mitteltal Lamm",
+        "to": "работа",
+        "dep": "18:48",
+        "arr": "19:46",
+        "min": 59
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 199
+     },
+     {
+      "kind": "велосипед",
+      "min": 121,
+      "changes": 0,
+      "km": 29.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 121
+       }
+      ],
+      "risky": false,
+      "score": 222
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 570,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 544,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "14:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "14:52",
+        "min": 544
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 570
+     }
+    ],
+    "best": "транспорт",
+    "min": 190,
+    "changes": 3
    },
    "status": "open",
    "also_urls": [],
