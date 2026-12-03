@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:59",
+ "generated": "2026-12-03T08:40",
  "profile": {
   "name": "Mykyta Tkach",
   "home": "Oberkirch (77704)",
@@ -13,9 +13,9 @@
   ]
  },
  "counts": {
-  "all": 682,
-  "queue": 292,
-  "ai_focus": 367
+  "all": 684,
+  "queue": 294,
+  "ai_focus": 368
  },
  "jobs": [
   {
@@ -359,7 +359,8 @@
    "apply_email": "",
    "also_urls": [
     "https://de.linkedin.com/jobs/view/4497240592",
-    "https://de.linkedin.com/jobs/view/4497639271"
+    "https://de.linkedin.com/jobs/view/4497639271",
+    "https://de.linkedin.com/jobs/view/4497858550"
    ],
    "salary": "",
    "posted": "2026-12-01",
@@ -3135,6 +3136,36 @@
    "description": ""
   },
   {
+   "id": "li_4495441972",
+   "queue": true,
+   "missing_skills": [],
+   "nice_to_have_missing": [
+    "PyTorch"
+   ],
+   "status": "open",
+   "stars": 4,
+   "ai_focus": true,
+   "type": "Praktikum",
+   "track": "KI / Automatisierung",
+   "title": "Praktikum - Machine Learning für humanoide Roboter (w/m/d)",
+   "company": "AUDI AG",
+   "location": "Ingolstadt",
+   "distance_km": 246.5,
+   "remote": true,
+   "german_level": "normal",
+   "german_quote": "",
+   "video_in_job": false,
+   "source": "LinkedIn",
+   "url": "https://de.linkedin.com/jobs/view/4495441972",
+   "apply_url": "",
+   "apply_email": "",
+   "also_urls": [],
+   "salary": "",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-03T08:05",
+   "description": "Arbeitsumfeld Humanoide Roboter eröffnen neue Möglichkeiten für die Automatisierung anspruchsvoller Handhabungs- und Montageaufgaben. Damit solche Systeme auch unter veränderten Umgebungsbedingungen zuverlässig agieren können, werden zunehmend lernbasierte Verfahren und realitätsnahe Simulationen eingesetzt. In deinem Praktikum unterstützt du den Fachbereich Montage Technik bei der Entwicklung und Erprobung KI-basierter Roboterfähigkeiten. Im Mittelpunkt stehen der Aufbau einer durchgängigen Machine-Learning-Pipeline, das Training einer Robot-Policy in einer virtuellen Umgebung und die anschließende Übertragung auf eine reale humanoide Roboterplattform. Dabei arbeitest du an der Schnittstelle zwischen Machine Learning, Robotik und Simulation. Du gestaltest einen vollständigen Workflow von der Definition einer Trainingsaufgabe über das Training bis zur Validierung am realen Robotersystem mit. Aufgaben Du definierst eine geeignete Manipulations- und Trainingsaufgabe für eine humanoide Roboterplattform Du erfasst Trainingsdaten durch Teleoperation und bereitest diese für lernbasierte Verfahren auf Du baust eine durchgängige Machine-Learning-Trainingsumgebung auf und dokumentierst den zugehörigen Workflow Du wählst geeignete Lernverfahren aus und trainierst eine Robot-Policy für die definierte Aufgabe Du bewertest die Trainingsqualität sowie die Robustheit der erlernten Strategie unter variierenden Umgebungsbedingungen Du untersuchst geeignete Sim-to-Real-Methoden, beispielsweise die Variation relevanter Simulationsparameter, um die Übertragbarkeit auf das reale Robotersystem zu verbessern Du überträgst ausgewählte Policies auf einen realen humanoiden Roboter und vergleichst das Verhalten in Simulation und Realität Du bewertest die Ergebnisse und leitest Grenzen sowie Anwendungsmöglichkeiten für zukünftige Montageaufgaben ab Qualifikation Du bist als Student in Informatik, Robotik, Mechatronik, Elektrotechnik oder einem vergleichbaren Studiengang immatrikuliert Du verfügst über gute Deutschkenntnisse in Wort und Schrift sowie sichere Englischkenntnisse Du besitzt gute Programmierkenntnisse in Python Du bringst Grundlagen in Machine Learning, Robotik und Kinematik mit Du hast idealerweise bereits Erfahrungen mit Reinforcement Learning, neuronalen Netzen oder Deep Learning gesammelt Du besitzt Kenntnisse in PyTorch sowie in der robotischen Simulation, beispielsweise mit NVIDIA Isaac Sim Du bist mit Linux und grundlegenden Konzepten des Robot Operating System 2, kurz ROS 2, vertraut Du bringst Erfahrungen mit Sim-to-Real-Methoden, Domain Randomization, Vision-Language-Action-Modellen oder Teleoperation mit ins Team Du arbeitest strukturiert, dokumentierst deine Ergebnisse nachvollziehbar und bringst dich gerne in die fachübergreifende Zusammenarbeit ein Die Praktikumsstelle ist für 6 Monate zu besetzen. Den finalen Praktikumszeitraum vereinbarst du im Gespräch mit der Fachabteilung. Weitere Informationen Diese Stelle ist bei der AUDI AG in Ingolstadt zu"
+  },
+  {
    "id": "ba_15986-REF302289J-49fc401-S",
    "queue": true,
    "missing_skills": [],
@@ -4461,7 +4492,9 @@
    "url": "https://de.linkedin.com/jobs/view/4489977117",
    "apply_url": "",
    "apply_email": "",
-   "also_urls": [],
+   "also_urls": [
+    "https://de.linkedin.com/jobs/view/4495441410"
+   ],
    "salary": "",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T15:28",
@@ -8094,6 +8127,34 @@
    "posted": "2026-10-14",
    "first_seen": "2026-11-04T12:29",
    "description": ""
+  },
+  {
+   "id": "ba_13644-315550-S",
+   "queue": true,
+   "missing_skills": [],
+   "nice_to_have_missing": [],
+   "status": "open",
+   "stars": 3,
+   "ai_focus": false,
+   "type": "Werkstudent",
+   "track": "KI / Automatisierung",
+   "title": "Werkstudent im Prozess-Engineering (m/w/d)",
+   "company": "Web Computing",
+   "location": "Münster",
+   "distance_km": 382.5,
+   "remote": true,
+   "german_level": "sehr gut",
+   "german_quote": "",
+   "video_in_job": false,
+   "source": "Jobbörse",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315550-S",
+   "apply_url": "https://www.get-in-it.de/jobsuche/p315550?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-premium",
+   "apply_email": "",
+   "also_urls": [],
+   "salary": "",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-03T08:05",
+   "description": "## Hier gestaltest Du mit - Du erstellst und pflegst detaillierte Prozessdokumentationen mit Fluss- & BPMN-Diagrammen, Verfahrensanweisungen und Arbeitsanweisungen. - Du unterstützt bei der Analyse und Optimierung von Geschäftsprozessen. - Du verbesserst unsere internen Business- und Entwicklungsprozesse und unterstützst aktiv unsere hochqualifizierten Teams. - Enge Zusammenarbeit mit verschiedenen Fachbereichen, um Prozesse und Sicherheitsanforderungen zu analysieren und abzustimmen. - Programmieren von Process-Flows mit Automation Software wie Make | AI Workflow Automation Software & Tools. ## Folgendes bringst Du mit - Du befindest Dich aktuell in einem (Fach-)Hochschulstudium der (Wirtschafts-)Informatik oder einer ähnlichen geeigneten Fachrichtung. - Du verfügst bestenfalls über erste Erfahrungen mit Prozessdokumentationen oder Prozessautomatisierung - alternativ bringst du hohes Interesse mit, dich in diese Themen einzuarbeiten. - Du hast eine sorgfältige und strukturierte Arbeitsweise sowie ein Auge für Details. - Du arbeitest gerne strukturiert und lösungsorientiert, denkst gerne voraus und bringst Ideen aktiv ein. - Du bist kommunikativ, teamorientiert und hast den Mut, Deine Ideen einzubringen. - Du handelst eigenverantwortlich, arbeitest selbstständig an Lösungen und treibst Aufgaben mit Eigeninitiative voran. - Sehr gute Deutschkenntnisse runden dein Profil ab. ## Darauf kannst du dich freuen ### Fortbildungen Wir fördern das Wissen – individuell und praxisnah. Damit Du fachlich und persönlich wächst und immer am Puls der Zeit bleibst. ### Flexible Arbeitszeiten Wir geben Dir den Rahmen, Du gestaltest Deinen Tag. Für eine gute Balance zwischen Arbeit und Privatleben. ### Mobiles Arbeiten Wir arbeiten dort, wo wir am besten fokussiert sind – im Büro, zu Hause oder von unterwegs. Gemeinsam finden wir, was zu Dir und zum Team passt."
   },
   {
    "id": "an_werkstudent-mensch-digital-media-dusseldorf-264611",
