@@ -1,9 +1,699 @@
 {
- "generated": "2026-12-03T16:47",
+ "generated": "2026-12-03T17:54",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1220,
+ "count": 1222,
  "items": [
+  {
+   "id": "marina:ba_14471-FW7C41OAU7UM6Z34-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter (m/w/d) für Vormontage und Verpacken",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-FW7C41OAU7UM6Z34-S",
+   "posted": "2026-12-03",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Mitarbeiter (m/w/d) für Vormontage und Verpacken Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Montage von Bauteilen - Qualitätssicherung der montierten Teile - Verpackung von Produkten - Etikettierung und Kennzeichnung der verpackten Ware Das bringst Du mit: - Erfahrung in der Montage und Verpackung wünschenswert - Sorgfältige und präzise Arbeitsweise - Teamfähigkeit und Kommunikationsstärke - Bereitschaft zur Schichtarbeit Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-03T17:17",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3561081624",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d)* (28807238)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-28807238-/3561081624-111-9039",
+   "posted": "2026-12-03",
+   "posted_time": "17:09",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/yWh2yfK ⬅️ - - - - - - - - ️ HeiBa GmbH Personalvermittlung – Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Offenburg als Produktionsmitarbeiter (m/w/d)*: IHRE AUFGABEN: * Produktionsmaschinen bedienen * Bearbeitete Teile mit Lupe prüfen * Produktionsabläufe überwachen * Qualität kontrollieren * Arbeitsschritte kontrollieren und am PC dokumentieren DAS BRINGEN SIE MIT: * Erfahrung in der Produktion mit Metallteilen erwünscht * Umgang mit Mikroskopen von Vorteil * Arbeitsanweisungen verstehen können * Geschickte Hände für kleine Teile * Geduldig, genau und flexibel arbeiten * Bereitschaft zur Arbeit im 2-Schicht-System IHR PLUS BEI UNS: * Unkomplizierter und schneller Bewerbungsprozess * Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen * Fester Ansprechpartner und persönliche Betreuung * Zugang zu einem großen und starken Unternehmensnetzwerk * Vermittlung in einen zukunftssicheren Arbeitsplatz * Geregelte und planbare Arbeitszeiten Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht! Bitte hier bewerben ➡️ -> https://hy.hokify.de/yWh2yfK",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-03T17:17",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_14471-FW7C41OAU7UM6Z34-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter (m/w/d) für Vormontage und Verpacken",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-FW7C41OAU7UM6Z34-S",
+   "posted": "2026-12-03",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Mitarbeiter (m/w/d) für Vormontage und Verpacken Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Montage von Bauteilen - Qualitätssicherung der montierten Teile - Verpackung von Produkten - Etikettierung und Kennzeichnung der verpackten Ware Das bringst Du mit: - Erfahrung in der Montage und Verpackung wünschenswert - Sorgfältige und präzise Arbeitsweise - Teamfähigkeit und Kommunikationsstärke - Bereitschaft zur Schichtarbeit Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-03T17:17",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3561081624",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d)* (28807238)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-28807238-/3561081624-111-9039",
+   "posted": "2026-12-03",
+   "posted_time": "17:09",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/yWh2yfK ⬅️ - - - - - - - - ️ HeiBa GmbH Personalvermittlung – Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Offenburg als Produktionsmitarbeiter (m/w/d)*: IHRE AUFGABEN: * Produktionsmaschinen bedienen * Bearbeitete Teile mit Lupe prüfen * Produktionsabläufe überwachen * Qualität kontrollieren * Arbeitsschritte kontrollieren und am PC dokumentieren DAS BRINGEN SIE MIT: * Erfahrung in der Produktion mit Metallteilen erwünscht * Umgang mit Mikroskopen von Vorteil * Arbeitsanweisungen verstehen können * Geschickte Hände für kleine Teile * Geduldig, genau und flexibel arbeiten * Bereitschaft zur Arbeit im 2-Schicht-System IHR PLUS BEI UNS: * Unkomplizierter und schneller Bewerbungsprozess * Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen * Fester Ansprechpartner und persönliche Betreuung * Zugang zu einem großen und starken Unternehmensnetzwerk * Vermittlung in einen zukunftssicheren Arbeitsplatz * Geregelte und planbare Arbeitszeiten Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht! Bitte hier bewerben ➡️ -> https://hy.hokify.de/yWh2yfK",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-03T17:17",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ka_3530766624",
    "src": "Kleinanzeigen",
@@ -116717,6 +117407,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985570791-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1849-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065035888",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-064891665",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065137523",
@@ -128434,189 +129125,6 @@
     "best": "транспорт",
     "min": 38,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_14471-3VPNF4X5T2JTGBU1-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter (m/w/d) für Vormontage und Verpacken",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-3VPNF4X5T2JTGBU1-S",
-   "posted": "2026-11-03",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Mitarbeiter (m/w/d) für Vormontage und Verpacken Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Montage von Bauteilen - Qualitätssicherung der montierten Teile - Verpackung von Produkten - Etikettierung und Kennzeichnung der verpackten Ware Das bringst Du mit: - Erfahrung in der Montage und Verpackung wünschenswert - Sorgfältige und präzise Arbeitsweise - Teamfähigkeit und Kommunikationsstärke - Bereitschaft zur Schichtarbeit Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "Deiner Sprache",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
    },
    "status": "open",
    "also_urls": [],
@@ -140793,7 +141301,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3589486188-247-8047"
    ],
    "person": "mykyta"
   },
@@ -141492,7 +142001,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3589486093-247-8047"
+   ],
    "person": "mykyta"
   },
   {
@@ -151960,7 +152471,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3589486188-247-8047"
    ],
    "person": "Марина"
   },
@@ -174720,6 +175232,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985570791-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1849-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S",
     "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-/3503023073-111-9040"
    ],
    "person": "Марина"
@@ -183407,189 +183920,6 @@
     "best": "транспорт",
     "min": 93,
     "changes": 3
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_14471-3VPNF4X5T2JTGBU1-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter (m/w/d) für Vormontage und Verpacken",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-3VPNF4X5T2JTGBU1-S",
-   "posted": "2026-11-03",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Bühl suchen wir Dich als Mitarbeiter (m/w/d) für Vormontage und Verpacken Standort: Bühl (Baden) Anstellungsart(en): Schicht, Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Deine Aufgaben: - Montage von Bauteilen - Qualitätssicherung der montierten Teile - Verpackung von Produkten - Etikettierung und Kennzeichnung der verpackten Ware Das bringst Du mit: - Erfahrung in der Montage und Verpackung wünschenswert - Sorgfältige und präzise Arbeitsweise - Teamfähigkeit und Kommunikationsstärke - Bereitschaft zur Schichtarbeit Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "Deiner Sprache",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
    },
    "status": "open",
    "also_urls": [],
