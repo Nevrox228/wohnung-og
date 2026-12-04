@@ -1,9 +1,377 @@
 {
- "generated": "2026-12-04T15:42",
+ "generated": "2026-12-04T16:56",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1225,
+ "count": 1227,
  "items": [
+  {
+   "id": "marina:ka_3590252535",
+   "src": "Kleinanzeigen",
+   "title": "Küchenhilfe (m/w/d), Küchenhelfer/in, Küchenasstistent/in,...",
+   "firma": "HeyJobs",
+   "ort": "Nordrach",
+   "plz": "77787",
+   "street": "",
+   "lat": 48.4146587,
+   "lon": 8.1057315,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenhilfe-m-w-d-kuechenhelfer-in-kuechenasstistent-in-/3590252535-109-9031",
+   "posted": "2026-12-04",
+   "posted_time": "16:19",
+   "desc": "⭐ Deine Benefits: Mitarbeiter-Rabatt, Betriebliche Altersvorsorge, Mitarbeiter-Events ✅ Direkt bewerben: Klicke einfach auf den 'Bewerben' Button oben rechts, um Dich sofort zu bewerben. Alternativ kannst Du auch folgenden Link kopieren, im Browser einfügen und Dich sofort bewerben: https://hey.jobs/YcaU9AulFnRu ⭐ Küchenhilfe ⭐ Ihre Aufgabenschwerpunkte - Speisen vorbereiten, zubereiten und anrichten - Waren fachgerecht einlagern und Lagerbestände sowie Verfallsdaten kontrollieren - Mitarbeit bei der Essenausgabe sowie Bedienung der Patienten - Bedienung von vorhandenen Maschinen und Aggregaten - Unterstützung des Küchenpersonals bei anfallenden Reinigungsarbeiten Ihr Profil - Freude am Kochen und Lust an der Arbeit im Küchen-Team - Gesundheitsausweis (kann nachgeholt werden, wir unterstützen) - Vorhandenes Grundwissen im Umgang mit HACCP von Vorteil - Führerscheinklasse B - Gute Deutschkenntnisse Wir bieten Ihnen die Vorteile eines Marktführers - Einen sicheren Arbeitsplatz in einer krisensicheren Branche - 30 Tage Urlaub im Jahr - Serviceleistungen innerhalb der Klinik - Work-Life Balance durch geregelte und angenehme Dienstzeiten - Zahlreiche Mitarbeitervorteile für bekannte Marken (Corporate Benefits) - Betriebliche Altersvorsorge Wir haben Ihr Interesse geweckt? Dann freuen wir uns auf Ihre Online-Bewerbung. Wir schätzen Vielfalt und fördern Chancengleichheit, unabhängig von Alter, Herkunft, Geschlecht, Behinderung oder Religion. Bei uns zählt der Mensch mit seiner Persönlichkeit und seinen Kompetenzen. Direkt bewerben & mehr erfahren: Klicke einfach auf den 'Bewerben' Button oben rechts, um Dich sofort zu bewerben. ⭐️ Alternativ kannst Du auch folgenden Link kopieren, im Browser einfügen und Dich sofort bewerben: https://hey.jobs/YcaU9AulFnRu",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.1,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Wir bieten Ihnen die Vorteile eines Marktführers",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Кухня",
+   "first_seen": "2026-12-04T16:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 108,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 3,
+      "end_stop": "Nordrach Haus Hoferer",
+      "dep": "05:21",
+      "arr": "07:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7132",
+        "from": "Biberach",
+        "to": "Zell am Harmersbach",
+        "dep": "06:36",
+        "arr": "06:41",
+        "wait": 29,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7131",
+        "from": "Zell am Harmersbach",
+        "to": "Nordrach Haus Hoferer",
+        "dep": "06:50",
+        "arr": "07:07",
+        "wait": 9,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nordrach Haus Hoferer",
+        "to": "работа",
+        "dep": "07:07",
+        "arr": "07:10",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 117
+     },
+     {
+      "kind": "велосипед",
+      "min": 73,
+      "changes": 0,
+      "km": 17.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 73
+       }
+      ],
+      "risky": false,
+      "score": 126
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 293,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 267,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "19:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "19:29",
+        "min": 267
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 293
+     }
+    ],
+    "best": "транспорт",
+    "min": 108,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3590249930",
+   "src": "Kleinanzeigen",
+   "title": "Küchenhilfe (w/m/d) (MEDIAN Unternehmensgruppe)",
+   "firma": "Smash Jobs",
+   "ort": "Nordrach",
+   "plz": "77787",
+   "street": "",
+   "lat": 48.4146587,
+   "lon": 8.1057315,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenhilfe-w-m-d-median-unternehmensgruppe-/3590249930-109-9031",
+   "posted": "2026-12-04",
+   "posted_time": "16:16",
+   "desc": "⭐ Direkt bewerben & mehr erfahren: Klicke einfach auf den 'Bewerben' Button oben rechts, um Dich sofort zu bewerben. ⭐️ Alternativ kannst Du auch folgenden Link kopieren, im Browser einfügen und Dich sofort bewerben: https://hey.jobs/GJQjLdBOtcvg Ihre Aufgabenschwerpunkte - Speisen vorbereiten, zubereiten und anrichten - Waren fachgerecht einlagern und Lagerbestände sowie Verfallsdaten kontrollieren - Mitarbeit bei der Essenausgabe sowie Bedienung der Patienten - Bedienung von vorhandenen Maschinen und Aggregaten - Unterstützung des Küchenpersonals bei anfallenden Reinigungsarbeiten Ihr Profil - Freude am Kochen und Lust an der Arbeit im Küchen-Team - Gesundheitsausweis (kann nachgeholt werden, wir unterstützen) - Vorhandenes Grundwissen im Umgang mit HACCP von Vorteil - Führerscheinklasse B - Gute Deutschkenntnisse Deine Vorteile Wir bieten Ihnen die Vorteile eines Marktführers: Einen sicheren Arbeitsplatz in einer krisensicheren Branche, 30 Tage Urlaub im Jahr, Serviceleistungen innerhalb der Klinik, Work-Life Balance durch geregelte und angenehme Dienstzeiten, zahlreiche Mitarbeitervorteile für bekannte Marken (Corporate Benefits) und betriebliche Altersvorsorge. Wir haben Ihr Interesse geweckt? Dann freuen wir uns auf Ihre Online-Bewerbung. Wir schätzen Vielfalt und fördern Chancengleichheit, unabhängig von Alter, Herkunft, Geschlecht, Behinderung oder Religion. Bei uns zählt der Mensch mit seiner Persönlichkeit und seinen Kompetenzen. Direkt bewerben & mehr erfahren: Klicke einfach auf den 'Bewerben' Button oben rechts, um Dich sofort zu bewerben. ⭐️ Alternativ kannst Du auch folgenden Link kopieren, im Browser einfügen und Dich sofort bewerben: https://hey.jobs/GJQjLdBOtcvg",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.1,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Deine Vorteile Wir bieten Ihnen die Vorteile eines Marktführers: Einen sicheren Arbeitsplatz in einer krisensicheren Branche, 30 Tage Url",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Кухня",
+   "first_seen": "2026-12-04T16:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 108,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 3,
+      "end_stop": "Nordrach Haus Hoferer",
+      "dep": "05:21",
+      "arr": "07:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7132",
+        "from": "Biberach",
+        "to": "Zell am Harmersbach",
+        "dep": "06:36",
+        "arr": "06:41",
+        "wait": 29,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7131",
+        "from": "Zell am Harmersbach",
+        "to": "Nordrach Haus Hoferer",
+        "dep": "06:50",
+        "arr": "07:07",
+        "wait": 9,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nordrach Haus Hoferer",
+        "to": "работа",
+        "dep": "07:07",
+        "arr": "07:10",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 117
+     },
+     {
+      "kind": "велосипед",
+      "min": 73,
+      "changes": 0,
+      "km": 17.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 73
+       }
+      ],
+      "risky": false,
+      "score": 126
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 293,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 267,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "19:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "19:29",
+        "min": 267
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 293
+     }
+    ],
+    "best": "транспорт",
+    "min": 108,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ba_17763-0069193752-S",
    "src": "Jobbörse",
