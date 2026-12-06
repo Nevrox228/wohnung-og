@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:49",
+ "generated": "2026-12-06T16:58",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1240,
@@ -176,6 +176,169 @@
    "status": "open",
    "also_urls": [],
    "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_12704-UMWWMDWV8PDZSPZ8-S",
+   "src": "Jobbörse",
+   "title": "Versandmitarbeiter mit Staplerschein (m/w/d)",
+   "firma": "SYNERGIE Personal Deutschland GmbH Rastatt",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.496721913,
+   "lon": 7.936377556,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-UMWWMDWV8PDZSPZ8-S",
+   "posted": "2026-12-06",
+   "desc": "Versandmitarbeiter mit Staplerschein (m/w/d) Standort: Offenburg Anstellungsart(en): Schichtarbeit, Vollzeit Ein sicherer Job mit starken Vorteilen – genau jetzt – für Dich! Starte als Versandmitarbeiter mit Staplerschein (m/w/d) in Offenburg bei einem mittelständigen Familienunternehmen der Metallbranche und sichere Dir einen unbefristeten Arbeitsvertrag als Versandmitarbeiter mit Staplerschein (m/w/d) – mit übertariflicher Bezahlung und vielen Extras. Mach den ersten Schritt und komm ins Team als Staplerfahrer (m/w/d), Seitenhubfahrer (m/w/d), Schubmaststaplerfahrer (m/w/d) oder Versandmitarbeiter mit Staplerschein (m/w/d) in Offenburg. Kein Anschreiben nötig – einfach bewerben und sofort durchstarten! Du hast noch Fragen oder brauchst noch weitere Infos? Melde Dich gerne direkt unter rastatt-jobs@synergie.de oder unter 07222 7746 0! Über diesen Link (https://spd.pitchyou.de/NYZNY) ganz unkompliziert und direkt per WhatsApp oder unter unten stehenden Kontaktdaten bewerben. Wir freuen uns auf Dich! Deine Aufgaben - Vorbereitung der Ware zum Versand - Transport von Paletten und Waren - ERP-Buchungen - Unterstützung in Produktionsabteilung Das bringst Du mit - Staplerschein UND Führerschein - Erste Erfahrung im logistischen Umfeld - Gute EDV- und Deutschkenntnisse - Bereitschaft zur Schichtarbeit Christian Klipfel Telefon:07222 774 60 Mail: rastatt-jobs@synergie.de Abteilung(en): Transport/Logistik/Verkehr Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.4,
+   "de": "нужен",
+   "de_txt": "Gute EDV- und Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Versandmitarbeiter mit Staplerschein (m/w/d) Versandmitarbeiter mit Staplerschein (m/w/d) Stando",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-06T14:41",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 45,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 5,
+      "end_stop": "Bühl Talackerweg",
+      "dep": "06:59",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Bühl Talackerweg",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": 8,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl Talackerweg",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:45",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 48
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 66,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 40,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:27",
+        "min": 40
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 66
+     },
+     {
+      "kind": "велосипед",
+      "min": 64,
+      "changes": 0,
+      "km": 15.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 64
+       }
+      ],
+      "risky": false,
+      "score": 108
+     }
+    ],
+    "best": "транспорт",
+    "min": 45,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-L7W7NWZP4PY2DQYB-S"
+   ],
+   "person": "mykyta"
   },
   {
    "id": "marina:ka_3591886146",
@@ -120330,170 +120493,6 @@
    "status": "open",
    "also_urls": [
     "https://www.jobware.de/job/mitarbeiter-m-w-d-kommissionierung-von-autoteilen-065075401"
-   ],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_12704-9HG88XLUDEKTS8JM-S",
-   "src": "Jobbörse",
-   "title": "Versandmitarbeiter mit Staplerschein (m/w/d)",
-   "firma": "SYNERGIE Personal Deutschland GmbH Rastatt",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.496649515,
-   "lon": 7.936409392,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-9HG88XLUDEKTS8JM-S",
-   "posted": "2026-11-06",
-   "desc": "Versandmitarbeiter mit Staplerschein (m/w/d) Standort: Offenburg Anstellungsart(en): Schichtarbeit, Vollzeit Ein sicherer Job mit starken Vorteilen – genau jetzt – für Dich! Starte als Versandmitarbeiter mit Staplerschein (m/w/d) in Offenburg bei einem mittelständigen Familienunternehmen der Metallbranche und sichere Dir einen unbefristeten Arbeitsvertrag als Versandmitarbeiter mit Staplerschein (m/w/d) – mit übertariflicher Bezahlung und vielen Extras. Mach den ersten Schritt und komm ins Team als Staplerfahrer (m/w/d), Seitenhubfahrer (m/w/d), Schubmaststaplerfahrer (m/w/d) oder Versandmitarbeiter mit Staplerschein (m/w/d) in Offenburg. Kein Anschreiben nötig – einfach bewerben und sofort durchstarten! Du hast noch Fragen oder brauchst noch weitere Infos? Melde Dich gerne direkt unter rastatt-jobs@synergie.de oder unter 07222 7746 0! Über diesen Link (https://spd.pitchyou.de/NYZNY) ganz unkompliziert und direkt per WhatsApp oder unter unten stehenden Kontaktdaten bewerben. Wir freuen uns auf Dich! Deine Aufgaben - Vorbereitung der Ware zum Versand - Transport von Paletten und Waren - ERP-Buchungen - Unterstützung in Produktionsabteilung Das bringst Du mit - Staplerschein UND Führerschein - Erste Erfahrung im logistischen Umfeld - Gute EDV- und Deutschkenntnisse - Bereitschaft zur Schichtarbeit Christian Klipfel Telefon:07222 774 60 Mail: rastatt-jobs@synergie.de Abteilung(en): Transport/Logistik/Verkehr Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "mykyta",
-   "km": 11.4,
-   "de": "нужен",
-   "de_txt": "Gute EDV- und Deutschkenntnisse",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Versandmitarbeiter mit Staplerschein (m/w/d) Versandmitarbeiter mit Staplerschein (m/w/d) Stando",
-   "prof": true,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 45,
-      "changes": 1,
-      "min_wait": 8,
-      "walk_end": 5,
-      "end_stop": "Bühl Talackerweg",
-      "dep": "06:59",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Bühl Talackerweg",
-        "dep": "07:34",
-        "arr": "07:40",
-        "wait": 8,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl Talackerweg",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:45",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 48
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 66,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 40,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:27",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:27",
-        "min": 40
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 66
-     },
-     {
-      "kind": "велосипед",
-      "min": 64,
-      "changes": 0,
-      "km": 15.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 64
-       }
-      ],
-      "risky": false,
-      "score": 108
-     }
-    ],
-    "best": "транспорт",
-    "min": 45,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-KQOVJY49K74181WX-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-UMWWMDWV8PDZSPZ8-S"
    ],
    "person": "mykyta"
   },
