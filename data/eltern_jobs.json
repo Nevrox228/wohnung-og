@@ -1,9 +1,170 @@
 {
- "generated": "2026-12-06T16:58",
+ "generated": "2026-12-06T18:08",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1240,
+ "count": 1241,
  "items": [
+  {
+   "id": "marina:ba_10001-1001167817-S",
+   "src": "Jobbörse",
+   "title": "Rohrreiniger (m/w/d), auch Quereinsteiger",
+   "firma": "BK Personalservice GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.4966495,
+   "lon": 7.9364095,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001167817-S",
+   "posted": "2025-02-20",
+   "desc": "Reinigen, untersuchen, sanieren – das ist die Devise unseres Kunden. Unser Kunde ist ein zertifizierter Fachbetrieb auf dem Gebiet der Reinigung und Sanierung von Rohr- und Kanalsystemen im privaten, kommunalen und industriellen Bereich. *Wir suchen ab sofort für unseren Kunden:* **Rohrreiniger (m/w/d), gern auch als Quereinsteiger** Deine Aufgaben: • Rohrreinigungs- und TV-Untersuchungsarbeiten • Führung der Gerätschaften • Dokumentation Ihrer Arbeit • Instandhaltung der Arbeitsmaterialien • Fahrzeugpflege Wir erwarten: • selbständiges Arbeiten • Spaß an Teamarbeit • Führerscheinklasse B oder höher • Deutschkenntnisse in Wort und Schrift Was Du von uns erwarten kannst: · Motiviertes Team · Neues Equipment · unbefristetes Arbeitsverhältnis · Bedarfsgerechte Fortbildungsmöglichkeiten · Kein Notdienst · umfassende Einarbeitung **garantierte Übernahme !!** Bitte kontaktiere uns telefonisch oder sende eine E-Mail an info@bk-personalservice.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 11.4,
+   "de": "нужен",
+   "de_txt": "Deutschkenntnisse in Wort und Schrift Was Du von uns erwarten kannst: · Motiviertes Team · Neues Equipment · unbefristetes Arbeitsverhältnis · Bedarfsgerechte F",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2026-12-06T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 45,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 5,
+      "end_stop": "Bühl Talackerweg",
+      "dep": "06:59",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Bühl Talackerweg",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": 8,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl Talackerweg",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:45",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 48
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 66,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 40,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:27",
+        "min": 40
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 66
+     },
+     {
+      "kind": "велосипед",
+      "min": 64,
+      "changes": 0,
+      "km": 15.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 64
+       }
+      ],
+      "risky": false,
+      "score": 108
+     }
+    ],
+    "best": "транспорт",
+    "min": 45,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3479131091",
    "src": "Kleinanzeigen",
