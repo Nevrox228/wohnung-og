@@ -1,9 +1,182 @@
 {
- "generated": "2026-12-06T14:11",
+ "generated": "2026-12-06T15:49",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1239,
+ "count": 1240,
  "items": [
+  {
+   "id": "marina:ka_3479131091",
+   "src": "Kleinanzeigen",
+   "title": "Studentenjob: Logistikhelfer / Kommissionierer (m/w/d)",
+   "firma": "jobvalley",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/studentenjob-logistikhelfer-kommissionierer-m-w-d-/3479131091-107-8047",
+   "posted": "2026-12-06",
+   "posted_time": "15:06",
+   "desc": "Unser Kundenunternehmen sucht engagierte Student*innen, die im Bereich Logistik tätig werden möchten. Unterstütze das Team als Logistikhelfer*in und Kommissionierer*in und sammle wertvolle Erfahrungen. Nutze die Gelegenheit, um deine Fähigkeiten in einem dynamischen Umfeld zu erweitern. Der schnellste Weg zu deinem Nebenjob führt über die jobvalley-App. Jetzt downloaden, anmelden und direkt per Klick bewerben. Deine Aufgaben ● Du kommissionierst Waren für den Versand ● Schwere Lasten von 25 bis 50 kg werden von dir gehoben und transportiert ● Du bereitest Produkte für den Versand vor ● Die Lagerordnung wird von dir unterstützt Deine Fähigkeiten ● Fortgeschrittene Deutschkenntnisse bringst du mit ● Du bist körperlich belastbar und kannst schwer tragen ● Teamarbeit bereitet dir Freude ● Du verfügst über eine sorgfältige Arbeitsweise Gut zu Wissen ● Der Einsatzort ist Lahr/Schwarzwald ● Du benötigst Sicherheitsschuhe ● Gute Anbindung an öffentliche Verkehrsmittel ist gegeben",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "немного",
+   "de_txt": "Fortgeschrittene Deutschkenntnisse bringst du mit",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-12-06T14:41",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3591886146",
    "src": "Kleinanzeigen",
@@ -120319,7 +120492,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-KQOVJY49K74181WX-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-KQOVJY49K74181WX-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12704-UMWWMDWV8PDZSPZ8-S"
    ],
    "person": "mykyta"
   },
