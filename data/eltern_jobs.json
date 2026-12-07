@@ -1,9 +1,632 @@
 {
- "generated": "2026-12-07T09:45",
+ "generated": "2026-12-07T11:48",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1247,
+ "count": 1249,
  "items": [
+  {
+   "id": "marina:ka_3564765805",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d) bis zu 24,50 €/Std. (29165490)",
+   "firma": "hokify GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-bis-zu-24-50-std-29165490-/3564765805-111-8047",
+   "posted": "2026-12-07",
+   "posted_time": "11:09",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/4G372o8 ⬅️ - - - - - - - - ️ Sie sind auf der Suche nach mehr als nur einem Job - Sie möchten einen Ort finden, an dem Ihre Fähigkeiten nicht nur gefragt, sondern auch wertgeschätzt werden? Herzlich willkommen bei der DEKRA Arbeit. Werden Sie Teil unseres Teams als Produktionshelfer (m/w/d) bei unserem Kunden Schaeffler in Lahr in Vollzeit. Ihre Aufgaben: - Beschaffen von Material und Bestücken der Anlage - Bedienung von Montagemaschinen und -werkzeugen - Einhaltung von Arbeitsanweisungen und Sicherheitsvorschriften - Verpackungstätigkeiten - Sichtkontrolle Ihr Profil: - Erste Berufserfahrung in der Metallbearbeitung von Vorteil - Technisches Verständnis und handwerkliches Geschick - Zuverlässige und eigenverantwortliche Arbeitsweise - Bereitschaft zur Arbeit im 4-Schichtbetrieb Was wir Ihnen bieten: Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag Eine übertarifliche Vergütung zzgl. Urlaubs- und Weihnachtsgeld Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/4G372o8",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-07T11:07",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_10001-1004119709-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter (m/w/d) auf den Deponien & Wertstoffhöfen",
+   "firma": "Landratsamt Ortenaukreis",
+   "ort": "Offenburg",
+   "street": "Badstr. 20",
+   "lat": 48.46461385,
+   "lon": 7.940557668,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004119709-S",
+   "posted": "2026-12-07",
+   "desc": "Wir, das Landratsamt Ortenaukreis, arbeiten tagtäglich für die Menschen in unserer Region und eine lebenswerte Zukunft. Als moderne Kommunalverwaltung mit rund 2.700 Mitarbeitenden bieten wir Sicherheit, individuelle Entwicklungsmöglichkeiten und ein wertschätzendes Miteinander. Der Eigenbetrieb Abfallwirtschaft entsorgt den Hausmüll von über 440.000 Menschen im Ortenaukreis und gewinnt dabei aus Abfällen von heute die Ressourcen von morgen. Zur Verstärkung unseres Teams suchen wir Sie als ## Mitarbeiter (m/w/d) ### als Minijob auf den Deponien & Wertstoffhöfen Wir suchen Verstärkung für unsere Abfallannahmestellen auf Minijob-Basis. Wenn Sie zeitlich flexibel sind und Freude am Umgang mit Kundinnen und Kunden mitbringen, freuen wir uns auf Ihre Bewerbung. ### Ihre Aufgaben - Unterstützung des Personals auf unseren Abfallannahmestellen ### Ihre Kompetenzen - Einsatzfreude - höfliches und freundliches Auftreten - Teamfähigkeit - Führerschein der Klasse B und die Bereitschaft, den eigenen PKW für Dienstfahrten innerhalb des Ortenaukreises einzusetzen **Hier sind bereits einige wichtige Informationen zu dieser Beschäftigung für Sie:** - Der Einsatz erfolgt grundsätzlich immer samstags von 8:00 bis 13:00 Uhr und ggf. nach Absprache auch unter der Woche. - Die Beschäftigung erfolgt im Rahmen eines Minijobs. Der monatliche Grundverdienst (für die regulären Samstage) beträgt bei 5 Stunden pro Woche etwa 378 Euro und steigt mit zunehmender Dauer der Betriebszugehörigkeit an. Der maximale Verdienst liegt ab 01.01.2027 bei 633 Euro monatlich, abhängig von zusätzlichen Einsätzen. - Vergütung und Urlaub erfolgt nach Tarifvertrag. - Die Einsätze werden vorab auf verschiedene Wertstoffhöfe im Ortenaukreis eingeteilt. Ein heimatnaher Einsatz wird nach Möglichkeit berücksichtigt, kann jedoch nicht garantiert werden. - Man kann nur einen Minijob neben seinem sozialversicherungspflichtigen Hauptjob ausüben, d. h. sollten Sie bereits an anderer Stelle einen Minijob haben, so wäre eine Anstellung bei uns möglich, dann aber voll steuer- und sozialversicherungspflichtig. ### Wir geben Auskunft - bei fachlichen Fragen: Michael Lehmann, Eigenbetrieb Abfallwirtschaft, 0781 805 9615 - bei Fragen zum Bewerbungsprozess: Jochen Keller, Personalamt, 0781 805 1485",
+   "zeit": " / Minijob",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 12.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-07T11:07",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 46,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 20,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:19",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:19",
+        "min": 20
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 46
+     },
+     {
+      "kind": "как в приложении",
+      "min": 45,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 7,
+      "end_stop": "Offenburg Rathaus/Zentrum",
+      "dep": "05:21",
+      "arr": "06:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Rathaus/Zentrum",
+        "dep": "05:55",
+        "arr": "05:59",
+        "wait": 7,
+        "min": 4
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Rathaus/Zentrum",
+        "to": "работа",
+        "dep": "05:59",
+        "arr": "06:06",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 48
+     },
+     {
+      "kind": "велосипед",
+      "min": 77,
+      "changes": 0,
+      "km": 18.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 77
+       }
+      ],
+      "risky": false,
+      "score": 134
+     }
+    ],
+    "best": "транспорт",
+    "min": 46,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3564765805",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d) bis zu 24,50 €/Std. (29165490)",
+   "firma": "hokify GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-bis-zu-24-50-std-29165490-/3564765805-111-8047",
+   "posted": "2026-12-07",
+   "posted_time": "11:09",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/4G372o8 ⬅️ - - - - - - - - ️ Sie sind auf der Suche nach mehr als nur einem Job - Sie möchten einen Ort finden, an dem Ihre Fähigkeiten nicht nur gefragt, sondern auch wertgeschätzt werden? Herzlich willkommen bei der DEKRA Arbeit. Werden Sie Teil unseres Teams als Produktionshelfer (m/w/d) bei unserem Kunden Schaeffler in Lahr in Vollzeit. Ihre Aufgaben: - Beschaffen von Material und Bestücken der Anlage - Bedienung von Montagemaschinen und -werkzeugen - Einhaltung von Arbeitsanweisungen und Sicherheitsvorschriften - Verpackungstätigkeiten - Sichtkontrolle Ihr Profil: - Erste Berufserfahrung in der Metallbearbeitung von Vorteil - Technisches Verständnis und handwerkliches Geschick - Zuverlässige und eigenverantwortliche Arbeitsweise - Bereitschaft zur Arbeit im 4-Schichtbetrieb Was wir Ihnen bieten: Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag Eine übertarifliche Vergütung zzgl. Urlaubs- und Weihnachtsgeld Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/4G372o8",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-07T11:07",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3592830297",
+   "src": "Kleinanzeigen",
+   "title": "Aushilfe Warenverräumung (m/w/d) Teilzeit nachmittags in Bühl (27694)",
+   "firma": "Teamwork Instore Services GmbH",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/aushilfe-warenverraeumung-m-w-d-teilzeit-nachmittags-in-buehl-27694-/3592830297-107-8746",
+   "posted": "2026-12-07",
+   "posted_time": "11:30",
+   "desc": "# Teilzeitjob für die Warenverräumung in einem Supermarkt in Bühl (27694) **✅ Aufgaben:** * Verräumen von Lebensmitteln in Regale * Kontrolle von Mindesthaltbarkeitsdaten * Sicherstellen einer ansprechenden Warenpräsentation **⏰ Arbeitszeiten:** * Montags, Mittwochs und Freitags jeweils von 16:00 bis ca. 21:00 Uhr * Die Arbeitszeit beträgt in der Regel **5 Stunden** pro Einsatztag, kann je nach Warenmenge jedoch variieren. Die genauen Einsatztage werden im Rahmen der Dienstplanung festgelegt **▶ Arbeitsort:** * Vimbucher Str., 77815 Bühl (gute Nahverkehrsanbindung - Haltestelle \"Vimbuch Real - Bühl\" in unmittelbarer Nähe zum Arbeitsort) **✍ Einstieg möglich:** * Sofortiger Einstieg in Teilzeit möglich **❗Das bringen Sie mit:** * Sie sind mindestens 18 Jahre alt * Sie verfügen über ausreichende Deutschkenntnisse zur Verständigung im Arbeitsalltag * Sie können Waren bis ca. 15 kg heben und tragen sowie überwiegend im Stehen arbeiten * Sie benötigen keine Vorkenntnisse **⭐ Wir bieten:** * 13,90€ Stundenlohn * Exklusive Mitarbeiterrabatte (z.B.: Mobilfunkangebote, Essensgutscheine, vergünstigte Veranstaltungstickets) * Krisensichere Beschäftigung mit Entwicklungsmöglichkeiten * Vielfältiges Unternehmen mit kollegialem Arbeitsumfeld * Zuverlässige und pünktliche Bezahlung sind für uns eine Selbstverständlichkeit **Wollen Sie ein Teil unseres Teams werden?** Dann schreiben Sie uns eine WhatsApp oder SMS mit Ihrem **Vor- und Nachnamen** sowie **die vier- bzw. fünfstellige Nummer** im Titel dieser Anzeige an folgende Nummer: **015888364563 ☎️** Der QR-Code im Titelbild dieser Anzeige führt Sie direkt zu WhatsApp. **❗ Auf der Suche nach einem anderen Job? Melden Sie sich bei unserem Jobnewsletter via WhatsApp an um keine Jobs mehr zu verpassen ❗** **➡️ https://linktr.ee/jobnewsletter ⬅️**",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 19.3,
+   "de": "нужен",
+   "de_txt": "Sie verfügen über ausreichende Deutschkenntnisse zur Verständigung im Arbeitsalltag",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-07T11:07",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_13356-207418A38865C45-S",
    "src": "Jobbörse",
@@ -112925,167 +113548,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_10000-1208285945-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) Metallbearbeitung",
-   "firma": "Markus Sester- Sester Zerspanung",
-   "ort": "Berghaupten",
-   "street": "Im Fruchtfeld 13",
-   "lat": 48.407436,
-   "lon": 7.9971975,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208285945-S",
-   "posted": "2026-10-14",
-   "desc": "**Tätigkeiten:** - Bestücken der Maschine mit Rohteilen - Messen und Entgraten der fertigen Teile - Verpacken der Teile - Sägen von Rohmaterial",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 15.1,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 86,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 8,
-      "end_stop": "Berghaupten Linde",
-      "dep": "06:32",
-      "arr": "07:59",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7134",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Berghaupten Linde",
-        "dep": "07:10",
-        "arr": "07:51",
-        "wait": 11,
-        "min": 41
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Berghaupten Linde",
-        "to": "работа",
-        "dep": "07:51",
-        "arr": "07:59",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 89
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 160,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 134,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "18:36",
-      "arr": "21:16",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "18:36",
-        "arr": "18:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "18:47",
-        "arr": "19:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "19:03",
-        "arr": "21:16",
-        "min": 134
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 160
-     },
-     {
-      "kind": "велосипед",
-      "min": 92,
-      "changes": 0,
-      "km": 22.4,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 92
-       }
-      ],
-      "risky": false,
-      "score": 164
-     }
-    ],
-    "best": "транспорт",
-    "min": 86,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1003462209-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d) nach Oppenau",
@@ -139059,7 +139521,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587282414-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587372465-111-9039",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592753098-111-9039"
    ],
    "person": "mykyta"
   },
@@ -151022,7 +151485,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3586976543-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587282414-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587372465-111-9039",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592753098-111-9039"
    ],
    "person": "Марина"
   },
@@ -175433,167 +175897,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10000-1208285945-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) Metallbearbeitung",
-   "firma": "Markus Sester- Sester Zerspanung",
-   "ort": "Berghaupten",
-   "street": "Im Fruchtfeld 13",
-   "lat": 48.407436,
-   "lon": 7.9971975,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208285945-S",
-   "posted": "2026-10-14",
-   "desc": "**Tätigkeiten:** - Bestücken der Maschine mit Rohteilen - Messen und Entgraten der fertigen Teile - Verpacken der Teile - Sägen von Rohmaterial",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 15.1,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 86,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 8,
-      "end_stop": "Berghaupten Linde",
-      "dep": "06:32",
-      "arr": "07:59",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7134",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Berghaupten Linde",
-        "dep": "07:10",
-        "arr": "07:51",
-        "wait": 11,
-        "min": 41
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Berghaupten Linde",
-        "to": "работа",
-        "dep": "07:51",
-        "arr": "07:59",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 89
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 160,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 134,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "18:36",
-      "arr": "21:16",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "18:36",
-        "arr": "18:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "18:47",
-        "arr": "19:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "19:03",
-        "arr": "21:16",
-        "min": 134
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 160
-     },
-     {
-      "kind": "велосипед",
-      "min": 92,
-      "changes": 0,
-      "km": 22.4,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 92
-       }
-      ],
-      "risky": false,
-      "score": 164
-     }
-    ],
-    "best": "транспорт",
-    "min": 86,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_12384-971250516-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d) - Montage",
@@ -179324,11 +179627,9 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1762-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1744-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1836-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-985570791-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1849-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-/3503023073-111-9040"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S"
    ],
    "person": "Марина"
   },
@@ -188774,167 +189075,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10000-1208010895-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter für das Qualitätsmanagement (m/w/d) in Teilzeit",
-   "firma": "Klocke Pharma Service GmbH",
-   "ort": "Appenweier",
-   "street": "Straßburger Str. 77",
-   "lat": 48.55779,
-   "lon": 7.977969,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208010895-S",
-   "posted": "2026-09-24",
-   "desc": "Die KLOCKE-GRUPPE bietet ihren Kunden seit über 40 Jahren die komplette Dienstleistungspalette der Auftragsherstellung und Verpackung von Arzneimitteln, Medizinprodukten und Nahrungsergänzungsmitteln. Für unser Unternehmen KLOCKE Pharma-Service GmbH in Appenweier suchen wir zum nächstmöglichen Zeitpunkt eine/n **Mitarbeiter für das Qualitätsmanagement (m/w/d) in Teilzeit zunächst für 1 Jahr befristet** **Ihre Aufgaben:** - Pflege des Dokumentenmanagementsystems, insbesondere Verwaltung und Status - Verfolgung von SOP´s, Schulungen, Abweichungen, CAPAs und Change Control Vorgängen. - Kommunikation und Einholen von Genehmigungen von Change Control Vorgängen bei Kunden. - Einholen von Beglaubigungen der Herstellerlaubnis, GMP-Zertifikat bei Behörden und Botschaften - Organisation von Notargängen - Anfragen bei Lieferanten / Dienstleistern zu Bestätigungen / Zertifikaten - Auditvorbereitung und Beihilfe bei Erstellung der entsprechenden Aktionspläne - Unterstützung bei der Erstellung des Management Reviews - Auslesen von Datenloggern und Weiterleiten der Daten an interne / externe Ansprechpartner. - Archivierung von QM-Dokumenten **Unsere Anforderungen:** - Abgeschlossene kaufmännische oder technische Ausbildung, gerne mit Zusatzqualifikationen im Bereich QM - Idealerweise bereits Berufserfahrung in der Pharmaindustrie / GMP Umfeld - Sicherer Umgang mit PC-Anwendersoftware - Sehr gute Deutsch- und gute Englischkenntnisse - Gewissenhafte und strukturierende Fähigkeiten gepaart mit verbindlichem Auftreten und Durchsetzungsvermögen **Wir bieten:** - umfangreiche Einarbeitung in ein interessantes und verantwortungsvolles Aufgabengebiet - ein engagiertes und kollegiales Team in einem guten Betriebsklima - eine leistungsgerechte Vergütung - mobiles Arbeiten möglich - moderne Arbeitsplätze Weitere Informationen zu unseren Produkten und Dienstleistungen finden Sie auf unserer Webseite www. klocke.com Wenn Sie sich von diesen Aufgaben angesprochen fühlen, senden Sie uns bitte Ihre Bewerbungsunterlagen mit Angabe Ihres frühesten Eintrittstermins sowie Ihrer Gehaltsvorstellung an: **KLOCKE Pharma-Service GmbH** Personalabteilung Straßburger Straße 77 – 77767 Appenweier E-Mail: [personal@klocke-pharma.de](mailto:personal@klocke-pharma.de)",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 8.2,
-   "de": "нужен",
-   "de_txt": "Sehr gute Deutsch- und gute Englischkenntnisse",
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 44,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 25,
-      "end_stop": "Appenweier",
-      "dep": "05:21",
-      "arr": "06:05",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier",
-        "to": "работа",
-        "dep": "05:41",
-        "arr": "06:05",
-        "min": 25
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 44
-     },
-     {
-      "kind": "как в приложении",
-      "min": 45,
-      "changes": 1,
-      "min_wait": 17,
-      "walk_end": 5,
-      "end_stop": "Urloffen Zimmern",
-      "dep": "06:59",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "07:10",
-        "arr": "07:19",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7135",
-        "from": "Appenweier",
-        "to": "Urloffen Zimmern",
-        "dep": "07:36",
-        "arr": "07:40",
-        "wait": 17,
-        "min": 4
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Urloffen Zimmern",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:45",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 48
-     },
-     {
-      "kind": "велосипед",
-      "min": 51,
-      "changes": 0,
-      "km": 12.2,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 51
-       }
-      ],
-      "risky": false,
-      "score": 82
-     }
-    ],
-    "best": "транспорт",
-    "min": 44,
-    "changes": 0
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_10000-1207203780-S",
    "src": "Jobbörse",
    "title": "Zimmermädchen/Roomboy (M/W/D)",
@@ -192121,6 +192261,168 @@
    "prof_txt": "",
    "help": "",
    "ru": "",
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3503023073",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "firma": "persona service AG & Co. KG",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-/3503023073-111-9040",
+   "posted": "2026-11-03",
+   "posted_time": "12:07",
+   "desc": "Worauf du dich bei diesem Kunden freuen kannst: ● angenehmes Arbeitsklima ● betriebseigene Kantine ● geräumiger Mitarbeiterparkplatz ● leistungsgerechte Vergütung ● gute Übernahmechancen Worauf du dich immer bei persona service verlassen kannst: ● 50 € monatlich geschenkt für deine Mobilität je nach Stelle, z. B. für das Deutschlandticket uvm. ● Prämien sowie Urlaubs- und Weihnachtsgeld ● kostenlose Nachhilfe für deine Kinder auf der Lern- und Nachhilfeplattform Ubimaster ● zahlreiche Shopping-Rabatte bei namhaften Marken über unser corporate benefits Programm ● exzellente persönliche Betreuung und regelmäßige Feedbackgespräche ● vielfältige Weiterbildungsmöglichkeiten Was deine Aufgaben sind: ● Bauteile entgratest und bearbeitest du nach ● Schutzfolien entfernst du ● gefertigte Teile kontrollierst du per Sichtkontrolle auf Sauberkeit und Unversehrtheit ● Materialien sortierst und stellst du bereit ● abschließend hältst du Qualitäts- und Sicherheitsvorschriften ein Was wir uns von dir wünschen: ● erste Erfahrung in der Produktion ist für dich von Vorteil ● technisches Verständnis und handwerkliches Geschick bringst du mit ● gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus ● abschließend bist du zur Arbeit im Schichtsystem bereit ● eine tatkräftige und zuverlässige Arbeitsweise sowie eine gültige Arbeitserlaubnis runden dein Profil ab Jetzt bewerben! Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt - deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (*) Innerhalb unserer ausgeschriebenen Geschäftszeiten Dieser Job ist doch nicht das Richtige? Mit unserem Job-Newsletter jetzt viele Stellenanzeigen bekommen: Gleich anmelden! Kontakt: persona service AG & Co. KG, Niederlassung Offenburg Frau Alina Schnaiter 0781 91480 ********************************************** Bitte bewirb Dich jetzt direkt per WhatsApp über diesen Link: https://persona.pitchyou.de/38EJH (oder klicke einfach auf den Bewerben-Button) **********************************************",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse in Wort und Schrift zeichnen dich aus",
+   "agency": true,
+   "kind": "Кухня",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
    "status": "open",
    "also_urls": [],
    "person": "Марина"
