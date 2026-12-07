@@ -1,9 +1,482 @@
 {
- "generated": "2026-12-07T22:22",
+ "generated": "2026-12-07T23:34",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1244,
+ "count": 1247,
  "items": [
+  {
+   "id": "marina:ka_3593436963",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft",
+   "firma": "частное",
+   "ort": "Achern",
+   "plz": "77855",
+   "street": "",
+   "lat": 48.6340095,
+   "lon": 8.0373249,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft/3593436963-109-8671",
+   "posted": "2026-12-07",
+   "posted_time": "22:20",
+   "desc": "Wir suchen Verstärkung für unser Team! Ab Januar 2027 suchen wir motivierte und zuverlässige Reinigungskräfte (m/w/d) für die Schul- und Einzelhandelsreinigung. ✅ Teilzeit – täglich 4 Stunden ✅ Minijob – täglich 2 Stunden ✅ Vollzeit nach Absprache möglich Arbeitsbeginn ab 17:00 Uhr Auch Quereinsteiger sind herzlich willkommen! Jetzt bewerben: 0174 21 66 019 Wir freuen uns auf deine Bewerbung! Gerne teilen und weitersagen!",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 11.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-07T22:52",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Achern",
+      "dep": "06:25",
+      "arr": "07:35",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Achern",
+        "to": "работа",
+        "dep": "06:58",
+        "arr": "07:35",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 70
+     },
+     {
+      "kind": "велосипед",
+      "min": 62,
+      "changes": 0,
+      "km": 15.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 62
+       }
+      ],
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 113,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 22,
+      "end_stop": "Großweier Seehotel",
+      "dep": "06:32",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Gamshurst Ziegelhütte",
+        "dep": "07:16",
+        "arr": "07:31",
+        "wait": 4,
+        "min": 15
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Gamshurst Ziegelhütte",
+        "to": "Großweier Seehotel",
+        "dep": "08:02",
+        "arr": "08:04",
+        "wait": null,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Großweier Seehotel",
+        "to": "работа",
+        "dep": "08:04",
+        "arr": "08:26",
+        "min": 22
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 131
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3562134285",
+   "src": "Kleinanzeigen",
+   "title": "Lagermitarbeiter (m/w/d) mit Staplerschein (29179161)",
+   "firma": "hokify GmbH",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-mit-staplerschein-29179161-/3562134285-247-8088",
+   "posted": "2026-12-05",
+   "posted_time": null,
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/nex617X ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Lagermitarbeiter (m/w/d) mit Staplerschein für unseren Kunden in Kehl. In dieser Position sind Sie verantwortlich für die effiziente und sichere Handhabung von Waren im Lagerbereich. Wenn Sie eine Leidenschaft für Logistik haben und gerne im Team arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - LKWs Be- und Entladen mittels Flurförderfahrzeugen unter Verwendung modernster IT-Technologien wie Scannern und Tablets - Organisation und Zuweisung der Waren zu den entsprechenden Lagerplätzen - Durchführung von Scans - Anbringen von Etiketten auf den entladenen Sendungen - Überprüfung des Wareneingangs sowie der Begleitdokumente - Gewährleistung der Einhaltung der Ladevorschriften hinsichtlich Priorität, rechtlicher Vorgaben, Qualität, Sicherheit und optimaler Raumnutzung - Durchführung allgemeiner Lagerarbeiten Anforderungen: - Abgeschlossene Berufsausbildung oder vergleichbare Qualifikation im Bereich Logistik oder Lagerwirtschaft - Gültiger Staplerschein ist erforderlich - Erfahrung in der Be- und Entladung von Transporteinheiten - Erfahrung in der Ladungssicherung - Staplerschein ist erforderlich - Erfahrung mit Flurförderfahrzeugen - Teamfähigkeit sowie selbstständige Arbeitsweise - Flexibilität und Belastbarkeit - Hohe Einsatzbereitschaft und Zuverlässigkeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/nex617X",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Lagermitarbeiter (m/w/d) mit Staplerschein (29179161)",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-07T22:52",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3593441920",
+   "src": "Kleinanzeigen",
+   "title": "Aushilfe Warenverräumung (m/w/d) Teilzeit nachmittags (29179138)",
+   "firma": "hokify GmbH",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/aushilfe-warenverraeumung-m-w-d-teilzeit-nachmittags-29179138-/3593441920-117-8746",
+   "posted": "2026-12-07",
+   "posted_time": "22:23",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/W21xUIE ⬅️ - - - - - - - - ️ Aufgaben: * Verräumen von Lebensmitteln in Regale * Kontrolle von Mindesthaltbarkeitsdaten * Sicherstellen einer ansprechenden Warenpräsentation Arbeitszeiten: * Montags, Mittwochs und Freitags jeweils von 16:00 bis ca. 21:00 Uhr * Die Arbeitszeit beträgt in der Regel 5 Stunden pro Einsatztag, kann je nach Warenmenge jedoch variieren. Die genauen Einsatztage werden im Rahmen der Dienstplanung festgelegt Arbeitsort: * Vimbucher Str., 77815 Bühl (gute Nahverkehrsanbindung - Haltestelle \"Vimbuch Real - Bühl\" in unmittelbarer Nähe zum Arbeitsort) Einstellung möglich: * Sofortiger Einstieg in Teilzeit möglich DAS BRINGEN SIE MIT: * Sie sind mindestens 18 Jahre alt * Sie verfügen über ausreichende Deutschkenntnisse zur Verständigung im Arbeitsalltag * Sie können Waren bis ca. 15 kg heben und tragen sowie überwiegend im Stehen arbeiten * Sie benötigen keine Vorkenntnisse WIR BIETEN: * 13,90€ Stundenlohn * Exklusive Mitarbeiterrabatte (z.B.: Mobilfunkangebote, Essensgutscheine, vergünstigte Veranstaltungstickets) * Krisensichere Beschäftigung mit Entwicklungsmöglichkeiten * Vielfältiges Unternehmen mit kollegialem Arbeitsumfeld * Zuverlässige und pünktliche Bezahlung sind für uns eine Selbstverständlichkeit MÖCHTEN SIE TEIL UNSERES TEAMS FÜR DIE WARENVERRÄUMUNG IN BÜHL WERDEN? BEWERBEN SIE SICH JETZT, KEINE BEWERBUNGSUNTERLAGEN ERFORDERLICH – WIR FREUEN UNS AUF SIE! HERZLICH WILLKOMMEN BEI TEAMWORK – SEIT ÜBER 35 JAHREN ZUVERLÄSSIGER PARTNER IM EINZELHANDEL, BUNDESWEIT IM EINSATZ FÜR SUPERMÄRKTE, BAUMÄRKTE UND VIELE WEITERE HANDELSUNTERNEHMEN. WIR BIETEN DEUTSCHLANDWEIT JOBS, ÜBERWIEGEND ALS MINIJOB, ABER AUCH IN TEILZEIT ODER VOLLZEIT. ZU UNSEREN AUFGABEN GEHÖREN WARENVERRÄUMUNG, KASSIERTÄTIGKEITEN, UNTERSTÜTZUNG IM LAGER SOWIE WEITERE TÄTIGKEITEN IM UND RUND UM DEN HANDEL. UNSERE STELLEN SIND IDEAL FÜR ALLE, DIE EINEN UNKOMPLIZIERTEN UND KRISENSICHEREN JOB SUCHEN – OB BERUFSTÄTIGE, RENTNER, QUEREINSTEIGER, SCHÜLER ODER STUDENTEN.* #WARENVERRÄUMUNG #TEILZEIT #AUSHILFE #BÜHL #NACHMITTAGS #STELLENNUMMER: 27694 Bitte hier bewerben ➡️ -> https://hy.hokify.de/W21xUIE",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 19.3,
+   "de": "нужен",
+   "de_txt": "Sie verfügen über ausreichende Deutschkenntnisse zur Verständigung im Arbeitsalltag",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-07T22:52",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ba_12280-2026-76404-0-S",
    "src": "Jobbörse",
@@ -87552,7 +88025,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3581978072-114-9038",
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3585367239-114-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3589900586-114-9038"
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3589900586-114-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3593442853-114-9038"
    ],
    "person": "mykyta"
   },
