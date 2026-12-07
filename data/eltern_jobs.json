@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:16",
+ "generated": "2026-12-07T02:24",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1241,
@@ -85383,6 +85383,166 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:jw_065178874",
+   "src": "Jobware",
+   "title": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
+   "firma": "Fahrner Network GmbH Niederlassung Horb",
+   "street": "",
+   "lat": 48.4035425,
+   "lon": 8.0153059,
+   "ort": "Gengenbach",
+   "url": "https://www.jobware.de/job/kommissionierer-m-w-d-mit-staplerschein-in-gengenbach-065178874",
+   "posted": "2026-11-19",
+   "desc": "",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 15.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-11-19T10:04",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 46,
+      "changes": 1,
+      "min_wait": 6,
+      "walk_end": 7,
+      "end_stop": "Gengenbach",
+      "dep": "05:21",
+      "arr": "06:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Gengenbach",
+        "dep": "05:54",
+        "arr": "06:01",
+        "wait": 6,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach",
+        "to": "работа",
+        "dep": "06:01",
+        "arr": "06:07",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 49
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 22.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 180,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 154,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "08:21",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "08:21",
+        "min": 154
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 180
+     }
+    ],
+    "best": "транспорт",
+    "min": 46,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
    "id": "marina:ka_3361180678",
    "src": "Kleinanzeigen",
    "title": "Montagehelfer (m/w/d)",
@@ -88240,66 +88400,6 @@
    "status": "open",
    "also_urls": [],
    "person": "Марина"
-  },
-  {
-   "id": "mykyta:ba_16388-ZFGF9HEY3DWTBKPQ-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
-   "firma": "Fahrner Network GmbH Niederlassung Horb",
-   "ort": "Gengenbach",
-   "street": "",
-   "lat": 48.401978158,
-   "lon": 8.024364357,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16388-ZFGF9HEY3DWTBKPQ-S",
-   "posted": "2026-11-18",
-   "desc": "###### Zusammenfassung Wir suchen ab sofort Kommissionier \\(m/w/d\\) mit Staplerschein in Vollzeit für unseren Kunden in Gengenbach im 2-Schichtsystem. ###### Über den Kunden **FAHRNER GRUPPE** Gegründet im Jahr 1923 steht Fahrner seit über 100 Jahren auf dem Gebiet der Logistik für inhabergeführtes Unternehmertum – persönlich, zuverlässig, kompetent. Die Fahrner Network GmbH als Teil der Fahrner Gruppe ist ein starkes und international agierendes Unternehmen. Die Schwerpunkte liegen in der Übernahme komplexer Dienstleistungen entlang einer Wertschöpfungskette. ###### Beschreibung **Ihre Aufgaben** - Kommissionieren von Waren nach Auftrag - Scannen und Verpacken von Artikeln - Bedienung von Flurförderfahrzeugen - Unterstützung bei Lagerorganisation und Bestandskontrollen ###### Anforderungen **Ihre Qualifikation** - Gültiger Staplerschein und Erfahrung im Umgang mit Flurförderzeugen - Erfahrung im Lager- und Logistikbereich von Vorteil - Zuverlässige und sorgfältige Arbeitsweise - Körperliche Belastbarkeit und Teamfähigkeit - Bereitschaft zur Schichtarbeit \\(2-Schicht\\) ###### Was wir bieten **Ihre Vorteile** - unbefristeter Arbeitsvertrag mit attraktiver Vergütung und Sozialleistungen, sowie übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Zuschläge für Mehr-, Schicht-, Sonn- und Feiertagsarbeit Möglichkeit von Abschlagszahlungen zur finanziellen Flexibilität - Bis zu 30 Urlaubstage pro Jahr - Kostenfreie Vorsorgeuntersuchungen sowie Bereitstellung von Arbeitskleidung - Professionelle Betreuung durch das gesamte Fahrner Network Team – von der Bewerbung bis zum Vertragsabschluss - Gute Übernahmechancen bei renommierten Unternehmen ###### Mehr Informationen **Werden Sie Teil unseres Teams!** Wir nehmen uns die Zeit, Sie persönlich kennenzulernen und einen für Sie passenden Job zu finden. Auf Basis Ihres individuellen Werdegangs, Ihrer Ambitionen sowie Fähigkeiten entwickeln wir gemeinsam den besten Weg für Ihre Karriere. In unserer Stellenbörse finden Sie unsere aktuellen Jobangebote **www.fahrner-job.com**. Wir haben Ihr Interesse geweckt? Dann bewerben Sie sich noch heute. Gerne können Sie uns wie folgt kontaktieren: - Telefon: +49 7443 96 76 80 15 - WhatsApp: +49 174 34 29 301 - E-Mail: personal@fahrnernetwork.com **Wir freuen uns, bald von Ihnen zu hören!**",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 15.0,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
-   "prof": true,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-18T11:11",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 94,
-      "changes": 0,
-      "km": 22.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 94
-       }
-      ],
-      "risky": false,
-      "score": 168
-     }
-    ],
-    "best": "велосипед",
-    "min": 94,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/kommissionierer-m-w-d-mit-staplerschein-in-gengenbach-065178874"
-   ],
-   "person": "mykyta"
   },
   {
    "id": "mykyta:ba_14527-k61529.1838-S",
