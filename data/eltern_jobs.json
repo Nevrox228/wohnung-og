@@ -1,9 +1,113 @@
 {
- "generated": "2026-12-07T18:52",
+ "generated": "2026-12-07T20:03",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1243,
+ "count": 1244,
  "items": [
+  {
+   "id": "mykyta:ba_12280-2026-76404-0-S",
+   "src": "Jobbörse",
+   "title": "Restaurant-Mitarbeiter:in - TZ",
+   "firma": "Nikolaus Sauer Systemgastronomie e.K. McDonalds Offenburg",
+   "ort": "Offenburg",
+   "street": "Okenstr. 105",
+   "lat": 48.483828,
+   "lon": 7.9468785,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12280-2026-76404-0-S",
+   "posted": "2026-03-11",
+   "desc": "Gönn dir einen sicheren, spannenden und abwechslungsreichen Job. Bereite Bestellungen in der Küche zu und bediene Gäste im Restaurant oder am McDrive®. • Arbeite bei der Nr. 1 der Systemgastronomie. • Tariflohn mit Zuschlägen für Feiertage und Nachtschichten sowie Urlaubs- und Weihnachtsgeld. • Bei dir um die Ecke, mit flexiblen Zeiten und bunten Teams. Das spannende Berufsleben der Restaurant-Mitarbeiter:innen Starte in eine aufregende und sichere Zukunft bei McDonald’s, denn egal, was Morgen bringt: Menschen lieben Leckeres. Heute und für immer! Du findest bei unseren rund 1.450 Filialen in Deutschland sicher einen Job bei dir in der Nähe, wo du Bestellungen zubereitest und Gäste im Restaurant oder am McDrive® bedienst. So genießt du Teamwork, Flexibilität, Abwechslung, Spaß, Burgerduft und ein tolles Arbeitsklima, das Leistung honoriert. Du bekommst eine super Einarbeitung und profitierst von regelmäßigen Schulungen, um dich weiterzuentwickeln. Du wirst Teil einer der größten und beliebtesten Marken der Welt, bei der allein in Deutschland rund 65.000 Mitarbeiter:innen aus über 100 Nationen tatkräftig als ein inklusives und diverses Team zusammenarbeiten. Worauf wartest du? Bewirb dich jetzt! Die vielfältigen Aufgaben der Restaurant-Mitarbeiter:innen • Du begrüßt, berätst und bedienst Gäste – mit Freundlichkeit, Tipps und Professionalität. • Du arbeitest, wo gerade Bedarf ist: Küche, Kasse, McCafé® oder McDrive®. • Du repräsentierst die Weltmarke McDonald’s gegenüber unseren Gästen. Die idealen Voraussetzungen für Restaurant-Mitarbeiter:innen • Du organisierst dich gern und gut selbst. • Du arbeitest gern in diversen Teams. • Du bist serviceorientiert, positiv eingestellt und freundlich. • Du packst proaktiv mit an.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-07T19:22",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 38,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 12,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:11",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 38
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 38,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3593083117",
    "src": "Kleinanzeigen",
@@ -8718,7 +8822,9 @@
     "changes": 3
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/kuechenhilfe-w-m-d-median-unternehmensgruppe-/3593319673-109-9031"
+   ],
    "person": "Марина"
   },
   {
@@ -116037,9 +116143,7 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1735-S"
-   ],
+   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -180545,9 +180649,7 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1735-S"
-   ],
+   "also_urls": [],
    "person": "Марина"
   },
   {
