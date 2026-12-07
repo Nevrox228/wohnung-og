@@ -1,9 +1,469 @@
 {
- "generated": "2026-12-07T07:06",
+ "generated": "2026-12-07T08:20",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1241,
+ "count": 1245,
  "items": [
+  {
+   "id": "marina:ba_12951-252cb59b-8f54-413a--S",
+   "src": "Jobbörse",
+   "title": "Küchenhilfe (m/w/d)",
+   "firma": "MEDIAN Unternehmensgruppe B.V. & Co. KG",
+   "ort": "Nordrach",
+   "street": "Im Dorf 44",
+   "lat": 48.3992752,
+   "lon": 8.0817804,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-252cb59b-8f54-413a--S",
+   "posted": "2026-12-07",
+   "desc": "Ihre Aufgabenschwerpunkte✓ Speisen vorbereiten, zubereiten und anrichten✓ Waren fachgerecht einlagern und Lagerbestände sowie Verfallsdaten kontrollieren✓ Mitarbeit bei der Essenausgabe sowie Bedienung der Patienten✓ Bedienung von vorhandenen Maschinen und Aggregaten✓ Unterstützung des Küchenpersonals bei anfallenden Reinigungsarbeiten Ihr Profil✓ Freude am Kochen und Lust an der Arbeit im Küchen-Team✓ Gesundheitsausweis (kann nachgeholt werden, wir unterstützen)✓ Vorhandenes Grundwissen im Umgang mit HACCP von Vorteil ✓ Führerscheinklasse B ✓ Gute Deutschkenntnisse Wir bieten Ihnen die Vorteile eines Marktführers✓ Einen sicheren Arbeitsplatz in einer krisensicheren Branche✓ 30 Tage Urlaub im Jahr✓ Serviceleistungen innerhalb der Klinik ✓ Work-Life Balance durch geregelte und angenehme Dienstzeiten✓ Zahlreiche Mitarbeitervorteile für bekannte Marken (Corporate Benefits)✓ Betriebliche Altersvorsorge Wir haben Ihr Interesse geweckt?Dann freuen wir uns auf Ihre Online-Bewerbung.Wir schätzen Vielfalt und fördern Chancengleichheit, unabhängig von Alter, Herkunft, Geschlecht, Behinderung oder Religion. Bei uns zählt der Mensch mit seiner Persönlichkeit und seinen Kompetenzen.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 14.7,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Wir bieten Ihnen die Vorteile eines Marktführers",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Кухня",
+   "first_seen": "2026-12-07T07:36",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 102,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 4,
+      "end_stop": "Nordrach Rathaus",
+      "dep": "05:21",
+      "arr": "07:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7132",
+        "from": "Biberach",
+        "to": "Zell am Harmersbach",
+        "dep": "06:36",
+        "arr": "06:41",
+        "wait": 29,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7131",
+        "from": "Zell am Harmersbach",
+        "to": "Nordrach Rathaus",
+        "dep": "06:50",
+        "arr": "07:00",
+        "wait": 9,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nordrach Rathaus",
+        "to": "работа",
+        "dep": "07:00",
+        "arr": "07:04",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 111
+     },
+     {
+      "kind": "велосипед",
+      "min": 85,
+      "changes": 0,
+      "km": 20.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 85
+       }
+      ],
+      "risky": false,
+      "score": 150
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 285,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 259,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "19:22",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "19:22",
+        "min": 259
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 285
+     }
+    ],
+    "best": "транспорт",
+    "min": 102,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_12951-92f6a2a3-93dc-4b9d--S",
+   "src": "Jobbörse",
+   "title": "Montagehelfer (m/w/d)",
+   "firma": "Trafo Schneider GmbH",
+   "ort": "Offenburg",
+   "street": "Marlener Straße 21",
+   "lat": 48.4712228,
+   "lon": 7.9220473,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-92f6a2a3-93dc-4b9d--S",
+   "posted": "2026-12-07",
+   "desc": "Die Trafo Schneider GmbH gehört zur BruderGruppe, einem erfolgreichen mittelständischen Elektrogroßhandelsunternehmen mit angegliederten Fachbetrieben für Elektroantriebstechnik und namhaften regionalen Küchenkompetenzzentren. Die BruderGruppe zählt ca. 1000 Mitarbeitende an 26 Standorten in Baden-Württemberg, Rheinland-Pfalz, Sachsen, dem Saarland und Luxemburg. Unsere Kunden schätzen unser stets aktuelles Wissen in den Produktwelten der Elektrotechnik, unsere exzellente Warenverfügbarkeit sowie unsere leistungsfähigen Logistik- und Servicedienstleistungen. Wir bieten Ihnen ein wertschätzendes Arbeitsumfeld mit flachen Hierarchien und kurzen Entscheidungswegen. Gemeinsam leben wir Teamgeist, pflegen eine Zusammenarbeit auf Augenhöhe und legen großen Wert auf einen respektvollen Umgang miteinander. Innovationen fördern wir ebenso wie Ihre persönliche und berufliche Weiterentwicklung – in unserer offenen Unternehmenskultur sind Ihre Ideen herzlich willkommen.Deine Aufgaben✓ Mechanische Montage von Transformatoren✓ Spulenwickeln✓ Unterstützung beim Bau von Sonderanlagen in Zusammenarbeit mit erfahrenen Kollegen✓ Verpacken der Fertigwaren✓ Prüfung und Optimierung der technischen Abläufe in der Produktion Dein Profil✓ Hohes Maß an Zuverlässigkeit✓ Effiziente, selbstständige und strukturierte Arbeitsweise✓ Teamplayer und Hands-on-Mentalität✓ gute Deutschkenntnisse (B2) Unsere Benefits✓ 30 Tage Urlaub und zusätzlich freie Tage für besondere Ereignisse✓ Sonderzahlungen wie Urlaubs- und Weihnachtsgeld sowie Zuschuss zur privaten Altersvorsorge✓ Dienstrad-Leasing✓ Corporate Benefits✓ Familiäres Miteinander, kurze Entscheidungswege und eine intensive Einarbeitung✓ Regelmäßige Team- und Firmenevents Du hast Interesse an einer zukunftsorientierten und interessanten Herausforderung in einem mittelständischen Unternehmen? Wir freuen uns auf deine Bewerbung!Redaktionell empfohlener externer InhaltVideo anzeigenIch bin damit einverstanden, dass mir externe Inhalte angezeigt werden. Damit werden personenbezogene Daten an Drittplattformen übermittelt. Friedrich Streb GmbH hat darauf keinen Einfluss. Näheres dazu lesen Sie in unserer Datenschutzerklärung. Sie können die Anzeige jederzeit wieder [Website-Link gelöscht] ausblendenSie können solche externen Einbettungen mit diesem Schalter wieder deaktivieren (Datenschutzerklärung).Du hast Interesse an einer zukunftsorientierten und interessanten Herausforderung in einem mittelständischen Unternehmen? Wir freuen uns auf deine Bewerbung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 13.5,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse (B2) Unsere Benefits",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-07T07:36",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 12,
+      "walk_end": 4,
+      "end_stop": "Offenburg Einkaufszentren / OT",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S1",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Einkaufszentren / OT",
+        "dep": "06:00",
+        "arr": "06:08",
+        "wait": 12,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Einkaufszentren / OT",
+        "to": "работа",
+        "dep": "06:08",
+        "arr": "06:11",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 59,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 33,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:31",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:31",
+        "min": 33
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3563780324",
+   "src": "Kleinanzeigen",
+   "title": "Küchenhilfe (m/w/d) als Minijob (Bühl)",
+   "firma": "my-perfect-job.de",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenhilfe-m-w-d-als-minijob-buehl-/3563780324-107-8746",
+   "posted": "2026-12-07",
+   "posted_time": "08:08",
+   "desc": "BONVITA 360 HOSPITALITY GmbH sucht: Küchenhilfe (m/w/d) als Minijob JETZT BEWERBEN unter www.my-perfect-job.de/ebay/--600315952061.html ___________________________________________ **Willkommen bei BONVITA** BONVITA betreibt deutschlandweit Betriebsrestaurants und Verpflegungskonzepte für Unternehmen und Einrichtungen. In unseren Betriebsrestaurants sorgen wir mit frischen Speisen, verlässlichen Abläufen und einem hohen Qualitätsanspruch dafür, dass sich unsere Tischgäste jeden Tag gut versorgt fühlen. Für unser BONVITA Restaurant Team am Standort Bühl, suchen wir dich als Küchenhilfe (m/w/d) auf Minijob-Basis. Deine Arbeitszeiten: 43 Stunden / Monat, geregelt nach Absprache, Montag bis Freitag zwischen 11:30 Uhr und 13:30 Uhr **Küchenhilfe (m/w/d) als Minijob** Betriebsrestaurant - Bühl | Minijob | Montag bis Freitag **Deine Aufgaben** -> Vorbereitung kleiner Speisen wie belegter Brötchen, Salate und Mittagsgerichte -> Ansprechpartner für unsere Gäste im täglichen Betriebsablauf -> Ausgabe von Speisen an unsere Gäste -> Bedienung der Kasse -> Mithilfe bei Spül-, Reinigungs- und Aufräumarbeiten __________________ **Was dich bei uns erwartet** -> Unbefristetes Arbeitsverhältnis -> Familienfreundliche Arbeitszeiten von Montag bis Freitag -> Freie Wochenenden, Feiertage und Brückentage -> Kostenfreie Personalverpflegung -> Abwechslungsreiches Aufgabengebiet -> Bereitstellung der Arbeitskleidung __________________ **Dein Profil** -> Erste Erfahrung in der Gastronomie, Küche, Gemeinschaftsverpflegung oder im Service von Vorteil -> Quereinsteiger sind herzlich willkommen -> Serviceorientierte Arbeitsweise und Freude am Umgang mit Gästen -> Bereitschaft, im Team mitzuarbeiten und unterschiedliche Aufgaben zu übernehmen -> Gute Deutschkenntnisse (mind. B2) __________________ Klingt das gut? Dann freut sich Sascha Pauli auf deine Bewerbung. Bei Fragen melde dich gerne unter 0151 / 5598 7614 bei ihm. Eine Stellenanzeige von BONVITA 360° HOSPITALITY GmbH ___________________________________________ Um sich auf dieses Stellenangebot zu bewerben, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: www.my-perfect-job.de/ebay/--600315952061.html ___________________________________________",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 19.3,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse (mind B2) __________________ Klingt das gut?",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-07T07:36",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10001-1001167817-S",
    "src": "Jobbörse",
@@ -73750,8 +74210,6 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37600C48-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43231C35-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A49639C5-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35999C49-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C27-S"
@@ -76935,8 +77393,6 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37600C48-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43231C35-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A49639C5-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35999C49-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C27-S"
@@ -146884,7 +147340,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.jobware.de/job/lager-und-versandmitarbeiter-m-w-d-065472030"
+   ],
    "person": "mykyta"
   },
   {
@@ -162196,6 +162654,168 @@
     ],
     "best": "транспорт",
     "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3534409749",
+   "src": "Kleinanzeigen",
+   "title": "Mitarbeiter Produktion & Verpackung (m/w/d) ab 17,47€ / Std. | Offenburg | Vollzeit | Adecco | Job",
+   "firma": "Adecco Deutschland",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-produktion-verpackung-m-w-d-ab-17-47-std-offenburg-vollzeit-adecco-job/3534409749-111-9040",
+   "posted": "2026-11-07",
+   "posted_time": "08:08",
+   "desc": "Du suchst einen Job mit attraktivem Verdienst und echter Perspektive? Dann bist Du bei uns genau richtig! Für ein international agierendes Marken-Unternehmen, dessen Produkte aus dem Alltag kaum wegzudenken sind, suchen wir Verstärkung im Bereich Produktion & Verpackung am Standort Offenburg . Dich erwartet ein fairer Einstiegslohn von 17,47€ pro Stunde zzgl. Branchen- und Schichtzulagen . Einsteigen, anpacken und langfristig durchstarten - bewirb dich noch heute bei uns! **Deine Vorteile** * ein attraktiver Einstiegslohn von 17,47€ pro Stunde zzgl. Branchen- und Schichtzulagen * eine langfristige Perspektive mit Option auf Übernahme * ein unbefristeter Arbeitsvertrag * Urlaubs- und Weihnachtsbonus * persönliche Betreuung durch deine Ansprechpartnerin bei Adecco **Deine Aufgaben** * Verpacken von Kleberollen und ähnlichen Produkten * Unterstützen und Überwachen von Produktionsabläufen * Qualitätskontrolle * Einhaltung von Hygiene-, Sicherheits- und Qualitätsstandards **Das bringst du mit** * erste Erfahrung in einer vergleichbaren Position ist von Vorteil * Schichtbereitschaft ist zwingend erforderlich (Früh-, Spät- und ggf. Nachtschicht) * gute Deutsch-Kenntnisse (mind. B-Niveau), um eine reibungslose Kommunikation sicher zu stellen * zuverlässige Arbeitsweise und Flexibilität **Call to Action** Dann sollten wir uns unbedingt kennenlernen! Bitte sende uns Deinen Lebenslauf bevorzugt über unsere Online-Bewerbungsplattform oder über die angegebene E-Mail-Adresse und wir setzen uns mit Dir in Verbindung. Wir freuen uns über die Bewerbung von Menschen, die zur Vielfalt unseres Unternehmens beitragen. **Kontakt** Nathalie Seyfarth Tel.: +49 696 68194 164",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "нужен",
+   "de_txt": "gute Deutsch-Kenntnisse (mind B-Niveau), um eine reibungslose Kommunikation sicher zu stellen",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-08T13:52",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
     "changes": 1
    },
    "status": "open",
