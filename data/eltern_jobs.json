@@ -1,9 +1,1105 @@
 {
- "generated": "2026-12-08T11:36",
+ "generated": "2026-12-08T14:39",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1272,
+ "count": 1279,
  "items": [
+  {
+   "id": "marina:ba_12160-13947466-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter Wareneingang (m/w/d)",
+   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
+   "ort": "Oberkirch",
+   "street": "",
+   "lat": 48.519867587,
+   "lon": 8.068633213,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13947466-S",
+   "posted": "2026-12-08",
+   "desc": "Du packst gerne mit an und behältst bei Waren und Aufträgen den Überblick? Für unseren Kunden in Oberkirch suchen wir einen Lagermitarbeiter (m/w/d) in Tagschicht. Du unterstützt im Wareneingang, kommissionierst Aufträge und übernimmst den Zuschnitt von Folien. Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Du arbeitest in Tagschicht: 10.00-18.00 Uhr - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 16,00EUR pro Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Diese spannenden Aufgaben kommen auf Dich zu: - Wareneingang: Du unterstützt bei der Annahme und Kontrolle eingehender Waren. - Warentransport: Du transportierst Materialien innerhalb des Betriebs und stellst sie am benötigten Platz bereit. - Kommissionierung: Du stellst Waren anhand der jeweiligen Aufträge sorgfältig zusammen. - Folienzuschnitt: Du schneidest Folien nach vorgegebenen Maßen zu. - Warenwirtschaft: Du erfasst und pflegst Warenbewegungen im Warenwirtschaftssystem. Das bringst du mit: - Systemkenntnisse: Du bringst PC-Kenntnisse mit und kennst Dich mit Warenwirtschaftssystemen aus. - Deutschkenntnisse: Du kannst Dich auf Deutsch verständigen und Arbeitsanweisungen sicher verstehen. - Sorgfalt: Du arbeitest genau und zuverlässig - besonders beim Kommissionieren und Zuschneiden. - Praktisches Geschick: Du gehst sicher und verantwortungsbewusst mit Materialien um. - Teamgeist: Du packst mit an und unterstützt Deine Kollegen im täglichen Lagerbetrieb. Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 #HE cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 1.6,
+   "de": "немного",
+   "de_txt": "Deutschkenntnisse: Du kannst Dich auf Deutsch verständigen und Arbeitsanweisungen sicher verstehen.",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 12,
+      "changes": 0,
+      "km": 2.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 12
+       }
+      ],
+      "risky": false,
+      "score": 12
+     },
+     {
+      "kind": "транспорт",
+      "min": 30,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 17,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:15",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:15",
+        "arr": "07:25",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB2",
+        "from": "Oberkirch",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:25",
+        "arr": "07:28",
+        "wait": null,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:45",
+        "min": 17
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 30
+     },
+     {
+      "kind": "пешком",
+      "min": 33,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 33
+       }
+      ],
+      "risky": false,
+      "score": 36
+     }
+    ],
+    "best": "велосипед",
+    "min": 12,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_11868-13947259-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter für die Automobilindustrie (m/w/d)",
+   "firma": "I. K. Hofmann GmbH Hofmann Bühl",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13947259-S",
+   "posted": "2026-12-08",
+   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit und 3-Schicht für einen unserer Kunden aus der Automobilindustrie in Bühl. Diese Herausforderung wartet auf Sie: - Montagetätigkeiten - Bedienen verschiedener Produktionsautomaten - Prüfen mit verschiedenen Prüfmitteln - Sichtkontrolle - Maschinenbedienung - Verpackung/ Ablegen in Gitterboxen Das bringen Sie mit: - Bereitschaft zur Schichtarbeit - gute Deutschkenntnisse - Teamplayer Unser Angebot: - Schneller und unkomplizierter Einstieg - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Individuelle Begleitung und Beratung im Bewerbungsprozess und im Kundeneinsatz - Arbeitsmedizinische und sicherheitstechnische Betreuung Wir freuen uns auf Ihren Anruf: Gerne beantworten wir Ihre Fragen telefonisch unter der 07223-9791310 bzw. per E-Mail unter folgender Adresse: jobs-buehl@hofmann.info Wir freuen uns, bald von Ihnen zu hören!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3507628077",
+   "src": "Kleinanzeigen",
+   "title": "Maschinenbediener - Produktion (m/w/d) ab 20,43 €/ ... (29151427)",
+   "firma": "hokify GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/maschinenbediener-produktion-m-w-d-ab-20-43-29151427-/3507628077-111-8047",
+   "posted": "2026-12-08",
+   "posted_time": "13:07",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/qs1ZHlC ⬅️ - - - - - - - - ️ Du willst einen Job, bei dem du richtig mit anpacken kannst und Teil eines starken Teams wirst? Dann bist du bei uns genau richtig! Für unseren renommierten Kunden Schaeffler am Standort Lahr suchen wir ab sofort engagierte Maschinenbediener (m/w/d), die Lust haben, Verantwortung zu übernehmen und aktiv zur hohen Qualität erstklassiger Produkte beizutragen. Deine Aufgaben: - Bedienung und Bestückung der Produktionsmaschinen - Arbeiten nach Zeichnungen - Bei Eignung CNC-Fräsen und - Drehen - Einlegearbeiten an der Maschine - Messarbeiten durchführen - Durchführung der Qualitätsprüfung - Umrüsten und Werkzeugwechsel an den Maschinen Das bringst du mit: - Erfahrung in der Maschinenbedienung und Maschinenbestückung - Gutes technisches Verständnis - Kenntnisse in Zeichnungslesen - CNC-Erfahrung ist wünschenswert - Zuverlässige, selbstständige Arbeitsweise - Gute Deutschkenntnisse in Wort und Schrift - Mobilität - Bereitschaft zur 4-Schicht Das bieten wir dir: - Festanstellung bei der DEKRA Arbeit Gruppe nach DGB/GVP-Tarifvertrag - Attraktive Vergütung nach Tarif inklusive aller Sozialleistungen - Entwicklungs- und Weiterbildungsmöglichkeiten, damit du beruflich weiterkommst ------------------------- Interesse? Dann bist du nur einen Schritt entfernt! Nutze deine Chance und sende uns noch heute deine aussagekräftigen Bewerbungsunterlagen zu – oder ruf uns einfach an, wenn du Fragen hast. Wir freuen uns darauf, dich kennenzulernen! Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/qs1ZHlC",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_13635-664bb27e_JB5312229-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d)",
+   "firma": "Manthey Racing GmbH",
+   "ort": "Freudenstadt",
+   "street": "",
+   "lat": 48.477166,
+   "lon": 8.3960275,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-664bb27e_JB5312229-S",
+   "posted": "2026-12-08",
+   "desc": "Ihre zukünftigen Aufgaben • Unterstützung bei allgemeinen Tätigkeiten innerhalb der Produktion • Durchführung einfacher mechanischer Arbeiten • Unterstützung der Fachkräfte im täglichen Fertigungsablauf • Sicherstellung von Ordnung und Sauberkeit am Arbeitsplatz Das bringen Sie mit • Mechanische Grundkenntnisse und handwerkliches Geschick • Gutes technisches Verständnis und räumliches Vorstellungsvermögen • Eine sorgfältige und zuverlässige Arbeitsweise • Motivation und Freude an praktischer Arbeit • Eigeninitiative und die Bereitschaft, sich in neue Aufgaben einzuarbeiten • Teamfähigkeit und Einsatzbereitschaft Das bieten wir Ihnen • Einen Arbeitsplatz in einem modernen, wachstumsorientierten Unternehmen • Möglichkeit der persönlichen und beruflichen Weiterentwicklung • Flache Hierarchien und die Möglichkeit, eigene Ideen einzubringen und Verantwortung zu übernehmen • Praxisnahe Einarbeitung • Vermögenswirksame Leistungen • Betriebliche Altersvorsorge • Firmenfitness (kostenlose Fitnessstudio-Mitgliedschaft) • Mitarbeiterevents (wie z.B. Sommer- oder Weihnachtsfeier) • DTM Family & Friends Event • Dienstradleasing (Lease a Bike) • Exklusive Mitarbeiterrabatte (Manthey Merchshop, Corporate Benefits, GIANT, etc.) • Verpflegungszuschuss • Frisches Obst sowie Kaffee und Wasser Über unsManthey ist Spezialist für Porsche GT-Modelle und zählt seit 30 Jahren zu den weltweit führenden Porsche-Rennteams. Das Unternehmen mit Sitz in Meuspath am Nürburgring beschäftigt über 400 Mitarbeiter und wird von den Brüdern Martin und Nicolas Raeder geführt. Die Porsche AG ist mit 67% Mehrheitseigner. In vier Geschäftsbereichen – Racing, Road Cars, Race Cars und Experience – sowie den Marken „Raeder Motorsport“ und „Equipment for Rennsport“ vereint Manthey seine langjährige Erfahrung und vielfältige Kompetenz. Das Mission Statement „Closer to Perfection“ verdeutlicht die Werte und das Handeln des gesamten Unternehmens. Manthey is a specialist in Porsche GT models and has been one of the world's leading Porsche racing teams for 30 years. Based in Meuspath at the Nürburgring, the company has over 400 employees and is managed by brothers Martin and Nicolas Raeder. Porsche AG is the majority shareholder with 67%. Manthey combines its many years of experience and diverse expertise in four business divisions – Racing, Road Cars, Race Cars and Experience – as well as in the brands “Raeder Motorsport” and “Equipment for Rennsport”. The mission statement \"Closer to Perfection\" underlines the values and actions of the entire company.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 23.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 142,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 6,
+      "end_stop": "FDS Nordstadt",
+      "dep": "05:21",
+      "arr": "07:43",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Freudenstadt Hauptbahnhof",
+        "dep": "05:54",
+        "arr": "07:09",
+        "wait": 6,
+        "min": 75
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE40",
+        "from": "Freudenstadt Hauptbahnhof",
+        "to": "Freudenstadt Stadtbahnhof",
+        "dep": "07:20",
+        "arr": "07:25",
+        "wait": 11,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7787",
+        "from": "Freudenstadt Stadtbahnhof",
+        "to": "FDS Nordstadt",
+        "dep": "07:35",
+        "arr": "07:38",
+        "wait": 10,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "FDS Nordstadt",
+        "to": "работа",
+        "dep": "07:38",
+        "arr": "07:43",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 151
+     },
+     {
+      "kind": "велосипед",
+      "min": 149,
+      "changes": 0,
+      "km": 36.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 149
+       }
+      ],
+      "risky": false,
+      "score": 278
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 655,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 629,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "16:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "16:17",
+        "min": 629
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 655
+     }
+    ],
+    "best": "транспорт",
+    "min": 142,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12438-13947393-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w)d) Nacharbeit 3 Schicht",
+   "firma": "expertum GmbH",
+   "ort": "Sasbach bei Achern",
+   "street": "",
+   "lat": 48.629953828001,
+   "lon": 8.130383804,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12438-13947393-S",
+   "posted": "2026-12-08",
+   "desc": "Die expertum Gruppe bietet technischen und kaufmännischen Fach- und Führungskräften attraktive Aufgaben und Karrierechancen in der Industrie. Für unsere Mitarbeiter sind wir ein zuverlässiger und fairer Partner - gehen Sie mit expertum den Weg zu neuen beruflichen Herausforderungen bei namhaften und wertschätzenden Kunden! HIER WERDEN SIE ARBEITEN: Unser Kunde ist ein internationales Industrieunternehmen im Elektrobereich mit rund 100.000 Mitarbeiter in mehr als 100 Ländern. Allein an den Standorten in Deutschland sind über 10.000 Mitarbeiter beschäftigt. In Sasbach werden mit energiesparenden und umweltschonenden Technologien Energie-Verteilersysteme entwickelt und produziert. Zur Unterstützung des Teams in der Fertigung suchen wir ab sofort einen engagierten Produktionshelfer (m/w)d) Nacharbeit 3 Schicht. DIES SIND IHRE AUFGABEN: - Zu Ihren Tätigkeiten gehört die Nacharbeit an produzierten Schaltschränken. - Zum Abdichten der Teile verwenden Sie u.a. Silikon, Schleifarbeiten erledigen Sie manuell oder mit leichten Handwerkzeugen. - Rangierarbeit führen Sie mit einer elektrischen Ameise durch. DAS BRINGEN SIE MIT: - Sie überzeugen durch Ihre Erfahrung in der Produktion, insbesondere in der Metallbearbeitung. - Sie sind bereit, im 3-Schichtsystem zu arbeiten. - Ihre Kollegen können sich jederzeit auf Sie verlassen. WIR GARANTIEREN IHNEN: - Unbefristeter Arbeitsvertrag inkl. Urlaubs- und Weihnachtsgeld - Tarifliche Entlohnung nach dem GVP-Tarifwerk sowie ggf. Branchenzuschläge - Betriebliche Altersvorsorge - Hochwertige Profi-Schutz- und -Arbeitskleidung sowie arbeitsmedizinische Vorsorge - Arbeitsplatzbezogene Weiterbildungen - Mitarbeiter-Prämien zu besonderen Anlässen - Vielzahl an Shopping-Rabatten - Spannende Projekte bei wertschätzenden Kunden LEBENSLAUF GENÜGT: Die Online-Bewerbung bei expertum dauert nur wenige Minuten. Laden Sie einfach Ihren Lebenslauf hoch, überprüfen Sie die übernommenen Daten und schicken Sie die Bewerbung ab - fertig. Alternativ können Sie uns Ihre Bewerbung auch per E-Mail zukommen lassen. Wir freuen uns auf Sie!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 11.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 20,
+      "end_stop": "Sasbachwalden WZG",
+      "dep": "16:36",
+      "arr": "17:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:15",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Sasbachwalden WZG",
+        "dep": "17:21",
+        "arr": "17:31",
+        "wait": 6,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbachwalden WZG",
+        "to": "работа",
+        "dep": "17:31",
+        "arr": "17:50",
+        "min": 20
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 80
+     },
+     {
+      "kind": "велосипед",
+      "min": 73,
+      "changes": 0,
+      "km": 17.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 73
+       }
+      ],
+      "risky": false,
+      "score": 126
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12160-13947466-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter Wareneingang (m/w/d)",
+   "firma": "cleo - eine Marke der akut... Kompetente Lösungen GmbH",
+   "ort": "Oberkirch",
+   "street": "",
+   "lat": 48.519867587,
+   "lon": 8.068633213,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12160-13947466-S",
+   "posted": "2026-12-08",
+   "desc": "Du packst gerne mit an und behältst bei Waren und Aufträgen den Überblick? Für unseren Kunden in Oberkirch suchen wir einen Lagermitarbeiter (m/w/d) in Tagschicht. Du unterstützt im Wareneingang, kommissionierst Aufträge und übernimmst den Zuschnitt von Folien. Das bieten wir Dir: - Unbefristeter Arbeitsvertrag mit langfristiger Perspektive - Du arbeitest in Tagschicht: 10.00-18.00 Uhr - Sehr gute Übernahmemöglichkeiten durch unseren Kunden - Attraktive Vergütung in Höhe von 16,00EUR pro Stunde - Urlaubs- und Weihnachtsgeld - Kostenfreie Arbeitskleidung bereits zum Start - Ein erstes Gespräch bequem am Telefon, ohne Fahrtkosten und ohne Wartezeit Diese spannenden Aufgaben kommen auf Dich zu: - Wareneingang: Du unterstützt bei der Annahme und Kontrolle eingehender Waren. - Warentransport: Du transportierst Materialien innerhalb des Betriebs und stellst sie am benötigten Platz bereit. - Kommissionierung: Du stellst Waren anhand der jeweiligen Aufträge sorgfältig zusammen. - Folienzuschnitt: Du schneidest Folien nach vorgegebenen Maßen zu. - Warenwirtschaft: Du erfasst und pflegst Warenbewegungen im Warenwirtschaftssystem. Das bringst du mit: - Systemkenntnisse: Du bringst PC-Kenntnisse mit und kennst Dich mit Warenwirtschaftssystemen aus. - Deutschkenntnisse: Du kannst Dich auf Deutsch verständigen und Arbeitsanweisungen sicher verstehen. - Sorgfalt: Du arbeitest genau und zuverlässig - besonders beim Kommissionieren und Zuschneiden. - Praktisches Geschick: Du gehst sicher und verantwortungsbewusst mit Materialien um. - Teamgeist: Du packst mit an und unterstützt Deine Kollegen im täglichen Lagerbetrieb. Neugierig geworden? Bewirb dich jetzt ganz einfach ohne Anschreiben! Telefon:0781 95099320, E-Mail: offenburg@hey-cleo.de oder schreib uns direkt per WhatsApp: 0171 9349937 #HE cleo ist Dein persönlicher Jobfinder. Bei uns dreht sich alles um Dich - Deine Talente, Deine Wünsche, Deine Ziele. Wir begleiten Dich auf Deiner Karriereleiter, ob als Einsteiger oder erfahrene Fachkraft. Mit unserer Marktkenntnis und unserem Engagement finden wir nicht nur einen Job, sondern den Job, der Deine Stärken schätzt, Dir Freude bereitet und Balance in Deinem Leben schafft. Also? Lass uns gemeinsam den Job finden, der Dich zum Strahlen bringt!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 1.6,
+   "de": "немного",
+   "de_txt": "Deutschkenntnisse: Du kannst Dich auf Deutsch verständigen und Arbeitsanweisungen sicher verstehen.",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 12,
+      "changes": 0,
+      "km": 2.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 12
+       }
+      ],
+      "risky": false,
+      "score": 12
+     },
+     {
+      "kind": "транспорт",
+      "min": 30,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 17,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:15",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:15",
+        "arr": "07:25",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB2",
+        "from": "Oberkirch",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:25",
+        "arr": "07:28",
+        "wait": null,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:45",
+        "min": 17
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 30
+     },
+     {
+      "kind": "пешком",
+      "min": 33,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 33
+       }
+      ],
+      "risky": false,
+      "score": 36
+     }
+    ],
+    "best": "велосипед",
+    "min": 12,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_11868-13947259-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter für die Automobilindustrie (m/w/d)",
+   "firma": "I. K. Hofmann GmbH Hofmann Bühl",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13947259-S",
+   "posted": "2026-12-08",
+   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit und 3-Schicht für einen unserer Kunden aus der Automobilindustrie in Bühl. Diese Herausforderung wartet auf Sie: - Montagetätigkeiten - Bedienen verschiedener Produktionsautomaten - Prüfen mit verschiedenen Prüfmitteln - Sichtkontrolle - Maschinenbedienung - Verpackung/ Ablegen in Gitterboxen Das bringen Sie mit: - Bereitschaft zur Schichtarbeit - gute Deutschkenntnisse - Teamplayer Unser Angebot: - Schneller und unkomplizierter Einstieg - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Individuelle Begleitung und Beratung im Bewerbungsprozess und im Kundeneinsatz - Arbeitsmedizinische und sicherheitstechnische Betreuung Wir freuen uns auf Ihren Anruf: Gerne beantworten wir Ihre Fragen telefonisch unter der 07223-9791310 bzw. per E-Mail unter folgender Adresse: jobs-buehl@hofmann.info Wir freuen uns, bald von Ihnen zu hören!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-08T13:54",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3593649724",
    "src": "Kleinanzeigen",
@@ -85660,7 +86756,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3593633231-111-8051"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3593633231-111-8051",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m/3593785629-111-8051"
    ],
    "person": "Марина"
   },
@@ -194509,7 +195606,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-in-teilzeit-in-schwanau/3593714471-109-8038"
+   ],
    "person": "Марина"
   },
   {
