@@ -1,9 +1,113 @@
 {
- "generated": "2026-12-08T00:42",
+ "generated": "2026-12-08T08:07",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1245,
+ "count": 1246,
  "items": [
+  {
+   "id": "alexey:ba_10000-1208946519-S",
+   "src": "Jobbörse",
+   "title": "Wir suchen Verstärkung! Gärtner/Landwirt/Quereinsteiger (m/w/d)",
+   "firma": "Vollmer Christian",
+   "ort": "Appenweier",
+   "street": "Dorfstr. 58",
+   "lat": 48.5179008,
+   "lon": 8.0061668,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208946519-S",
+   "posted": "2026-12-08",
+   "desc": "**Wir suchen Verstärkung! Gärtner/Landwirt/Quereinsteiger (m/w/d)** Du arbeitest gerne draußen, bist handwerklich geschickt und hast Freude an der Natur? Dann bist du bei uns genau richtig. Wir sind ein kleiner Gartenbaubetrieb und suchen zur Verstärkung unseres Teams einen zuverlässigen und motivierten Mitarbeiter, der gerne anpackt und Freude an abwechslungsreichen Tätigkeiten im Grünen hat. **Deine Aufgaben:** Pflegen und Gestalten von Grün und Außenanlage. Pflanzarbeiten sowie allgemeine gärtnerische Tätigkeiten wie Rasen mähen, Hecken schneiden. Bedienung und Pflege von Maschinen und Geräten. **Was bringst du mit:** Idealerweise eine Ausbildung als Gärtner, Landwirt oder einem vergleichbaren Beruf. Gerne auch motivierte Quereinsteiger mit Interesse an der Natur und Pflanzen. Handwerkliches Geschick und technisches Verständnis. Zuverlässigkeit,Teamfähigkeit und selbständige Arbeitsweise . Führerschein Klasse B wäre super, aber kein muss. Freude an körperlicher Arbeit im Freien. **Das bieten wir:** Ein abwechslungsreichen und sicheren Arbeitsplatz. Ein angenehmes Arbeitsklima in einem familiären Team. Eine gründliche Einarbeitung. Moderne Maschinen und Arbeitsgeräte. Leistungsgerechte Bezahlung. Langfristige Perspektiven und Entwicklungsmöglichkeiten. **Klingt gut?** Dann freuen wir uns darauf, dich kennenzulernen! Bewirb dich unkompliziert bei uns oder melde dich einfach telefonisch. Wir freuen uns auf deine Bewerbung. Christian Vollmer Gartengestaltung Dorfstraße 58 77767 Nesselried. 0170/9068203 Vollmer.christian@[gmx.de](http://gmx.de)",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "alexey",
+   "km": 5.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Garten- & Landschaftsbau",
+   "first_seen": "2026-12-08T01:13",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 32,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 3,
+      "end_stop": "Nesselried Schule",
+      "dep": "18:23",
+      "arr": "18:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:23",
+        "arr": "18:33",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch",
+        "to": "Nesselried Schule",
+        "dep": "18:33",
+        "arr": "18:52",
+        "wait": null,
+        "min": 19
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nesselried Schule",
+        "to": "работа",
+        "dep": "18:52",
+        "arr": "18:55",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 32
+     },
+     {
+      "kind": "велосипед",
+      "min": 34,
+      "changes": 0,
+      "km": 7.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 34
+       }
+      ],
+      "risky": false,
+      "score": 48
+     }
+    ],
+    "best": "транспорт",
+    "min": 32,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Алексей"
+  },
   {
    "id": "marina:ka_3593436963",
    "src": "Kleinanzeigen",
