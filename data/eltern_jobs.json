@@ -1,9 +1,536 @@
 {
- "generated": "2026-12-09T16:47",
+ "generated": "2026-12-09T19:28",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1313,
+ "count": 1316,
  "items": [
+  {
+   "id": "marina:ba_13103-26843_JB5319449-S",
+   "src": "Jobbörse",
+   "title": "Reinigungskraft (m/w/d)",
+   "firma": "Piepenbrock Dienstleistungsgruppe GmbH & Co.KG",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13103-26843_JB5319449-S",
+   "posted": "2026-12-09",
+   "desc": "Reinigungskraft (m/w/d) Ihre Aufgaben: Sie übernehmen Aufgaben wie die Reinigung von Büros, Sanitäranlagen und Fluren Sie sorgen für Sauberkeit und Hygiene, entsorgen Müll umweltgerecht und füllen verbrauchte Materialien auf Sie reinigen Fußböden und Einrichtungsgegenstände nach einem vorgegebenen Reinigungsplan Sie sind zuständig für die regelmäßige Reinigung gemäß den vorgegebenen Richtlinien und Hygienestandards Ihre Qualifikationen: Sie zeichnen sich unter anderem durch Ihre Pünktlichkeit aus Sie bringen eine ordentliche und strukturierte Arbeitsweise mit Sie besitzen Teamgeist, Engagement und ein gutes Auge für Sauberkeit Sie zeichnen sich durch ein freundliches Auftreten und ein gepflegtes Erscheinungsbild aus Eigenverantwortliches Arbeiten und eine hohe Einsatzbereitschaft runden Ihr Profil ab Was Sie erwartet: Ein erfolgreiches und deutschlandweit tätiges Familienunternehmen mit langjähriger Tradition Eine verlässliche Bezahlung nach Tarifvertrag Eine gute Balance zwischen Arbeit und Privatleben durch geregelte Arbeitszeiten Arbeitszeiten, die zu Ihrem Leben passen: Nach Absprache und passend zu den Objektzeiten Eine sorgfältige Einarbeitung für einen erfolgreichen Arbeitsstart Betreuung durch unsere Objektleitung vor Ort Werden Sie Teil der großen Piepenbrock Familie!",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-09T17:22",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_11081-DI2RGVVKH27A40MA-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer Endkontrolle (m/w/d) | 15,88 €/Std. | 3-Schicht | Zell am Harmersbach",
+   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
+   "ort": "Zell am Harmersbach",
+   "street": "",
+   "lat": 48.343856671,
+   "lon": 8.087533316,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-DI2RGVVKH27A40MA-S",
+   "posted": "2026-12-09",
+   "desc": "Produktionshelfer Endkontrolle (m/w/d) | 15,88 €/Std. | 3-Schicht | Zell am Harmersbach Standort: Zell am Harmersbach Anstellungsart(en): Vollzeit Zweck und Ziel der Stelle Sie möchten in der Produktion durchstarten und legen Wert auf eine sorgfältige Arbeitsweise sowie hohe Qualitätsstandards? Für unseren Kunden in Zell am Harmersbach suchen wir Produktionshelfer Endkontrolle (m/w/d), die gefertigte Produkte prüfen, dokumentieren und für die weitere Verarbeitung oder den Versand vorbereiten. Mit Ihrer Arbeit leisten Sie einen wichtigen Beitrag zur Qualitätssicherung und Kundenzufriedenheit. Freuen Sie sich auf einen Stundenlohn von 15,88 €, eine 40-Stunden-Woche, tarifgebundene Vergütung nach IG Metall / Elektro sowie die Arbeit im 3-Schicht-System. - Durchführung von Qualitäts- und Sichtprüfungen an gefertigten Produkten - Sicherstellung hoher Qualitätsstandards in der Endkontrolle - Dokumentation von Prüf- und Produktionsergebnissen - Vorbereitung der Produkte für Verpackung und Versand - Unterstützung der Produktions- und Qualitätsprozesse Ihre Aufgaben in der Endkontrolle - Einlegen und Entnehmen von Teilen an der Prüfanlage - Prüfung der Bauteile mittels Prüfdorn - Dokumentation von Prüf- und Produktionsergebnissen - Bereitstellung und Vorbereitung von Verpackungsmaterialien - Verpacken und Kennzeichnen freigegebener Produkte - Innerbetrieblicher Materialtransport mit dem Handhubwagen (Ameise) - Arbeiten im Stehen unter Einhaltung von Qualitäts-, Sicherheits- und Ordnungsvorschriften - Unterstützung bei allgemeinen Tätigkeiten in Endkontrolle und Produktion Das bringen Sie mit - Erste Erfahrung in der Produktion oder Qualitätssicherung wünschenswert - Grundlegende Deutschkenntnisse in Wort und Schrift - Sorgfältige und qualitätsbewusste Arbeitsweise - Bereitschaft zur Arbeit im 3-Schicht-System - Zuverlässigkeit, Teamfähigkeit und Belastbarkeit - Verständnis für Qualitäts- und Sicherheitsvorgaben Darauf können Sie sich freuen - Stundenlohn von 15,88 € pro Stunde - Tarifgebundene Vergütung nach IG Metall / Elektro - 40-Stunden-Woche - Arbeit im 3-Schicht-System - Gute Übernahmechancen - Strukturierte Einarbeitung - Persönliche Betreuung durch Manpower - Langfristige Perspektive in einem modernen Industrieunternehmen Ihr Ansprechpartner bei Manpower Arif Aslan Manpower GmbH & Co. KG Telefon: 0541 1816627 E-Mail: arif.aslan@manpower.de Ihre Sicherheit und der Schutz Ihrer Daten sind uns wichtig Manpower steht für einen sicheren und transparenten Bewerbungsprozess. Wir fordern im Rahmen des Recruitings niemals Zahlungen, Bankdaten oder sensible persönliche Informationen an. Wenn Sie verdächtige Nachrichten erhalten, die vorgeben, von uns zu stammen, kontaktieren Sie uns bitte. Informationen und Kontaktlink finden Sie unter > Job-Scamming. Abteilung(en): Automobil Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: GVP-Tarifvertrag",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "marina",
+   "km": 20.9,
+   "de": "немного",
+   "de_txt": "Grundlegende Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-09T17:22",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 72,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 15,
+      "end_stop": "Birach",
+      "dep": "05:21",
+      "arr": "06:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS12",
+        "from": "Biberach",
+        "to": "Birach",
+        "dep": "06:13",
+        "arr": "06:19",
+        "wait": 6,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Birach",
+        "to": "работа",
+        "dep": "06:19",
+        "arr": "06:33",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 78
+     },
+     {
+      "kind": "велосипед",
+      "min": 120,
+      "changes": 0,
+      "km": 29.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 120
+       }
+      ],
+      "risky": false,
+      "score": 220
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 343,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 317,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "11:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "11:04",
+        "min": 317
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 343
+     }
+    ],
+    "best": "транспорт",
+    "min": 72,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_11081-DI2RGVVKH27A40MA-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer Endkontrolle (m/w/d) | 15,88 €/Std. | 3-Schicht | Zell am Harmersbach",
+   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
+   "ort": "Zell am Harmersbach",
+   "street": "",
+   "lat": 48.343856671,
+   "lon": 8.087533316,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-DI2RGVVKH27A40MA-S",
+   "posted": "2026-12-09",
+   "desc": "Produktionshelfer Endkontrolle (m/w/d) | 15,88 €/Std. | 3-Schicht | Zell am Harmersbach Standort: Zell am Harmersbach Anstellungsart(en): Vollzeit Zweck und Ziel der Stelle Sie möchten in der Produktion durchstarten und legen Wert auf eine sorgfältige Arbeitsweise sowie hohe Qualitätsstandards? Für unseren Kunden in Zell am Harmersbach suchen wir Produktionshelfer Endkontrolle (m/w/d), die gefertigte Produkte prüfen, dokumentieren und für die weitere Verarbeitung oder den Versand vorbereiten. Mit Ihrer Arbeit leisten Sie einen wichtigen Beitrag zur Qualitätssicherung und Kundenzufriedenheit. Freuen Sie sich auf einen Stundenlohn von 15,88 €, eine 40-Stunden-Woche, tarifgebundene Vergütung nach IG Metall / Elektro sowie die Arbeit im 3-Schicht-System. - Durchführung von Qualitäts- und Sichtprüfungen an gefertigten Produkten - Sicherstellung hoher Qualitätsstandards in der Endkontrolle - Dokumentation von Prüf- und Produktionsergebnissen - Vorbereitung der Produkte für Verpackung und Versand - Unterstützung der Produktions- und Qualitätsprozesse Ihre Aufgaben in der Endkontrolle - Einlegen und Entnehmen von Teilen an der Prüfanlage - Prüfung der Bauteile mittels Prüfdorn - Dokumentation von Prüf- und Produktionsergebnissen - Bereitstellung und Vorbereitung von Verpackungsmaterialien - Verpacken und Kennzeichnen freigegebener Produkte - Innerbetrieblicher Materialtransport mit dem Handhubwagen (Ameise) - Arbeiten im Stehen unter Einhaltung von Qualitäts-, Sicherheits- und Ordnungsvorschriften - Unterstützung bei allgemeinen Tätigkeiten in Endkontrolle und Produktion Das bringen Sie mit - Erste Erfahrung in der Produktion oder Qualitätssicherung wünschenswert - Grundlegende Deutschkenntnisse in Wort und Schrift - Sorgfältige und qualitätsbewusste Arbeitsweise - Bereitschaft zur Arbeit im 3-Schicht-System - Zuverlässigkeit, Teamfähigkeit und Belastbarkeit - Verständnis für Qualitäts- und Sicherheitsvorgaben Darauf können Sie sich freuen - Stundenlohn von 15,88 € pro Stunde - Tarifgebundene Vergütung nach IG Metall / Elektro - 40-Stunden-Woche - Arbeit im 3-Schicht-System - Gute Übernahmechancen - Strukturierte Einarbeitung - Persönliche Betreuung durch Manpower - Langfristige Perspektive in einem modernen Industrieunternehmen Ihr Ansprechpartner bei Manpower Arif Aslan Manpower GmbH & Co. KG Telefon: 0541 1816627 E-Mail: arif.aslan@manpower.de Ihre Sicherheit und der Schutz Ihrer Daten sind uns wichtig Manpower steht für einen sicheren und transparenten Bewerbungsprozess. Wir fordern im Rahmen des Recruitings niemals Zahlungen, Bankdaten oder sensible persönliche Informationen an. Wenn Sie verdächtige Nachrichten erhalten, die vorgeben, von uns zu stammen, kontaktieren Sie uns bitte. Informationen und Kontaktlink finden Sie unter > Job-Scamming. Abteilung(en): Automobil Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: GVP-Tarifvertrag",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": false,
+   "who": "mykyta",
+   "km": 20.9,
+   "de": "немного",
+   "de_txt": "Grundlegende Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-09T17:22",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 72,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 15,
+      "end_stop": "Birach",
+      "dep": "05:21",
+      "arr": "06:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS12",
+        "from": "Biberach",
+        "to": "Birach",
+        "dep": "06:13",
+        "arr": "06:19",
+        "wait": 6,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Birach",
+        "to": "работа",
+        "dep": "06:19",
+        "arr": "06:33",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 78
+     },
+     {
+      "kind": "велосипед",
+      "min": 120,
+      "changes": 0,
+      "km": 29.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 120
+       }
+      ],
+      "risky": false,
+      "score": 220
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 343,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 317,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "11:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "11:04",
+        "min": 317
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 343
+     }
+    ],
+    "best": "транспорт",
+    "min": 72,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10000-1208980226-S",
    "src": "Jobbörse",
@@ -93359,7 +93886,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-postbote-botin-briefzusteller-in/3577016363-247-8043",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3586116816-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3586116816-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-/3594840304-247-8047"
    ],
    "person": "Марина"
   },
@@ -105957,7 +106485,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3566732073-247-8047",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3576409941-247-8047",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-postbote-botin-briefzusteller-in/3577016363-247-8043",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3586116816-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitungszusteller-in-briefzusteller-in-postbote-botin/3586116816-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-/3594840304-247-8047"
    ],
    "person": "mykyta"
   },
