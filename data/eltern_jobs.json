@@ -1,9 +1,182 @@
 {
- "generated": "2026-12-09T12:01",
+ "generated": "2026-12-09T14:14",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1309,
+ "count": 1310,
  "items": [
+  {
+   "id": "mykyta:ka_3594603451",
+   "src": "Kleinanzeigen",
+   "title": "Werkstudent / Praktikant im Einkauf (m/w/d)",
+   "firma": "Stepstone",
+   "ort": "Biberach",
+   "plz": "77781",
+   "street": "",
+   "lat": 48.3322296,
+   "lon": 8.0108583,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/werkstudent-praktikant-im-einkauf-m-w-d-/3594603451-107-8049",
+   "posted": "2026-12-09",
+   "posted_time": "13:17",
+   "desc": "Werkstudent / Praktikant im Einkauf (m/w/d) bei Liebherr-Purchasing Services GmbH HIER BEWERBEN: https://www.stepstone.de/job/14840997/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- Die Liebherr-Purchasing Services GmbH mit Sitz in Biberach der Riß übernimmt als interner Dienstleister die Einkaufsorganisation und -koordination für die Firmengruppe Liebherr. Zusätzlich verantwortet die Gesellschaft unter anderem die zentralen Bereiche Logistik, Industriebau, Zentraleinkauf Stahl und Bau sowie den Liebherr-Shop. Werkstudent / Praktikant im Einkauf (m/w/d) Job-ID 73289 Aufgaben ● Selbstständige Bearbeitung von Projekten ● Erstellung von Analysen und Auswertungen ● Unterstützung in verschiedenen strategischen Einkaufstätigkeiten ● Vorbereitung von Präsentationen und Unterlagen für das Management ● Unterstützung bei der Planung und Durchführung von Workshops und Events Profil ● Immatrikulierter Student (m/w/d) im Bereich Wirtschaftsingenieurwesen oder einer vergleichbaren Fachrichtung ● Erste Erfahrungen im Einkauf oder Supply Chain Management ● Ausgeprägte analytische Fähigkeiten sowie technische und IT-Affinität ● Gute Kenntnisse in den MS-Office Anwendungen insbesondere in Excel ● Sehr gute Deutsch-Kenntnisse in Wort und Schrift ● Freude an der Arbeit - sowohl im Team als auch selbständig Wir bieten ● Einstieg in eine erfolgreiche Firmengruppe ● Abwechslungsreiche und verantwortungsvolle Aufgaben, um die Theorie in der Praxis anzuwenden ● Gute Work-Life-Balance - mit flexiblen Arbeitszeiten ● Betriebsrestaurant mit Speisenangebot aus regionalen Lebensmitteln ● Kollegiales Miteinander und Gestaltungsfreiraum KLED1_DE",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 22.7,
+   "de": "нужен",
+   "de_txt": "Sehr gute Deutsch-Kenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-09T12:37",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 29,
+      "end_stop": "Biberach Volksbank",
+      "dep": "07:23",
+      "arr": "09:03",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "07:34",
+        "arr": "07:43",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Gengenbach",
+        "dep": "07:49",
+        "arr": "08:03",
+        "wait": 6,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Gengenbach Bahnhofstraße",
+        "to": "Biberach Volksbank",
+        "dep": "08:18",
+        "arr": "08:35",
+        "wait": 15,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Biberach Volksbank",
+        "to": "работа",
+        "dep": "08:35",
+        "arr": "09:03",
+        "min": 29
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 135,
+      "changes": 0,
+      "km": 33.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 135
+       }
+      ],
+      "risky": false,
+      "score": 250
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 300,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 274,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "18:37",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "18:37",
+        "min": 274
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 300
+     }
+    ],
+    "best": "транспорт",
+    "min": 100,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10001-1004132194-S",
    "src": "Jobbörse",
@@ -29472,22 +29645,21 @@
    "person": "mykyta"
   },
   {
-   "id": "alexey:ba_12908-065355777-S",
-   "src": "Jobbörse",
+   "id": "alexey:jw_065355777",
+   "src": "Jobware",
    "title": "Gärtnerische Hilfskraft (m/w/d) für den Bauhof",
    "firma": "Gemeinde Appenweier",
-   "ort": "Appenweier",
    "street": "",
-   "lat": 48.5425633,
-   "lon": 7.9905836,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065355777-S",
+   "lat": 48.5605374,
+   "lon": 7.9778001,
+   "ort": "Appenweier",
+   "url": "https://www.jobware.de/job/gaertnerische-hilfskraft-m-w-d-fuer-den-bauhof-065355777",
    "posted": "2026-12-03",
-   "desc": "Vorheriges Bild Nächstes Bild Gemeinde Appenweier - Ortenaukreis Die Gemeinde Appenweier sucht zum nächstmöglichen Zeitpunkt einen. Gärtnerische Hilfskraft (m/w/d) für den Bauhof Gemeinde Appenweier Appenweier Teilzeit unbefristet Es handelt sich hierbei um eine unbefristete Teilzeitstelle. Sie kann entweder ganzjährig zu 50% (19,5 Wochenstunden) oder halbjährig (März-Oktober) mit entsprechend höherem Beschäftigungsumfang erfolgen. Zum Aufgabengebiet gehören die gesamten, vielseitigen Aufgaben eines kommunalen Bauhofes. Ihr Profil: Sie verfügen über Kenntnisse im gärtnerischen Bereich Handwerkliches Geschick, Flexibilität und selbstständiges Arbeiten, Teamfähigkeit und ein freundliches Auftreten sind für Sie eine Selbstverständlichkeit Sie besitzen einen gültigen Führerschein der Klasse B oder höher Unser Angebot: Bezahlung nach Entgeltgruppe E03 Stufe 1-6 TVöD mit entsprechenden Zulagen, Jahressonderzahlung, JobRad und betrieblicher Altersversorgung Persönliche Schutz- und Dienstkleidung ist eine Selbstverständlichkeit Regelmäßige Fort- und Weiterbildungsmöglichkeiten Interessiert? Dann bewerben Sie sich bitte unter der Kennziffer 3000/2026 per E-Mail an bewerbung@appenweier.de. Fachliche Fragen beantwortet Ihnen gerne unser Bauhofleiter Filippo La Spina, Tel. 0176 24227748. Für Fragen allgemeiner Art steht Ihnen Sarah Huber von der Personalverwaltung, unter Tel. 07805 9595-208, E-Mail: personalwesen@appenweier.de, gerne zur Verfügung. Jetzt bewerben! Weitere Informationen zur Gemeinde Appenweier finden Sie unter www.appenweier.de Wir freuen uns auf Ihre Bewerbung!",
+   "desc": "",
    "zeit": "",
-   "schicht": false,
-   "quer": false,
    "who": "alexey",
-   "km": 6.8,
+   "approx": true,
+   "km": 8.3,
    "de": "?",
    "de_txt": "",
    "help": "",
@@ -29501,80 +29673,13 @@
     "opts": [
      {
       "kind": "транспорт",
-      "min": 34,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 13,
-      "end_stop": "Appenweier Oberkircher Straße",
-      "dep": "23:37",
-      "arr": "00:10",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Oberkircher Straße",
-        "dep": "23:44",
-        "arr": "23:58",
-        "wait": null,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Oberkircher Straße",
-        "to": "работа",
-        "dep": "23:58",
-        "arr": "00:10",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 34
-     },
-     {
-      "kind": "велосипед",
-      "min": 38,
-      "changes": 0,
-      "km": 9.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 38
-       }
-      ],
-      "risky": false,
-      "score": 56
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 145,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 119,
-      "end_stop": "Offenburg Bahnhof",
+      "min": 40,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Urloffen Zimmern",
       "dep": "05:21",
-      "arr": "07:46",
+      "arr": "06:01",
       "legs": [
        {
         "walk": true,
@@ -29591,36 +29696,66 @@
         "mode": "R-Bahn",
         "line": "RS2",
         "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
+        "to": "Appenweier",
         "dep": "05:32",
-        "arr": "05:48",
+        "arr": "05:41",
         "wait": null,
-        "min": 16
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7135",
+        "from": "Appenweier",
+        "to": "Urloffen Zimmern",
+        "dep": "05:52",
+        "arr": "05:55",
+        "wait": 11,
+        "min": 3
        },
        {
         "walk": true,
         "mode": "пешком",
         "line": "",
-        "from": "Offenburg Bahnhof",
+        "from": "Urloffen Zimmern",
         "to": "работа",
-        "dep": "05:48",
-        "arr": "07:46",
-        "min": 119
+        "dep": "05:55",
+        "arr": "06:01",
+        "min": 7
        }
       ],
-      "full": false,
+      "full": true,
       "risky": false,
-      "score": 145
+      "score": 43
+     },
+     {
+      "kind": "велосипед",
+      "min": 52,
+      "changes": 0,
+      "km": 12.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 52
+       }
+      ],
+      "risky": false,
+      "score": 84
      }
     ],
     "best": "транспорт",
-    "min": 34,
-    "changes": 0
+    "min": 40,
+    "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/gaertnerische-hilfskraft-m-w-d-fuer-den-bauhof-065355777"
-   ],
+   "also_urls": [],
    "person": "Алексей"
   },
   {
@@ -121730,7 +121865,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-compensation-benefits-m-w-d-/3594602931-107-8049"
+   ],
    "person": "mykyta"
   },
   {
