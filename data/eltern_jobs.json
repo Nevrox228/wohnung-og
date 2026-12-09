@@ -1,9 +1,1873 @@
 {
- "generated": "2026-12-09T06:13",
+ "generated": "2026-12-09T10:23",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1290,
+ "count": 1302,
  "items": [
+  {
+   "id": "marina:ba_10001-1004131135-S",
+   "src": "Jobbörse",
+   "title": "Reinigungskraft (m/w/d) Minijob in Offenburg",
+   "firma": "SGR Venter GmbH + Co.KG",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.459910044,
+   "lon": 7.925488618,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004131135-S",
+   "posted": "2026-12-09",
+   "desc": "Für ein Objekt in Offenburg (Nähe Bushaltestelle Elgersweier Gewerbegebiet) suchen wir ab sofort eine zuverlässige Reinigungskraft (m/w/d) für die Unterhaltsreinigung. Arbeitszeiten: Montag - Freitag / jeweils 1,75 Stunden **Wahlweise entweder** von 17:00 - 18:45 Uhr oder von 18:00 - 19:45 Uhr 8,75 Stunden in der Woche Wir bieten: - eine faire Vergütung nach Tarif - eine ordentliche Einarbeitung - kompetente Ansprechpartner vor Ort Grundkenntnisse in Deutsch erwünscht. Wir freuen uns auf Ihre Bewerbung!",
+   "zeit": " / Minijob",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 14.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 10,
+      "end_stop": "Offenburg Messe Offenburg",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Messe Offenburg",
+        "dep": "05:55",
+        "arr": "06:02",
+        "wait": 7,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Messe Offenburg",
+        "to": "работа",
+        "dep": "06:02",
+        "arr": "06:11",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 63,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:36",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 63
+     },
+     {
+      "kind": "велосипед",
+      "min": 82,
+      "changes": 0,
+      "km": 20.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 82
+       }
+      ],
+      "risky": false,
+      "score": 144
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-minijob-in-offenburg/3594364587-107-9039"
+   ],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-104230A27946C72-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Biberach",
+   "street": "",
+   "lat": 48.32806624,
+   "lon": 8.011793466,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-104230A27946C72-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Biberach **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Metall **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Kommissionierer (m/w/d) in der Metallbranche** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Kommissionieren der Ware** mit entsprechenden Geräten oder von Hand * **Entladen, Sortieren und Zählen** der Waren sowie Retouren-Handling * Bedienen und verwalten des **Warenwirtschaftssystems** Ihr Profil: * **Ausbildung:**Abgeschlossene Ausbildung im Lagerbereich * **Berufserfahrung:** Erfahrung im Lager * **Hard Skills:** Grundkenntnisse der deutschen Sprache * **Arbeitszeit:** Bereitschaft zur 1- bzw. 2-Schicht * **Soft Skills:** Teamgeist, Flexibilität und eine strukturierte Arbeitsweise Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Kommissionierer (m/w/d) in der Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 23.2,
+   "de": "немного",
+   "de_txt": "Grundkenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Abgeschlossene Ausbildung im Lagerbereich",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 134,
+      "changes": 0,
+      "km": 33.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 134
+       }
+      ],
+      "risky": false,
+      "score": 248
+     }
+    ],
+    "best": "велосипед",
+    "min": 134,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-105555A43239C36-S",
+   "src": "Jobbörse",
+   "title": "Projektmitarbeiter (m/w/d) - Verpackung",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43239C36-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Raum Bühl **Arbeitszeitmodell:** Vollzeit **Branche:** Dienstleistungen **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Projektmitarbeiter (m/w/d) - Verpackung Langfristige Beschäftigungsoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Verpacken**von Kunststofferzeugnissen * Stanzen von **Kunststoffplättchen** * **Qualitätskontrolle** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einem produzierenden Unternehmen * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Tagschicht * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Projektmitarbeiter (m/w/d) - Verpackung im Raum Bühl.",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-105555A30624C60-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) im Bereich Verpackung",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A30624C60-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Großraum Bühl **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Kunststoff **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d) im Bereich Verpackung** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Abpacken**von Kunststoffgranulat * **Palettieren** * innerbetrieblicher **Transport** * Umgang mit **big packs** Das bringen Sie mit: * **Berufserfahrung**: keine Kenntnisse erforderlich * **Arbeitszeit**: 3-Schicht * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig * körperliche **Belastbarkeit** Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d) in Bühl und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_12688-REG-46581-RJA-S",
+   "src": "Jobbörse",
+   "title": "Machine Operator / Maschinen- und Anlagenführer für Abfüll- und Verpackungsanlagen (m/w/d)",
+   "firma": "UHU GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-46581-RJA-S",
+   "posted": "2026-12-09",
+   "desc": "Machine Operator / Maschinen- und Anlagenführer (m/w/d) für Abfüll- und Verpackungsanlagen (befristet) Wir suchen einen Machine Operator / Maschinen- und Anlagenführer (m/w/d) für Abfüll- und Verpackungsanlagen (befristet) – mit technischen Kenntnissen, um unsere Produktion in unserer Klebstoffsparte bei UHU in Bühl zu verstärken. Mach einen Unterschied für unsere Marke: Wie du dich einbringen kannst: Deine Leidenschaft ist es, ausgewählte Maschinen zu bedienen, zu rüsten, einzustellen und in Betrieb zu nehmen, Kollegen fachlich an der Anlage anzuleiten und organisatorische Aufgaben anlagenbezogen zu übernehmen? Gestalte die Zukunft mit uns. So sehen deine Hauptaufgaben aus: * Bedienung (Überwachung und Steuerung) von einzelnen zugewiesenen Abfüll- und Verpackungsanlagen * Dokumentation der Prozessabläufe * Selbstständiges Rüsten, Einstellen und Inbetriebnehmen der Maschinen nach Anweisung * Fachliche Anleitung, Einarbeitung und Schulung von Mitarbeitenden an den zugewiesenen Anlagen * Koordination und Priorisierung von Fertigungsaufträgen und Auftragswechseln innerhalb der Schicht * Mitverantwortung für Ordnung, Sauberkeit und Arbeitssicherheit im Arbeitsbereich * Mitwirkung beim kontinuierlichen Verbesserungsprozess Dein Team: Du arbeitest in einem Team von Maschinenbedienern und Transporteuren an einzelnen zugewiesenen Anlagen und berichtest an den Teamleiter Konfektionierung. Was dich zu einer idealen Besetzung macht: * Abgeschlossene technische oder handwerkliche Ausbildung, z. B. als Industriemechaniker, Mechatroniker oder vergleichbar * Erfahrung in der Bedienung und Führung von Maschinen und Anlagen sowie idealerweise erste Erfahrung in einer koordinierenden Position * Technisches Verständnis sowie gute Kenntnisse in MS Office sowie SAP * Bereitschaft zur Schichtarbeit (2-Schicht-Betrieb) sowie bei Bedarf an den Wochenenden * Gute Deutschkenntnisse in Wort und Schrift * Teamfähigkeit, Zuverlässigkeit und Verantwortungsbewusstsein * Selbstständige, strukturierte und sicherheitsorientierte Arbeitsweise verbunden mit unternehmerischem Denken und Handeln Was wir dir bieten: * Sehr gute Arbeits- und Vertragsbedingungen der chemischen Industrie * Ein agiles, modernes und internationales Arbeitsumfeld mit sehr guten Weiterentwicklungsmöglichkeiten * 30 Tage Urlaub und weitere zusätzliche arbeitsfreie Tage * Eine gute Work-Life-Balance und sehr gute Konzepte zu Gesundheit und Wohlbefinden der Mitarbeiter * Viele weitere Benefits wie eine betriebliche Altersvorsorge, eine moderne Kantine, kostenlose Getränke und Obst, gute Verkehrsanbindung und kostenlose Mitarbeiterparkplätze Neugierig auf uns? Tauche ein: Über Bolton Bolton ist ein italienisches Familienunternehmen für schnelllebige Konsumgüter mit 10.500 Mitarbeitern in 60 Büros, 17 Produktionsstätten, 10 Forschungs- und Entwicklungslabors und 14 Fischereifahrzeugen weltweit. Mit einem vielfältigen Portfolio von über 60 Qualitätsmarken bereichert Bolton seit mehr als 75 Jahren das Leben von Millionen von Menschen jeden Tag und macht ihren Alltag köstlicher, angenehmer, nützlicher und schöner. Über Klebstoffe Bolton Adhesives ist ein Geschäftsbereich von Bolton, der innovative Klebe- und Dichtungsprodukte liefert. Wir verbessern ständig unsere sehr leistungsfähigen Produkte, Rezepturen und Verpackungen, um sicherzustellen, dass sie die Natur und die Menschen respektieren und gleichzeitig das Leben jedes Haushalts verbessern. Gestalte deine Zukunft mit uns, bewirb dich jetzt! Für mehr Informationen wende dich an Alessandro Wolber | mail oder gehe auf jobs.boltongroup.net UHU GmbH Herrmannstraße 7 77815 Bühl",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3594356994",
+   "src": "Kleinanzeigen",
+   "title": "Minijob Verlademitarbeiter/in für die Schiffsbefrachtung",
+   "firma": "BITE GmbH",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-verlademitarbeiter-in-fuer-die-schiffsbefrachtung/3594356994-107-8088",
+   "posted": "2026-12-09",
+   "posted_time": "08:29",
+   "desc": "Hermann Uhl KG Ortenau Kies - Transportbeton - Betonerzeugnisse Werde ein UHL Rockstar! Sie möchten Teil unseres Teams werden? Dann freuen wir uns auf Ihre Bewerbung! Ihre Benefits - Moderne Arbeitsmittel und Technologien - Familienunternehmen / keine Konzernstruktur - 30 Tage Urlaub im Jahr - Weiterbildungsmöglichkeiten - Möglichkeiten zur Altersvorsorge - Vermögenswirksame Leistungen - Prämie bei langjähriger Betriebszugehörigkeit - Hansefit - Bikeleasing - Attraktive Firmenrabatte & Sonderkonditionen für unsere Mitarbeitenden - Team-Events - Sommerfest, Waldspeck oder auch unsere Weihnachtsfeiern Minijob Verlademitarbeiter/in für die Schiffsbefrachtung Wir sind ein zukunftsorientiertes Familienunternehmen mit 9 Standorten in der Ortenau und am Kaiserstuhl. Seit über 90 Jahren sind wir im Bereich der Sand- und Kiesgewinnung sowie der Herstellung von Transportbeton und Betonerzeugnissen tätig. Unsere Mission ist es, unsere Region nachhaltig mit herausragenden natürlichen Baustoffen zu versorgen. Wir suchen für unsere Schiffsverladung in Kehl am Hafen flexible Aushilfen - gerne auch Rentner. Das sind Ihre Aufgaben - Als Verlader bei der Schiffsverladung sind Sie für die Durchführung und Dokumentation des Verladeprozesses von Sand und Kies auf das anliegende Schiff zuständig. Es sind keine speziellen Kenntnisse erforderlich. Das bringen Sie mit Die Kernzeiten sind zwischen Montag bis Freitag zwischen 7 - 17 Uhr. In Ausnahmefällen kann es auch mal vorkommen, dass wir von 10 - 20 Uhr Unterstützung benötigen. Ihr Mehrwert - Eine gründliche Einarbeitung - Ein familiäres und kollegiales Arbeitsumfeld - Flache Hierarchien und kurze Entscheidungswege - Eigenverantwortliches Arbeiten - Team-Events - Sommerfest, Waldspeck oder auch unsere Weihnachtsfeiern Interesse? Dann schreiben Sie uns einfach ein paar Zeilen über sich. Wir freuen uns, von Ihnen zu hören! Keyfacts - Ab sofort - Minijob - unbefristet - Minijob - Hafen Kehl Ihr Ansprechpartner Tel.: 0781 508-142 Einblick in eines unserer Events Sei es beim zünftigen Besuch der Cannstatter Wasen, bei fröhlichen Sommerfesten, einem entspannten Waldspeck oder unserer festlichen Weihnachtsfeier - diese Events stärken nicht nur den Teamgeist, sondern sorgen auch für unvergessliche Erinnerungen. Es sind die gemeinsamen Momente, die unser Team noch enger zusammenschweißen und immer wieder für gute Stimmung sorgen. Über uns Arbeiten mit Herz und Zukunft - Willkommen bei der Hermann UHL KG Bei der Hermann UHL KG sind Sie mehr als nur eine Nummer - Sie sind ein geschätzter Teil eines traditionsreichen Familienunternehmens, das seit 1932 für Menschlichkeit, Innovation und Zusammenhalt steht. Hier erwarten Sie flache Hierarchien, schnelle Entscheidungen und ein offenes, flexibles Arbeitsumfeld, in dem Ihre Ideen zählen. Wir legen Wert auf echtes Miteinander - sei es im Team, mit der Unternehmerfamilie oder unseren Kunden. Wenn Sie in einem Unternehmen arbeiten möchten, das Ihre Einzigartigkeit schätzt, Sie fördert und Ihnen Freiraum für eigene Entscheidungen gibt, dann sind Sie bei uns genau richtig! ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖ Bewerbungsformular: https://s.b-ite.com/1vxff (kopieren Sie die gewünschte URL einfach in die Adressleiste Ihres Browsers) ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_13356-104230A27946C72-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Biberach",
+   "street": "",
+   "lat": 48.32806624,
+   "lon": 8.011793466,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-104230A27946C72-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Biberach **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Metall **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Kommissionierer (m/w/d) in der Metallbranche** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Kommissionieren der Ware** mit entsprechenden Geräten oder von Hand * **Entladen, Sortieren und Zählen** der Waren sowie Retouren-Handling * Bedienen und verwalten des **Warenwirtschaftssystems** Ihr Profil: * **Ausbildung:**Abgeschlossene Ausbildung im Lagerbereich * **Berufserfahrung:** Erfahrung im Lager * **Hard Skills:** Grundkenntnisse der deutschen Sprache * **Arbeitszeit:** Bereitschaft zur 1- bzw. 2-Schicht * **Soft Skills:** Teamgeist, Flexibilität und eine strukturierte Arbeitsweise Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Kommissionierer (m/w/d) in der Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 23.2,
+   "de": "немного",
+   "de_txt": "Grundkenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Abgeschlossene Ausbildung im Lagerbereich",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 134,
+      "changes": 0,
+      "km": 33.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 134
+       }
+      ],
+      "risky": false,
+      "score": 248
+     }
+    ],
+    "best": "велосипед",
+    "min": 134,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105555A43239C36-S",
+   "src": "Jobbörse",
+   "title": "Projektmitarbeiter (m/w/d) - Verpackung",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43239C36-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Raum Bühl **Arbeitszeitmodell:** Vollzeit **Branche:** Dienstleistungen **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Projektmitarbeiter (m/w/d) - Verpackung Langfristige Beschäftigungsoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Verpacken**von Kunststofferzeugnissen * Stanzen von **Kunststoffplättchen** * **Qualitätskontrolle** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einem produzierenden Unternehmen * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Tagschicht * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Projektmitarbeiter (m/w/d) - Verpackung im Raum Bühl.",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Сортировка / упаковка",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105555A30624C60-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) im Bereich Verpackung",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A30624C60-S",
+   "posted": "2026-12-09",
+   "desc": "**Ort:** Großraum Bühl **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Kunststoff **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d) im Bereich Verpackung** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Abpacken**von Kunststoffgranulat * **Palettieren** * innerbetrieblicher **Transport** * Umgang mit **big packs** Das bringen Sie mit: * **Berufserfahrung**: keine Kenntnisse erforderlich * **Arbeitszeit**: 3-Schicht * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig * körperliche **Belastbarkeit** Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d) in Bühl und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3594395788",
+   "src": "Kleinanzeigen",
+   "title": "Lagerhelfer (m/w/d) bei Hansgrohe - 16,20€ pro Stunde | Offenburg | Vollzeit | Adecco | Job | Staplerfahrer",
+   "firma": "Adecco Deutschland",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-bei-hansgrohe-16-20-pro-stunde-offenburg-vollzeit-adecco-job-staplerfahrer/3594395788-247-9039",
+   "posted": "2026-12-09",
+   "posted_time": "09:38",
+   "desc": "Du suchst einen Job, in den du auch ohne Erfahrung schnell und unkompliziert einsteigen kannst? Dann haben wir genau das Richtige für dich! Bei Hansgrohe in Offenburg suchen wir Lagerhelfer (m/w/d) , die im neuen Jahr mit anpacken. Hier erwartet dich ein fairer Stundenlohn von 16,20€ sowie eine langfristige Perspektive . Wenn dich das anspricht, dann bewirb dich noch heute! **Deine Vorteile** * ein fairer Stundenlohn von 16,20€ mit Steigungsmöglichkeit auf 25,23€ nach 15 Monaten * 25% Nachtschichtzuschlag * eine langfristige Perspektive mit Option auf Übernahme * Urlaubs- und Weihnachtsbonus * Dein Adecco-Team steht dir jederzeit mit Rat und Tat zur Seite **Deine Aufgaben** * Kommissioniertätigkeiten * Verpacken von Produkten in Kartons * Vorbereitung der Kartonage **Dein Profil** * Quereinsteiger willkommen! - Erfahrung ist nicht nötig * Ein Staplerschein ist ein Plus, aber kein Muss * Du bringst Bereitschaft zur Arbeit im Schichtsystem mit ( entweder 2-Schicht oder Dauernacht ) * Gute Deutsch-Kenntnisse (ab B2) erleichtern dir die Kommunikation mit Kollegen und Vorgesetzten **Call to Action** Dann sollten wir uns unbedingt kennenlernen! Bitte sende uns Deinen Lebenslauf bevorzugt über unsere Online-Bewerbungsplattform oder über die angegebene E-Mail-Adresse und wir setzen uns mit Dir in Verbindung. Wir freuen uns über die Bewerbung von Menschen, die zur Vielfalt unseres Unternehmens beitragen. **Kontakt** Nathalie Seyfarth Tel.: +49 696 68194 164",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.1,
+   "de": "немного",
+   "de_txt": "Gute Deutsch-Kenntnisse (ab B2) erleichtern dir die Kommunikation mit Kollegen und Vorgesetzten",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3594402800",
+   "src": "Kleinanzeigen",
+   "title": "Referent Verpackungsmanagement & Regulatory Affairs (m/w/d) / Job / Arbeit / Vollzeit / Homeoffice-Optionen",
+   "firma": "XING",
+   "ort": "Offenburg",
+   "plz": "77654",
+   "street": "",
+   "lat": 48.4755964,
+   "lon": 7.9828459,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/referent-verpackungsmanagement-regulatory-affairs-m-w-d-job-arbeit-vollzeit-homeoffice-optionen/3594402800-109-9038",
+   "posted": "2026-12-09",
+   "posted_time": "09:47",
+   "desc": "VIVIL A. MÜLLER GMBH & CO. KG sucht eine Fachkraft für Verpackungsmanagement in Offenburg; die Position ist ausschließlich vor Ort. Im Fokus stehen die Umsetzung der EU-Verpackungsverordnung (PPWR) sowie Lebensmittelrecht und Druckdatenfreigaben. Hier bewerben: https://www.xing.com/via/jobs/offenburg-referent-verpackungsmanagement-regulatory-affairs-159529687?sc_cmp=parb043f14e -----------------------------------------------------------------",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 9.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Сортировка / упаковка",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 1,
+      "min_wait": 16,
+      "walk_end": 4,
+      "end_stop": "Zell-Weierbach Abtsberghalle",
+      "dep": "06:32",
+      "arr": "07:31",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S1",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Zell-Weierbach Abtsberghalle",
+        "dep": "07:15",
+        "arr": "07:28",
+        "wait": 16,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Zell-Weierbach Abtsberghalle",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:31",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 62
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 68,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 42,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:29",
+        "min": 42
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 68
+     },
+     {
+      "kind": "велосипед",
+      "min": 66,
+      "changes": 0,
+      "km": 16.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 66
+       }
+      ],
+      "risky": false,
+      "score": 112
+     }
+    ],
+    "best": "транспорт",
+    "min": 59,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3594356994",
+   "src": "Kleinanzeigen",
+   "title": "Minijob Verlademitarbeiter/in für die Schiffsbefrachtung",
+   "firma": "BITE GmbH",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-verlademitarbeiter-in-fuer-die-schiffsbefrachtung/3594356994-107-8088",
+   "posted": "2026-12-09",
+   "posted_time": "08:29",
+   "desc": "Hermann Uhl KG Ortenau Kies - Transportbeton - Betonerzeugnisse Werde ein UHL Rockstar! Sie möchten Teil unseres Teams werden? Dann freuen wir uns auf Ihre Bewerbung! Ihre Benefits - Moderne Arbeitsmittel und Technologien - Familienunternehmen / keine Konzernstruktur - 30 Tage Urlaub im Jahr - Weiterbildungsmöglichkeiten - Möglichkeiten zur Altersvorsorge - Vermögenswirksame Leistungen - Prämie bei langjähriger Betriebszugehörigkeit - Hansefit - Bikeleasing - Attraktive Firmenrabatte & Sonderkonditionen für unsere Mitarbeitenden - Team-Events - Sommerfest, Waldspeck oder auch unsere Weihnachtsfeiern Minijob Verlademitarbeiter/in für die Schiffsbefrachtung Wir sind ein zukunftsorientiertes Familienunternehmen mit 9 Standorten in der Ortenau und am Kaiserstuhl. Seit über 90 Jahren sind wir im Bereich der Sand- und Kiesgewinnung sowie der Herstellung von Transportbeton und Betonerzeugnissen tätig. Unsere Mission ist es, unsere Region nachhaltig mit herausragenden natürlichen Baustoffen zu versorgen. Wir suchen für unsere Schiffsverladung in Kehl am Hafen flexible Aushilfen - gerne auch Rentner. Das sind Ihre Aufgaben - Als Verlader bei der Schiffsverladung sind Sie für die Durchführung und Dokumentation des Verladeprozesses von Sand und Kies auf das anliegende Schiff zuständig. Es sind keine speziellen Kenntnisse erforderlich. Das bringen Sie mit Die Kernzeiten sind zwischen Montag bis Freitag zwischen 7 - 17 Uhr. In Ausnahmefällen kann es auch mal vorkommen, dass wir von 10 - 20 Uhr Unterstützung benötigen. Ihr Mehrwert - Eine gründliche Einarbeitung - Ein familiäres und kollegiales Arbeitsumfeld - Flache Hierarchien und kurze Entscheidungswege - Eigenverantwortliches Arbeiten - Team-Events - Sommerfest, Waldspeck oder auch unsere Weihnachtsfeiern Interesse? Dann schreiben Sie uns einfach ein paar Zeilen über sich. Wir freuen uns, von Ihnen zu hören! Keyfacts - Ab sofort - Minijob - unbefristet - Minijob - Hafen Kehl Ihr Ansprechpartner Tel.: 0781 508-142 Einblick in eines unserer Events Sei es beim zünftigen Besuch der Cannstatter Wasen, bei fröhlichen Sommerfesten, einem entspannten Waldspeck oder unserer festlichen Weihnachtsfeier - diese Events stärken nicht nur den Teamgeist, sondern sorgen auch für unvergessliche Erinnerungen. Es sind die gemeinsamen Momente, die unser Team noch enger zusammenschweißen und immer wieder für gute Stimmung sorgen. Über uns Arbeiten mit Herz und Zukunft - Willkommen bei der Hermann UHL KG Bei der Hermann UHL KG sind Sie mehr als nur eine Nummer - Sie sind ein geschätzter Teil eines traditionsreichen Familienunternehmens, das seit 1932 für Menschlichkeit, Innovation und Zusammenhalt steht. Hier erwarten Sie flache Hierarchien, schnelle Entscheidungen und ein offenes, flexibles Arbeitsumfeld, in dem Ihre Ideen zählen. Wir legen Wert auf echtes Miteinander - sei es im Team, mit der Unternehmerfamilie oder unseren Kunden. Wenn Sie in einem Unternehmen arbeiten möchten, das Ihre Einzigartigkeit schätzt, Sie fördert und Ihnen Freiraum für eigene Entscheidungen gibt, dann sind Sie bei uns genau richtig! ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖ Bewerbungsformular: https://s.b-ite.com/1vxff (kopieren Sie die gewünschte URL einfach in die Adressleiste Ihres Browsers) ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-09T08:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_12122-989043889-S",
    "src": "Jobbörse",
@@ -826,7 +2690,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-nacharbeit-3-schicht/3594384522-111-8670"
+   ],
    "person": "Марина"
   },
   {
@@ -3155,7 +5021,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-nacharbeit-3-schicht/3594384522-111-8670"
+   ],
    "person": "mykyta"
   },
   {
@@ -8055,7 +9923,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.jobware.de/job/wir-suchen-verstaerkung-gaertner-landwirt-quereinsteiger-m-w-d-065512515"
+   ],
    "person": "Алексей"
   },
   {
@@ -10109,7 +11979,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A32417C38-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A32417C38-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S"
    ],
    "person": "Марина"
   },
@@ -11451,7 +13322,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A32417C38-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A32417C38-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S"
    ],
    "person": "mykyta"
   },
@@ -112597,7 +114469,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004132122-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -112780,7 +114654,9 @@
     "changes": 3
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004131415-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -141903,7 +143779,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004131966-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -151617,122 +153495,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ka_3562356973",
-   "src": "Kleinanzeigen",
-   "title": "Machine Operator / Maschinen- und Anlagenführer (m/w/d) für Abfüll- und Verpackungsanlagen (befristet) / Job / Arbeit / Gehalt von 28000 bis 40000 € / Vollzeit",
-   "firma": "XING",
-   "ort": "Bühl",
-   "plz": "77815",
-   "street": "",
-   "lat": 48.7016606,
-   "lon": 8.1350401,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/machine-operator-maschinen-und-anlagenfuehrer-m-w-d-fuer-abfuell-und-verpackungsanlagen-befristet-job-arbeit-gehalt-von-28000-bis-40000-vollzeit/3562356973-109-8746",
-   "posted": "2026-11-05",
-   "posted_time": null,
-   "desc": "# Zur Bewerbung einfach den nachfolgenden Link nutzen: https://www.xing.com/via/jobs/buehl-machine-operator-maschinen-anlagenfuehrer-abfuell-verpackungsanlagen-befristet-158997470?sc_cmp=parb043f14e **(kopier den Link in die Adresszeile des Browsers und los geht‘s)** # -------- Jetzt bewerben bei UHU GmbH in Bühl",
-   "zeit": "",
-   "who": "mykyta",
-   "approx": true,
-   "km": 19.3,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Сортировка / упаковка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 54,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 10,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:27",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:27",
-        "min": 10
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 57
-     },
-     {
-      "kind": "велосипед",
-      "min": 117,
-      "changes": 0,
-      "km": 28.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 117
-       }
-      ],
-      "risky": false,
-      "score": 214
-     }
-    ],
-    "best": "транспорт",
-    "min": 54,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ka_3452908489",
    "src": "Kleinanzeigen",
    "title": "!!! Mitarbeiter Verpackung (m/w/d) - Appenweier !!!",
@@ -156166,6 +157928,191 @@
    "also_urls": [
     "https://www.jobware.de/job/lager-und-versandmitarbeiter-m-w-d-065009605",
     "https://www.jobware.de/job/lager-und-versandmitarbeiter-m-w-d-065472030"
+   ],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12688-REG-46581-RJA-S",
+   "src": "Jobbörse",
+   "title": "Machine Operator / Maschinen- und Anlagenführer für Abfüll- und Verpackungsanlagen (m/w/d)",
+   "firma": "UHU GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12688-REG-46581-RJA-S",
+   "posted": "2026-12-09",
+   "desc": "Machine Operator / Maschinen- und Anlagenführer (m/w/d) für Abfüll- und Verpackungsanlagen (befristet) Wir suchen einen Machine Operator / Maschinen- und Anlagenführer (m/w/d) für Abfüll- und Verpackungsanlagen (befristet) – mit technischen Kenntnissen, um unsere Produktion in unserer Klebstoffsparte bei UHU in Bühl zu verstärken. Mach einen Unterschied für unsere Marke: Wie du dich einbringen kannst: Deine Leidenschaft ist es, ausgewählte Maschinen zu bedienen, zu rüsten, einzustellen und in Betrieb zu nehmen, Kollegen fachlich an der Anlage anzuleiten und organisatorische Aufgaben anlagenbezogen zu übernehmen? Gestalte die Zukunft mit uns. So sehen deine Hauptaufgaben aus: * Bedienung (Überwachung und Steuerung) von einzelnen zugewiesenen Abfüll- und Verpackungsanlagen * Dokumentation der Prozessabläufe * Selbstständiges Rüsten, Einstellen und Inbetriebnehmen der Maschinen nach Anweisung * Fachliche Anleitung, Einarbeitung und Schulung von Mitarbeitenden an den zugewiesenen Anlagen * Koordination und Priorisierung von Fertigungsaufträgen und Auftragswechseln innerhalb der Schicht * Mitverantwortung für Ordnung, Sauberkeit und Arbeitssicherheit im Arbeitsbereich * Mitwirkung beim kontinuierlichen Verbesserungsprozess Dein Team: Du arbeitest in einem Team von Maschinenbedienern und Transporteuren an einzelnen zugewiesenen Anlagen und berichtest an den Teamleiter Konfektionierung. Was dich zu einer idealen Besetzung macht: * Abgeschlossene technische oder handwerkliche Ausbildung, z. B. als Industriemechaniker, Mechatroniker oder vergleichbar * Erfahrung in der Bedienung und Führung von Maschinen und Anlagen sowie idealerweise erste Erfahrung in einer koordinierenden Position * Technisches Verständnis sowie gute Kenntnisse in MS Office sowie SAP * Bereitschaft zur Schichtarbeit (2-Schicht-Betrieb) sowie bei Bedarf an den Wochenenden * Gute Deutschkenntnisse in Wort und Schrift * Teamfähigkeit, Zuverlässigkeit und Verantwortungsbewusstsein * Selbstständige, strukturierte und sicherheitsorientierte Arbeitsweise verbunden mit unternehmerischem Denken und Handeln Was wir dir bieten: * Sehr gute Arbeits- und Vertragsbedingungen der chemischen Industrie * Ein agiles, modernes und internationales Arbeitsumfeld mit sehr guten Weiterentwicklungsmöglichkeiten * 30 Tage Urlaub und weitere zusätzliche arbeitsfreie Tage * Eine gute Work-Life-Balance und sehr gute Konzepte zu Gesundheit und Wohlbefinden der Mitarbeiter * Viele weitere Benefits wie eine betriebliche Altersvorsorge, eine moderne Kantine, kostenlose Getränke und Obst, gute Verkehrsanbindung und kostenlose Mitarbeiterparkplätze Neugierig auf uns? Tauche ein: Über Bolton Bolton ist ein italienisches Familienunternehmen für schnelllebige Konsumgüter mit 10.500 Mitarbeitern in 60 Büros, 17 Produktionsstätten, 10 Forschungs- und Entwicklungslabors und 14 Fischereifahrzeugen weltweit. Mit einem vielfältigen Portfolio von über 60 Qualitätsmarken bereichert Bolton seit mehr als 75 Jahren das Leben von Millionen von Menschen jeden Tag und macht ihren Alltag köstlicher, angenehmer, nützlicher und schöner. Über Klebstoffe Bolton Adhesives ist ein Geschäftsbereich von Bolton, der innovative Klebe- und Dichtungsprodukte liefert. Wir verbessern ständig unsere sehr leistungsfähigen Produkte, Rezepturen und Verpackungen, um sicherzustellen, dass sie die Natur und die Menschen respektieren und gleichzeitig das Leben jedes Haushalts verbessern. Gestalte deine Zukunft mit uns, bewirb dich jetzt! Für mehr Informationen wende dich an Alessandro Wolber | mail oder gehe auf jobs.boltongroup.net UHU GmbH Herrmannstraße 7 77815 Bühl",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/machine-operator-maschinen-und-anlagenfuehrer-m-w-d-fuer-abfuell-und-verpackungsanlagen-befristet-job-arbeit-gehalt-von-28000-bis-40000-vollzeit/3562356973-109-8746"
    ],
    "person": "mykyta"
   },
