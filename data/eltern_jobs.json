@@ -1,9 +1,699 @@
 {
- "generated": "2026-12-10T13:23",
+ "generated": "2026-12-10T15:49",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1329,
+ "count": 1331,
  "items": [
+  {
+   "id": "marina:ka_3595480165",
+   "src": "Kleinanzeigen",
+   "title": "Minijob / 17€ / Hugsweier / Reinigung Ferienwohnungen",
+   "firma": "частное",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-17-hugsweier-reinigung-ferienwohnungen/3595480165-107-8047",
+   "posted": "2026-12-10",
+   "posted_time": "14:32",
+   "desc": "Zur Erweiterung unseres Teams suchen wir zuverlässige & flexible Mitarbeiter , im Idealfall mit einem Auto. Aufgaben : -Reinigung der Ferienwohnung bei Check-out -Liebevolles Herrichten der Betten -Auffüllen von Verbrauchsmaterialien -Überprüfung auf Schäden -Fotos nach der Reinigung Arbeitszeit : Flexibel zwischen 10 Uhr und 16 Uhr Zeitaufwand : ca. 2-3 Stunden je nach Reinigungsaufwand Ca . 1-5 x pro Woche ( je nachdem wie viel du arbeiten willst ) Bei Interesse bitte folgende Fragen beantworten: 1. wie alt bist du ? 2. männlich oder weiblich (falls man dies anhand des Namens nicht erkennen kann ) 3. Hast du noch einen anderen Job ? 4. Wie bist du zeitlich verfügbar ? 5. Wo wohnst du ? 6. Hast du ein Auto ? Wir zahlen gut & immer pünktlich , dafür erwarten wir eine saubere , zügige & vor allem zuverlässige Arbeit",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-10T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3595478440",
+   "src": "Kleinanzeigen",
+   "title": "Minijob / 17€ / Kippenheim & Lahr / Reinigung Ferienwohnungen",
+   "firma": "частное",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/minijob-17-kippenheim-lahr-reinigung-ferienwohnungen/3595478440-107-8047",
+   "posted": "2026-12-10",
+   "posted_time": "14:30",
+   "desc": "Zur Erweiterung unseres Teams suchen wir zuverlässige & flexible Mitarbeiter , im Idealfall mit einem Auto. Aufgaben : -Reinigung der Ferienwohnung bei Check-out -Liebevolles Herrichten der Betten -Auffüllen von Verbrauchsmaterialien -Überprüfung auf Schäden -Fotos nach der Reinigung Arbeitszeit : Flexibel zwischen 10 Uhr und 16 Uhr Zeitaufwand : ca. 2-3 Stunden je nach Reinigungsaufwand Ca . 1-5 x pro Woche ( je nachdem wie viel du arbeiten willst ) Bei Interesse bitte folgende Fragen beantworten: 1. wie alt bist du ? 2. männlich oder weiblich (falls man dies anhand des Namens nicht erkennen kann ) 3. Hast du noch einen anderen Job ? 4. Wie bist du zeitlich verfügbar ? 5. Wo wohnst du ? 6. Hast du ein Auto ? Wir zahlen gut & immer pünktlich , dafür erwarten wir eine saubere , zügige & vor allem zuverlässige Arbeit",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-10T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_11081-9OW7W87H32OHVNSX-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (gn)",
+   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.339735198,
+   "lon": 7.872018726,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-9OW7W87H32OHVNSX-S",
+   "posted": "2026-12-10",
+   "desc": "Kommissionierer (gn) Stellen-ID: 4588 Standort: Lahr, Schwarzwald Anstellungsart(en): Vollzeit Arbeitszeit: 35 Stunden pro Woche Beschäftigungsbeginn: 15.02.2026 Zweck und Ziel der Stelle Wir suchen für unseren Kunden, ein erfolgreiches Unternehmen in Lahr, zuverlässige und freundliche Kommissionierer in Vollzeit, für verschiedene Aufgaben im Lager ! Sie sind auf der Suche nach einer spannenden neuen Herausforderung im Bereich Lager und Logistik und möchten Ihre Fähigkeiten als Kommissionierer in einem dynamischen Unternehmen einbringen? Dann sollten wir uns kennenlernen! Manpower ist eines der weltweit größten Unternehmen für Personaldienstleistungen. Wir bieten eine Vielzahl von Dienstleistungen im Bereich der Arbeitsvermittlung und -verwaltung an, darunter Zeitarbeit, Personalvermittlung, Outsourcing und Talententwicklung. Bewerben Sie sich für Ihren neuen Job jetzt online: Wenn Sie einen aktuellen Lebenslauf haben, können Sie sogar auf ein Anschreiben verzichten. Somit geht der Bewerbungsprozess noch einfacher und schneller von der Hand. Berufseinsteiger willkommen!!! Die Aufgaben als Kommissionierer : - Überprüfung von Beständen und Inventuren - Verpackung und Versandvorbereitung von Lieferungen - Einhaltung von Qualitätsstandards und Sicherheitsrichtlinien - Zusammenstellung von Aufträgen und Kommissionierung von Waren Ihr Profil : - Erfahrung im Bereich Kommissionierung wünschenswert, nicht zwingend erforderlich - Zuverlässige und gewissenhafte Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit - Teamfähigkeit und Flexibilität Unser Angebot an Sie als Kommissionierer : - Urlaubs- und Weihnachtsgeld - Unbefristeter Arbeitsvertrag in Vollzeit - Gute Übernahmeoption beim Kundenunternehmen - Angenehmes Arbeitsumfeld und moderner Arbeitsplatz - Attraktive Vergütung ab 17,00€ und Schichtzuschläge - Möglichkeiten zur persönlichen und beruflichen Weiterentwicklung - Viele Mitarbeiterrabatte bis zu 30% bei Unternehmen wie Adidas, WMF, Apollo Interesse? Wir warten schon auf Ihre Bewerbung! Der schnellste Weg zu uns führt über den Bewerben-Button! Oder Sie senden einfach Ihren Lebenslauf (gerne auch ohne Anschreiben) an folgende E-Mail: Bewerbung-Lahr@manpower.de Wir leben Vielfalt und Chancengleichheit und freuen uns deshalb natürlich über Bewerbungen von Menschen mit Behinderung. Alle personenbezogenen Formulierungen in der Stellenanzeige sind geschlechtsneutral zu betrachten. Abteilung(en): Transport und Logistik Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: BAP/DGB ggf. anhängende Branchentarifverträge",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-10T14:56",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "marina:ba_11081-9OW7W87H32OHVNSX-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (gn)",
+   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.339735198,
+   "lon": 7.872018726,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-9OW7W87H32OHVNSX-S",
+   "posted": "2026-12-10",
+   "desc": "Kommissionierer (gn) Stellen-ID: 4588 Standort: Lahr, Schwarzwald Anstellungsart(en): Vollzeit Arbeitszeit: 35 Stunden pro Woche Beschäftigungsbeginn: 15.02.2026 Zweck und Ziel der Stelle Wir suchen für unseren Kunden, ein erfolgreiches Unternehmen in Lahr, zuverlässige und freundliche Kommissionierer in Vollzeit, für verschiedene Aufgaben im Lager ! Sie sind auf der Suche nach einer spannenden neuen Herausforderung im Bereich Lager und Logistik und möchten Ihre Fähigkeiten als Kommissionierer in einem dynamischen Unternehmen einbringen? Dann sollten wir uns kennenlernen! Manpower ist eines der weltweit größten Unternehmen für Personaldienstleistungen. Wir bieten eine Vielzahl von Dienstleistungen im Bereich der Arbeitsvermittlung und -verwaltung an, darunter Zeitarbeit, Personalvermittlung, Outsourcing und Talententwicklung. Bewerben Sie sich für Ihren neuen Job jetzt online: Wenn Sie einen aktuellen Lebenslauf haben, können Sie sogar auf ein Anschreiben verzichten. Somit geht der Bewerbungsprozess noch einfacher und schneller von der Hand. Berufseinsteiger willkommen!!! Die Aufgaben als Kommissionierer : - Überprüfung von Beständen und Inventuren - Verpackung und Versandvorbereitung von Lieferungen - Einhaltung von Qualitätsstandards und Sicherheitsrichtlinien - Zusammenstellung von Aufträgen und Kommissionierung von Waren Ihr Profil : - Erfahrung im Bereich Kommissionierung wünschenswert, nicht zwingend erforderlich - Zuverlässige und gewissenhafte Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit - Teamfähigkeit und Flexibilität Unser Angebot an Sie als Kommissionierer : - Urlaubs- und Weihnachtsgeld - Unbefristeter Arbeitsvertrag in Vollzeit - Gute Übernahmeoption beim Kundenunternehmen - Angenehmes Arbeitsumfeld und moderner Arbeitsplatz - Attraktive Vergütung ab 17,00€ und Schichtzuschläge - Möglichkeiten zur persönlichen und beruflichen Weiterentwicklung - Viele Mitarbeiterrabatte bis zu 30% bei Unternehmen wie Adidas, WMF, Apollo Interesse? Wir warten schon auf Ihre Bewerbung! Der schnellste Weg zu uns führt über den Bewerben-Button! Oder Sie senden einfach Ihren Lebenslauf (gerne auch ohne Anschreiben) an folgende E-Mail: Bewerbung-Lahr@manpower.de Wir leben Vielfalt und Chancengleichheit und freuen uns deshalb natürlich über Bewerbungen von Menschen mit Behinderung. Alle personenbezogenen Formulierungen in der Stellenanzeige sind geschlechtsneutral zu betrachten. Abteilung(en): Transport und Logistik Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: BAP/DGB ggf. anhängende Branchentarifverträge",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-10T11:42",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ba_11119-5020907812-S",
    "src": "Jobbörse",
@@ -3333,7 +4023,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.jobware.de/job/produktionshelfer-endkontrolle-m-w-d-15-88-eur-std-3-schicht-zell-am-harmersbach-065538962"
+   ],
    "person": "mykyta"
   },
   {
@@ -114796,7 +115488,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-als-springer-in-teilzeit-m-w-d-zeitungszusteller-in-briefzusteller-in-postbote-botin-brieftraeger-in/3586753121-247-8975"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-als-springer-in-teilzeit-m-w-d-zeitungszusteller-in-briefzusteller-in-postbote-botin-brieftraeger-in/3586753121-247-8975",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-als-springer-in-teilzeit-m-w-d-/3595433014-247-8975"
    ],
    "person": "mykyta"
   },
@@ -132067,6 +132760,7 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1194053942-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-989367988-S",
     "https://www.jobware.de/job/kommissionierer-m-w-d-061862109"
    ],
    "person": "mykyta"
@@ -132679,178 +133373,6 @@
     "best": "транспорт",
     "min": 49,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_11081-JZ1AT7IPK4KY6WGS-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (gn)",
-   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339974563,
-   "lon": 7.872253113,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-JZ1AT7IPK4KY6WGS-S",
-   "posted": "2026-11-10",
-   "desc": "Kommissionierer (gn) Stellen-ID: 4588 Standort: Lahr, Schwarzwald Anstellungsart(en): Vollzeit Arbeitszeit: 35 Stunden pro Woche Beschäftigungsbeginn: 15.02.2026 Zweck und Ziel der Stelle Wir suchen für unseren Kunden, ein erfolgreiches Unternehmen in Lahr, zuverlässige und freundliche Kommissionierer in Vollzeit, für verschiedene Aufgaben im Lager ! Sie sind auf der Suche nach einer spannenden neuen Herausforderung im Bereich Lager und Logistik und möchten Ihre Fähigkeiten als Kommissionierer in einem dynamischen Unternehmen einbringen? Dann sollten wir uns kennenlernen! Manpower ist eines der weltweit größten Unternehmen für Personaldienstleistungen. Wir bieten eine Vielzahl von Dienstleistungen im Bereich der Arbeitsvermittlung und -verwaltung an, darunter Zeitarbeit, Personalvermittlung, Outsourcing und Talententwicklung. Bewerben Sie sich für Ihren neuen Job jetzt online: Wenn Sie einen aktuellen Lebenslauf haben, können Sie sogar auf ein Anschreiben verzichten. Somit geht der Bewerbungsprozess noch einfacher und schneller von der Hand. Berufseinsteiger willkommen!!! Die Aufgaben als Kommissionierer : - Überprüfung von Beständen und Inventuren - Verpackung und Versandvorbereitung von Lieferungen - Einhaltung von Qualitätsstandards und Sicherheitsrichtlinien - Zusammenstellung von Aufträgen und Kommissionierung von Waren Ihr Profil : - Erfahrung im Bereich Kommissionierung wünschenswert, nicht zwingend erforderlich - Zuverlässige und gewissenhafte Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit - Teamfähigkeit und Flexibilität Unser Angebot an Sie als Kommissionierer : - Urlaubs- und Weihnachtsgeld - Unbefristeter Arbeitsvertrag in Vollzeit - Gute Übernahmeoption beim Kundenunternehmen - Angenehmes Arbeitsumfeld und moderner Arbeitsplatz - Attraktive Vergütung ab 17,00€ und Schichtzuschläge - Möglichkeiten zur persönlichen und beruflichen Weiterentwicklung - Viele Mitarbeiterrabatte bis zu 30% bei Unternehmen wie Adidas, WMF, Apollo Interesse? Wir warten schon auf Ihre Bewerbung! Der schnellste Weg zu uns führt über den Bewerben-Button! Oder Sie senden einfach Ihren Lebenslauf (gerne auch ohne Anschreiben) an folgende E-Mail: Bewerbung-Lahr@manpower.de Wir leben Vielfalt und Chancengleichheit und freuen uns deshalb natürlich über Bewerbungen von Menschen mit Behinderung. Alle personenbezogenen Formulierungen in der Stellenanzeige sind geschlechtsneutral zu betrachten. Abteilung(en): Transport und Logistik Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: BAP/DGB ggf. anhängende Branchentarifverträge",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 26.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
@@ -158578,7 +159100,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3589486188-247-8047",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitun-/3535552346-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-m-w-d-in-teilzeit-oder-als-minijob-zeitun-/3535552346-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3595377498-247-8043"
    ],
    "person": "mykyta"
   },
@@ -174539,180 +175062,6 @@
    "person": "Алексей"
   },
   {
-   "id": "marina:ba_11081-JZ1AT7IPK4KY6WGS-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (gn)",
-   "firma": "Manpowergroup Deutschland GmbH & Co. KG",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339974563,
-   "lon": 7.872253113,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-JZ1AT7IPK4KY6WGS-S",
-   "posted": "2026-11-10",
-   "desc": "Kommissionierer (gn) Stellen-ID: 4588 Standort: Lahr, Schwarzwald Anstellungsart(en): Vollzeit Arbeitszeit: 35 Stunden pro Woche Beschäftigungsbeginn: 15.02.2026 Zweck und Ziel der Stelle Wir suchen für unseren Kunden, ein erfolgreiches Unternehmen in Lahr, zuverlässige und freundliche Kommissionierer in Vollzeit, für verschiedene Aufgaben im Lager ! Sie sind auf der Suche nach einer spannenden neuen Herausforderung im Bereich Lager und Logistik und möchten Ihre Fähigkeiten als Kommissionierer in einem dynamischen Unternehmen einbringen? Dann sollten wir uns kennenlernen! Manpower ist eines der weltweit größten Unternehmen für Personaldienstleistungen. Wir bieten eine Vielzahl von Dienstleistungen im Bereich der Arbeitsvermittlung und -verwaltung an, darunter Zeitarbeit, Personalvermittlung, Outsourcing und Talententwicklung. Bewerben Sie sich für Ihren neuen Job jetzt online: Wenn Sie einen aktuellen Lebenslauf haben, können Sie sogar auf ein Anschreiben verzichten. Somit geht der Bewerbungsprozess noch einfacher und schneller von der Hand. Berufseinsteiger willkommen!!! Die Aufgaben als Kommissionierer : - Überprüfung von Beständen und Inventuren - Verpackung und Versandvorbereitung von Lieferungen - Einhaltung von Qualitätsstandards und Sicherheitsrichtlinien - Zusammenstellung von Aufträgen und Kommissionierung von Waren Ihr Profil : - Erfahrung im Bereich Kommissionierung wünschenswert, nicht zwingend erforderlich - Zuverlässige und gewissenhafte Arbeitsweise - Bereitschaft zur 2-3 Schichtarbeit - Teamfähigkeit und Flexibilität Unser Angebot an Sie als Kommissionierer : - Urlaubs- und Weihnachtsgeld - Unbefristeter Arbeitsvertrag in Vollzeit - Gute Übernahmeoption beim Kundenunternehmen - Angenehmes Arbeitsumfeld und moderner Arbeitsplatz - Attraktive Vergütung ab 17,00€ und Schichtzuschläge - Möglichkeiten zur persönlichen und beruflichen Weiterentwicklung - Viele Mitarbeiterrabatte bis zu 30% bei Unternehmen wie Adidas, WMF, Apollo Interesse? Wir warten schon auf Ihre Bewerbung! Der schnellste Weg zu uns führt über den Bewerben-Button! Oder Sie senden einfach Ihren Lebenslauf (gerne auch ohne Anschreiben) an folgende E-Mail: Bewerbung-Lahr@manpower.de Wir leben Vielfalt und Chancengleichheit und freuen uns deshalb natürlich über Bewerbungen von Menschen mit Behinderung. Alle personenbezogenen Formulierungen in der Stellenanzeige sind geschlechtsneutral zu betrachten. Abteilung(en): Transport und Logistik Art(en) des Personalbedarfs: Arbeitnehmerüberlassung Tarifvertrag: BAP/DGB ggf. anhängende Branchentarifverträge",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 26.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-10T12:59",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-9OW7W87H32OHVNSX-S"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3567425838",
    "src": "Kleinanzeigen",
    "title": "Reinigungskraft (m/w/d) Minijob in Hausach",
@@ -176767,7 +177116,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3579170788-247-8045",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3586703529-247-8043",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3588432149-247-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3589486188-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3589486188-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-in-teilzeit-oder-als-minijob/3595377498-247-8043"
    ],
    "person": "Марина"
   },
