@@ -1,9 +1,549 @@
 {
- "generated": "2026-12-11T11:14",
+ "generated": "2026-12-11T13:03",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1343,
  "items": [
+  {
+   "id": "marina:ba_21421-377573-S",
+   "src": "Jobbörse",
+   "title": "Küchenhilfe (m/w/d)",
+   "firma": "Kochlöffel",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.5666457,
+   "lon": 7.8524875,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21421-377573-S",
+   "posted": "2026-12-11",
+   "desc": "Kochlöffel ist der moderne, deutsche Imbiss mit Familientradition seit 1961. Für unser Team in **Kehl** freuen wir uns auf dich als ### Mitarbeiter im Service (m/w/d) in Teilzeit ### Deine Vorteile: - vergünstigtes Essen - Wunscharbeitszeiten - exklusive Rabatte bei vielen Partnern - ein sicherer Arbeitsplatz - gute Aufstiegschancen zur Schicht- oder Restaurantleitung - ... und vieles mehr ### Deine Aufgaben: - du bereitest unsere Imbiss-Klassiker zu - du sorgst dafür, dass sich unsere Gäste wohlfühlen - du unterstützt unseren Lieferdienst, in dem du auch auslieferst - du brauchst kein Vorwissen - wir zeigen dir alles, was ein guter Gastgeber:in können muss **Deine Aufgaben:Wir erwarten:Wir bieten:**",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 17.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Кухня",
+   "first_seen": "2026-12-11T11:49",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3596062970",
+   "src": "Kleinanzeigen",
+   "title": "Lagermitarbeiter / Lagerist (m/w/d)",
+   "firma": "Stepstone",
+   "ort": "Baden-Baden",
+   "plz": "76534",
+   "street": "",
+   "lat": 48.7177268,
+   "lon": 8.2438453,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-lagerist-m-w-d-/3596062970-247-9047",
+   "posted": "2026-12-11",
+   "posted_time": "10:40",
+   "desc": "Lagermitarbeiter / Lagerist (m/w/d) bei Schulz Electronic GmbH HIER BEWERBEN: https://www.stepstone.de/job/14850595/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- Die Energiewende braucht starke Lösungen. Als führender Anbieter von Stromversorgungs- und Energiesystemen gestalten wir Zukunftsmärkte wie Elektromobilität, Industrie, Forschung und erneuerbare Energien. Logistik und Lager - das ist dein Thema. Damit alles zur richtigen Zeit am richtigen Ort ist suchen wir dich: Aufgaben ● Warenannahme, Wareneingangskontrolle und Einlagerung ● Erfassung des Wareneingangs im ERP-System ● Kommissionierung, Verpackung und Versand von Geräten und Systemen ● Erstellen der notwendigen Versandpapiere über das ERP-System ● Lagerverwaltung und Bestandskontrolle ● Mitarbeit bei Inventure Profil ● Idealerweise abgeschlossene Berufsausbildung als Fachlagerist oder Fachkraft für Lagerlogistik - aber auch als Quereinsteiger hast du eine Chance ● Idealerweise Erlaubnis zur Beförderung von Flurförderfahrzeugen ● Sicherer Umgang mit dem PC, MS-Office-Kenntnisse ● Führerschein Klasse B ● Gute Deutschkenntnisse ● Du bist körperlich fit, arbeitest gewissenhaft und bist ein Teamplayer. Wir bieten ● Sicherer Arbeitsplatz in einem modernen und zukunftsorientierten Unternehmen ● Hohe Eigenverantwortung und Gestaltungsspielraum ● Direkter Einfluss auf die Weiterentwicklung unseres Unternehmens ● Kurze Entscheidungswege und eine offene Unternehmenskultur ● Individuelle Entwicklungsmöglichkeiten und Weiterbildung ● Attraktive Vergütung inklusive Urlaubs- und Weihnachtsgeld ● Attraktive Benefits: Betriebliche Krankenversicherung, betriebliche Altersvorsorge, vermögenswirksame Leistungen, Bikeleasing, Corporate Benefits ● Gute ÖPNV-Anbindung KLED1_DE",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 23.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-11T11:49",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 116,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 10,
+      "end_stop": "Malschbach",
+      "dep": "05:21",
+      "arr": "07:18",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Baden-Baden",
+        "dep": "05:53",
+        "arr": "06:15",
+        "wait": 12,
+        "min": 22
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "213",
+        "from": "Baden-Baden Bahnhof",
+        "to": "BAD Augustapl. / Museum Burda",
+        "dep": "06:35",
+        "arr": "06:48",
+        "wait": 20,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "204",
+        "from": "BAD Augustapl. / Museum Burda",
+        "to": "Malschbach",
+        "dep": "06:54",
+        "arr": "07:08",
+        "wait": 6,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Malschbach",
+        "to": "работа",
+        "dep": "07:08",
+        "arr": "07:18",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 125
+     },
+     {
+      "kind": "велосипед",
+      "min": 160,
+      "changes": 0,
+      "km": 39.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 160
+       }
+      ],
+      "risky": false,
+      "score": 300
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 598,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 572,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "22:21",
+      "arr": "08:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "22:21",
+        "arr": "22:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "22:32",
+        "arr": "22:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "22:48",
+        "arr": "08:20",
+        "min": 572
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 598
+     }
+    ],
+    "best": "транспорт",
+    "min": 116,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3596062970",
+   "src": "Kleinanzeigen",
+   "title": "Lagermitarbeiter / Lagerist (m/w/d)",
+   "firma": "Stepstone",
+   "ort": "Baden-Baden",
+   "plz": "76534",
+   "street": "",
+   "lat": 48.7177268,
+   "lon": 8.2438453,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-lagerist-m-w-d-/3596062970-247-9047",
+   "posted": "2026-12-11",
+   "posted_time": "10:40",
+   "desc": "Lagermitarbeiter / Lagerist (m/w/d) bei Schulz Electronic GmbH HIER BEWERBEN: https://www.stepstone.de/job/14850595/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- Die Energiewende braucht starke Lösungen. Als führender Anbieter von Stromversorgungs- und Energiesystemen gestalten wir Zukunftsmärkte wie Elektromobilität, Industrie, Forschung und erneuerbare Energien. Logistik und Lager - das ist dein Thema. Damit alles zur richtigen Zeit am richtigen Ort ist suchen wir dich: Aufgaben ● Warenannahme, Wareneingangskontrolle und Einlagerung ● Erfassung des Wareneingangs im ERP-System ● Kommissionierung, Verpackung und Versand von Geräten und Systemen ● Erstellen der notwendigen Versandpapiere über das ERP-System ● Lagerverwaltung und Bestandskontrolle ● Mitarbeit bei Inventure Profil ● Idealerweise abgeschlossene Berufsausbildung als Fachlagerist oder Fachkraft für Lagerlogistik - aber auch als Quereinsteiger hast du eine Chance ● Idealerweise Erlaubnis zur Beförderung von Flurförderfahrzeugen ● Sicherer Umgang mit dem PC, MS-Office-Kenntnisse ● Führerschein Klasse B ● Gute Deutschkenntnisse ● Du bist körperlich fit, arbeitest gewissenhaft und bist ein Teamplayer. Wir bieten ● Sicherer Arbeitsplatz in einem modernen und zukunftsorientierten Unternehmen ● Hohe Eigenverantwortung und Gestaltungsspielraum ● Direkter Einfluss auf die Weiterentwicklung unseres Unternehmens ● Kurze Entscheidungswege und eine offene Unternehmenskultur ● Individuelle Entwicklungsmöglichkeiten und Weiterbildung ● Attraktive Vergütung inklusive Urlaubs- und Weihnachtsgeld ● Attraktive Benefits: Betriebliche Krankenversicherung, betriebliche Altersvorsorge, vermögenswirksame Leistungen, Bikeleasing, Corporate Benefits ● Gute ÖPNV-Anbindung KLED1_DE",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 23.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-11T11:49",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 116,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 10,
+      "end_stop": "Malschbach",
+      "dep": "05:21",
+      "arr": "07:18",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Baden-Baden",
+        "dep": "05:53",
+        "arr": "06:15",
+        "wait": 12,
+        "min": 22
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "213",
+        "from": "Baden-Baden Bahnhof",
+        "to": "BAD Augustapl. / Museum Burda",
+        "dep": "06:35",
+        "arr": "06:48",
+        "wait": 20,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "204",
+        "from": "BAD Augustapl. / Museum Burda",
+        "to": "Malschbach",
+        "dep": "06:54",
+        "arr": "07:08",
+        "wait": 6,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Malschbach",
+        "to": "работа",
+        "dep": "07:08",
+        "arr": "07:18",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 125
+     },
+     {
+      "kind": "велосипед",
+      "min": 160,
+      "changes": 0,
+      "km": 39.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 160
+       }
+      ],
+      "risky": false,
+      "score": 300
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 598,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 572,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "22:21",
+      "arr": "08:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "22:21",
+        "arr": "22:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "22:32",
+        "arr": "22:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "22:48",
+        "arr": "08:20",
+        "min": 572
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 598
+     }
+    ],
+    "best": "транспорт",
+    "min": 116,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_13103-26849_JB5320400-S",
    "src": "Jobbörse",
@@ -4710,178 +5250,6 @@
     "best": "транспорт",
     "min": 74,
     "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_16602-e8561f2604fd6232-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter (m/w/d) Back-Office Transport",
-   "firma": "Nagel-Group Logistics SE",
-   "ort": "Kehl",
-   "street": "",
-   "lat": 48.5666457,
-   "lon": 7.8524875,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16602-e8561f2604fd6232-S",
-   "posted": "2026-12-10",
-   "desc": "# Mitarbeiter (m/w/d) Back-Office Transport #### **FÜLLE MIT UNS DIE KÜHLSCHRÄNKE EUROPAS – WILLKOMMEN IN DER FOODLOGISTIK!** ## Was wir einbringen - Einen krisensicheren Arbeitsplatz in einer systemrelevanten Branche - Eine faire, pünktliche Bezahlung inkl. Sozialleistungen wie Weihnachtsgeld und eine betriebliche Altersvorsorge - Gute Vereinbarkeit von Familie und Beruf durch unterschiedliche Arbeitszeitmodelle - Unterstützung und Förderung der individuellen Karriereentwicklung - Über 100 Schulungsangebote durch unseren Nagel Online Campus - Mitarbeitervorteile wie Corporate Benefits oder Jobrad - Ein leistungsstarkes, angenehmes Arbeitsumfeld und ein tolles Team ## Das sind die Aufgaben - Durchführung der Ladehilfsmittel- und Rollkartenabrechnung - Rücklaufkontrolle von Frachtpapieren - Pflege von Unternehmerkonten - Scannen von Abliefernachweisen ## Was uns überzeugt - Eine erfolgreich abgeschlossene Ausbildung, gerne im Bereich Spedition/Logistik - Sicherer Umgang mit MS Office, insbesondere MS Excel - Sehr gute Deutsch- und gute Englischkenntnisse - Teamfähigkeit, selbstständige Arbeitsweise, Sorgfalt und Detailgenauigkeit sowie Durchsetzungsvermögen #### **KLINGT GUT? EINFACH IN NUR WENIGEN MINUTEN BEWERBEN!** Bewirb dich einfach online über den Button „Jetzt bewerben“ – wir freuen uns auf deine Bewerbung! Bitte beachte, dass wir Unterlagen in Papierform nicht zurücksenden können. Bei Fragen zu dieser Position steht dir unsere Ansprechperson gerne zur Verfügung. Wir betonen ausdrücklich, dass bei uns alle Menschen – unabhängig von Geschlecht / geschlechtlicher Identität, ethnischer Herkunft, Nationalität, sozialer Herkunft, Religion/Weltanschauung, körperlicher und geistiger Fähigkeiten, Alter sowie sexueller Orientierung oder weiterer individueller Merkmale – gleichermaßen willkommen sind. Bei der Nagel-Group sorgen über 10.500 Kolleginnen und Kollegen aus rund 90 Nationen täglich dafür, dass Lebensmittel europaweit sicher und pünktlich dort ankommen, wo sie gebraucht werden. Wir sind systemrelevant, zukunftssicher und immer in Bewegung. Werde Teil unseres Teams und gestalte mit uns die Zukunft der temperaturgeführten Logistik.",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 17.3,
-   "de": "нужен",
-   "de_txt": "Sehr gute Deutsch- und gute Englischkenntnisse",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Eine erfolgreich abgeschlossene Ausbildung, gerne im Bereich Spedition/Logistik",
-   "prof": true,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-12-10T08:48",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 76,
-      "changes": 2,
-      "min_wait": 5,
-      "walk_end": 6,
-      "end_stop": "Neumühl Am Kinzigwehr",
-      "dep": "06:59",
-      "arr": "08:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Willstätt Rössel",
-        "dep": "07:34",
-        "arr": "07:55",
-        "wait": 8,
-        "min": 21
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7136",
-        "from": "Willstätt Rössel",
-        "to": "Neumühl Am Kinzigwehr",
-        "dep": "08:00",
-        "arr": "08:10",
-        "wait": 5,
-        "min": 10
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Neumühl Am Kinzigwehr",
-        "to": "работа",
-        "dep": "08:10",
-        "arr": "08:15",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 82
-     },
-     {
-      "kind": "велосипед",
-      "min": 84,
-      "changes": 0,
-      "km": 20.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 84
-       }
-      ],
-      "risky": false,
-      "score": 148
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 219,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 193,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "09:01",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "09:01",
-        "min": 193
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 219
-     }
-    ],
-    "best": "транспорт",
-    "min": 76,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
@@ -30209,7 +30577,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-lahr-c-minijob-m-w-d-bis-8-1-27/3596133156-107-8047"
+   ],
    "person": "Марина"
   },
   {
@@ -98503,7 +98873,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3593633231-111-8051",
     "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m/3593785629-111-8051",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3594479327-111-8051"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3594479327-111-8051",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-/3596070632-111-8051"
    ],
    "person": "Марина"
   },
@@ -99400,7 +99771,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3593633231-111-8051",
     "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m/3593785629-111-8051",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3594479327-111-8051"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-m-w/3594479327-111-8051",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-in-produktion-fertigung-montage-/3596070632-111-8051"
    ],
    "person": "mykyta"
   },
@@ -137939,6 +138311,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15937-k55805.130068-S",
     "https://www.jobware.de/job/mitarbeiter-m-w-d-kommissionierung-von-autoteilen-065075401"
    ],
    "person": "mykyta"
@@ -138412,132 +138785,6 @@
     "best": "велосипед",
     "min": 36,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10000-1208010555-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Lager / Versand (m/w/d)",
-   "firma": "Elastometall GmbH",
-   "ort": "Ottersweier",
-   "street": "Güterstr. 14",
-   "lat": 48.676869,
-   "lon": 8.1091125,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208010555-S",
-   "posted": "2026-09-24",
-   "desc": "## Elastometall ist seit mehr als 40 Jahren Lieferant von hochwertigen Gummi-Metall-Verbindungen, die bei der Vibrations- und Schwingungsisolierung eingesetzt werden (z.B. Gummipuffer). Wir sind Entwicklungspartner und Produzent von individuellen Lösungen im Gummi-Metallbereich für höchste Ansprüche. Für die Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt einen Mitarbeiter Lager / Versand (m/w/d). **Ihre Aufgaben:** - Kommissionieren der Versandaufträge - Be- und Entladen von Fahrzeugen mit Gabelstapler - Produktionsvorbereitung - Ein- und Auslagern mit vollautomatischen Hochregallager - Stückzahlenermittlung - Umsetzen von Verpackungsvorschriften - innerbetrieblicher Transport **Ihr Profil:** - Sie sind flexibel, arbeiten selbstständig, strukturiert, zuverlässig und sind körperlich belastbar - Eine abgeschlossene Ausbildung als Fachlagerist (m/w/d) oder Fachkraft für Lagerlogistik ist von Vorteil aber kein Muss - Umgang mit Lagerverwaltungssystemen, Scannern und Computern ist kein Problem für Sie - Erfahrung in der Bedienung von Staplern setzen wir voraus - Erfahrung im Umgang mit Kränen von Vorteil - Gute Kenntnisse der deutschen Sprache **Wir bieten:** - Kurze Entscheidungswege in einem familiengeführten Unternehmen - dynamisches und langfristiges Wachstum - Planbare Arbeitszeiten - Eine gründliche Einarbeitung - Betriebliche Krankenzusatzversicherung - Job-Rad Leasing - Betriebliche Altersvorsorge - Vermögenswirksame Leistungen - Betriebliche Sonderzahlungen - Kostenloses Trinkwasser-für alle, nicht nur für den Stapler Haben wir Ihr Interesse geweckt? Falls ja, freuen wir uns auf Ihre Bewerbung!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 16.2,
-   "de": "нужен",
-   "de_txt": "Gute Kenntnisse der deutschen Sprache",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Eine abgeschlossene Ausbildung als Fachlagerist (m/w/d) oder Fachkraft für Lagerlogistik i",
-   "prof": true,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 67,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 5,
-      "end_stop": "Ottersweier Abzw. Hatzenweier",
-      "dep": "05:21",
-      "arr": "06:29",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "05:53",
-        "arr": "06:07",
-        "wait": 12,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "266",
-        "from": "Bühl (Baden)",
-        "to": "Ottersweier Abzw. Hatzenweier",
-        "dep": "06:11",
-        "arr": "06:24",
-        "wait": 4,
-        "min": 13
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Ottersweier Abzw. Hatzenweier",
-        "to": "работа",
-        "dep": "06:24",
-        "arr": "06:29",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 85
-     },
-     {
-      "kind": "велосипед",
-      "min": 101,
-      "changes": 0,
-      "km": 24.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 101
-       }
-      ],
-      "risky": false,
-      "score": 182
-     }
-    ],
-    "best": "транспорт",
-    "min": 67,
-    "changes": 2
    },
    "status": "open",
    "also_urls": [],
@@ -168576,7 +168823,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/kuechenhilfe-m-w-d-nachtschicht-aramark/3596039054-110-8047"
+   ],
    "person": "Марина"
   },
   {
@@ -175982,7 +176231,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15937-k55805.130068-S"
+   ],
    "person": "Марина"
   },
   {
@@ -177314,21 +177565,22 @@
    "person": "Марина"
   },
   {
-   "id": "marina:jw_065022989",
-   "src": "Jobware",
+   "id": "marina:ba_10001-1004145529-S",
+   "src": "Jobbörse",
    "title": "Hotel-Reinigungskraft (m/w/d)",
    "firma": "Gasthaus zum Altenberg Wolfgang Velten",
-   "street": "",
-   "lat": 48.757452,
-   "lon": 8.2437384,
    "ort": "Baden-Baden",
-   "url": "https://www.jobware.de/job/hotel-reinigungskraft-m-w-d-065022989",
-   "posted": "2026-11-10",
-   "desc": "",
-   "zeit": "",
+   "street": "Schartenbergstr. 6",
+   "lat": 48.7228111,
+   "lon": 8.1782651,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004145529-S",
+   "posted": "2026-12-11",
+   "desc": "Wir suchen zur Verstärkung unseres Teams ab sofort eine Hotel-Reinigungskraft (m/w/d) Teilzeit oder Minijob am Vormittag in angenehmen Arbeitsumfeld. Arbeitszeitrahmen: 8 - 12 Uhr - mit fairer übertariflicher Bezahlung - Wochenendregelung Ihre Aufgaben: - Zimmerreinigung - und Hotelreinigung Unsere Anforderungen: - Sie verfügen über Grundkenntnisse in Deutsch - Berufseinsteiger/innen sind ebenso willkommen - wie Quereinsteiger/innen, die wir gerne einarbeiten. Unser Haus ist mit öffentlichen Verkehrsmitteln erreichbar: Vom Bahnhof Baden-Baden aus können Sie die Buslinie 216 nach Neuweier, Haltestelle Badener Winzergenossenschaft nehmen. Wir haben Ihr Interesse geweckt? Dann würden wir uns über eine Bewerbung von Ihnen sehr freuen.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": true,
    "who": "marina",
-   "approx": true,
-   "km": 27.7,
+   "km": 22.4,
    "de": "?",
    "de_txt": "",
    "help": "",
@@ -177342,13 +177594,13 @@
     "opts": [
      {
       "kind": "транспорт",
-      "min": 84,
-      "changes": 2,
-      "min_wait": 10,
-      "walk_end": 6,
-      "end_stop": "BAD Augustapl. / Museum Burda",
+      "min": 97,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 2,
+      "end_stop": "Neuweier Winzergenossenschaft",
       "dep": "05:21",
-      "arr": "06:46",
+      "arr": "06:59",
       "legs": [
        {
         "walk": true,
@@ -177365,54 +177617,65 @@
         "mode": "R-Bahn",
         "line": "RS2",
         "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
+        "to": "Appenweier",
         "dep": "05:32",
-        "arr": "05:48",
+        "arr": "05:41",
         "wait": null,
-        "min": 16
+        "min": 9
        },
        {
         "walk": false,
-        "mode": "Zug",
-        "line": "76",
-        "from": "Offenburg Bahnhof",
-        "to": "Baden-Baden",
-        "dep": "05:58",
-        "arr": "06:11",
-        "wait": 10,
-        "min": 13
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "05:53",
+        "arr": "06:07",
+        "wait": 12,
+        "min": 14
        },
        {
         "walk": false,
         "mode": "Bus",
-        "line": "201",
-        "from": "Baden-Baden Bahnhof",
-        "to": "BAD Augustapl. / Museum Burda",
-        "dep": "06:23",
-        "arr": "06:40",
-        "wait": 12,
-        "min": 17
+        "line": "X44",
+        "from": "Bühl (Baden)",
+        "to": "Steinbach Steinbacher Str./Postplatz",
+        "dep": "06:39",
+        "arr": "06:47",
+        "wait": 32,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "216",
+        "from": "Steinbach Grabenstraße/Postplatz",
+        "to": "Neuweier Winzergenossenschaft",
+        "dep": "06:53",
+        "arr": "06:57",
+        "wait": 6,
+        "min": 4
        },
        {
         "walk": true,
         "mode": "пешком",
         "line": "",
-        "from": "BAD Augustapl. / Museum Burda",
+        "from": "Neuweier Winzergenossenschaft",
         "to": "работа",
-        "dep": "06:40",
-        "arr": "06:46",
-        "min": 6
+        "dep": "06:57",
+        "arr": "06:59",
+        "min": 2
        }
       ],
       "full": true,
       "risky": false,
-      "score": 90
+      "score": 106
      },
      {
       "kind": "велосипед",
-      "min": 170,
+      "min": 142,
       "changes": 0,
-      "km": 42.0,
+      "km": 35.0,
       "legs": [
        {
         "walk": false,
@@ -177423,21 +177686,21 @@
         "to": "работа",
         "dep": "",
         "arr": "",
-        "min": 170
+        "min": 142
        }
       ],
       "risky": false,
-      "score": 320
+      "score": 264
      },
      {
       "kind": "до вокзала + пешком",
-      "min": 624,
+      "min": 518,
       "changes": 0,
       "min_wait": null,
-      "walk_end": 598,
+      "walk_end": 492,
       "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "15:45",
+      "dep": "22:21",
+      "arr": "07:00",
       "legs": [
        {
         "walk": true,
@@ -177445,8 +177708,8 @@
         "line": "",
         "from": "дом",
         "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
+        "dep": "22:21",
+        "arr": "22:32",
         "min": 9
        },
        {
@@ -177455,8 +177718,8 @@
         "line": "RS2",
         "from": "Oberkirch",
         "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
+        "dep": "22:32",
+        "arr": "22:48",
         "wait": null,
         "min": 16
        },
@@ -177466,22 +177729,24 @@
         "line": "",
         "from": "Offenburg Bahnhof",
         "to": "работа",
-        "dep": "05:48",
-        "arr": "15:45",
-        "min": 598
+        "dep": "22:48",
+        "arr": "07:00",
+        "min": 492
        }
       ],
       "full": false,
       "risky": false,
-      "score": 624
+      "score": 518
      }
     ],
     "best": "транспорт",
-    "min": 84,
-    "changes": 2
+    "min": 97,
+    "changes": 3
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.jobware.de/job/hotel-reinigungskraft-m-w-d-065022989"
+   ],
    "person": "Марина"
   },
   {
@@ -201212,132 +201477,6 @@
    "prof_txt": "",
    "help": "",
    "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_10000-1208010555-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Lager / Versand (m/w/d)",
-   "firma": "Elastometall GmbH",
-   "ort": "Ottersweier",
-   "street": "Güterstr. 14",
-   "lat": 48.676869,
-   "lon": 8.1091125,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208010555-S",
-   "posted": "2026-09-24",
-   "desc": "## Elastometall ist seit mehr als 40 Jahren Lieferant von hochwertigen Gummi-Metall-Verbindungen, die bei der Vibrations- und Schwingungsisolierung eingesetzt werden (z.B. Gummipuffer). Wir sind Entwicklungspartner und Produzent von individuellen Lösungen im Gummi-Metallbereich für höchste Ansprüche. Für die Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt einen Mitarbeiter Lager / Versand (m/w/d). **Ihre Aufgaben:** - Kommissionieren der Versandaufträge - Be- und Entladen von Fahrzeugen mit Gabelstapler - Produktionsvorbereitung - Ein- und Auslagern mit vollautomatischen Hochregallager - Stückzahlenermittlung - Umsetzen von Verpackungsvorschriften - innerbetrieblicher Transport **Ihr Profil:** - Sie sind flexibel, arbeiten selbstständig, strukturiert, zuverlässig und sind körperlich belastbar - Eine abgeschlossene Ausbildung als Fachlagerist (m/w/d) oder Fachkraft für Lagerlogistik ist von Vorteil aber kein Muss - Umgang mit Lagerverwaltungssystemen, Scannern und Computern ist kein Problem für Sie - Erfahrung in der Bedienung von Staplern setzen wir voraus - Erfahrung im Umgang mit Kränen von Vorteil - Gute Kenntnisse der deutschen Sprache **Wir bieten:** - Kurze Entscheidungswege in einem familiengeführten Unternehmen - dynamisches und langfristiges Wachstum - Planbare Arbeitszeiten - Eine gründliche Einarbeitung - Betriebliche Krankenzusatzversicherung - Job-Rad Leasing - Betriebliche Altersvorsorge - Vermögenswirksame Leistungen - Betriebliche Sonderzahlungen - Kostenloses Trinkwasser-für alle, nicht nur für den Stapler Haben wir Ihr Interesse geweckt? Falls ja, freuen wir uns auf Ihre Bewerbung!",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 16.2,
-   "de": "нужен",
-   "de_txt": "Gute Kenntnisse der deutschen Sprache",
-   "agency": false,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": true,
-   "prof_txt": "Eine abgeschlossene Ausbildung als Fachlagerist (m/w/d) oder Fachkraft für Lagerlogistik i",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 67,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 5,
-      "end_stop": "Ottersweier Abzw. Hatzenweier",
-      "dep": "05:21",
-      "arr": "06:29",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "05:53",
-        "arr": "06:07",
-        "wait": 12,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "266",
-        "from": "Bühl (Baden)",
-        "to": "Ottersweier Abzw. Hatzenweier",
-        "dep": "06:11",
-        "arr": "06:24",
-        "wait": 4,
-        "min": 13
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Ottersweier Abzw. Hatzenweier",
-        "to": "работа",
-        "dep": "06:24",
-        "arr": "06:29",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 85
-     },
-     {
-      "kind": "велосипед",
-      "min": 101,
-      "changes": 0,
-      "km": 24.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 101
-       }
-      ],
-      "risky": false,
-      "score": 182
-     }
-    ],
-    "best": "транспорт",
-    "min": 67,
-    "changes": 2
-   },
    "status": "open",
    "also_urls": [],
    "person": "Марина"
