@@ -1,9 +1,767 @@
 {
- "generated": "2026-12-12T10:58",
+ "generated": "2026-12-12T18:17",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1343,
+ "count": 1344,
  "items": [
+  {
+   "id": "marina:ka_3540318058",
+   "src": "Kleinanzeigen",
+   "title": "Helfer - Metallbearbeitung (m/w/d) ab 20,18 €/Std. (29165488)",
+   "firma": "hokify GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-metallbearbeitung-m-w-d-ab-20-18-std-29165488-/3540318058-111-8047",
+   "posted": "2026-12-12",
+   "posted_time": "12:07",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/iqf7Ugh ⬅️ - - - - - - - - ️ Wir suchen engagierte Helfer - Metallbearbeitung (m/w/d) zur Unterstützung unseres Kunden Schaeffler in Lahr/Schwarzwald. In dieser Position haben Sie die Möglichkeit, Ihre Fähigkeiten in der Metallbearbeitung einzusetzen und weiterzuentwickeln. Wir legen Wert auf ein respektvolles Miteinander und fördern eine inklusive Arbeitsumgebung. Aufgaben: - Unterstützung bei der Bearbeitung von Metallen - Bedienung einfacher Maschinen und Werkzeuge - Durchführung von Qualitätskontrollen - Reinigung und Wartung des Arbeitsplatzes - Zusammenarbeit mit anderen Teammitgliedern Anforderungen: - Interesse an metallverarbeitenden Tätigkeiten - Teamfähigkeit und Zuverlässigkeit - Bereitschaft zur Schichtarbeit erforderlich - Grundkenntnisse im Umgang mit Werkzeugen sind von Vorteil Wir bieten - Festanstellung bei der DEKRA Arbeit Gruppe nach DGB/GVP-Tarifvertrag - Attraktive Vergütung nach Tarif mit sämtlichen Sozialleistungen - Entwicklungsmöglichkeiten und Weiterbildungsoptionen - Berufliche Orientierungshilfe und Karriere-/Talentförderung Sie haben Interesse? Dann nutzen Sie Ihre Chance und senden Sie uns Ihre aussagekräftigen Bewerbungs- unterlagen noch heute zu oder rufen Sie uns an! Wir freuen uns darauf, Sie kennen zu lernen! Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/iqf7Ugh",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-12T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3596849352",
+   "src": "Kleinanzeigen",
+   "title": "#989645 - (REWE) Aushilfe / Minijob Warenverräumung (m/w/d)",
+   "firma": "REWE GROUP",
+   "ort": "Oberkirch",
+   "plz": "77704",
+   "street": "",
+   "lat": 48.5216194,
+   "lon": 8.0670732,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-989645-rewe-aushilfe-minijob-warenverraeumung-m-w-d-/3596849352-107-8226",
+   "posted": "2026-12-12",
+   "posted_time": "10:09",
+   "desc": "Ort: 77704 Oberkirch | Vertragsart: Minijob/Geringfügig, unbefristet | Job-ID: 989645 Du begeisterst dich für den Einzelhandel? Du suchst nach einem Minijob in deiner Nachbarschaft? Dann komm in unser Team und unterstütze uns dabei, dass sich in deinem REWE Markt alle willkommen fühlen. Was wir bieten: REWE ist dein sicherer und nachhaltiger Arbeitgeber - deutschlandweit und bei dir um die Ecke. Bei uns stehst du im Mittelpunkt. Du kannst schnell Verantwortung übernehmen und den Lebensmitteleinzelhandel mitgestalten - sogar bis in die Selbständigkeit mit deinem eigenen REWE Markt. Entdecke deine Vorteile in unserem Team: ● Mehr vom Gehalt - eine attraktive Vergütung und 5 % Einkaufsrabatt bei REWE und PENNY sowie weitere Rabatte beim toom Baumarkt und bei der DERTOUR Group ● Auf Nummer sicher gehen - du startest direkt in ein unbefristetes Arbeitsverhältnis: für mehr Planbarkeit und Sicherheit ● Ganz an dein Leben angepasst - flexible Einsatzplanung und die Möglichkeit, Führungspositionen in Teilzeit auszuüben ● Darf es noch etwas dazu sein? - Freu dich auf 6 Wochen Urlaub im Jahr sowie Sonderzahlungen wie Urlaubs- und Weihnachtsgeld ● Heute schon an morgen denken - wir bieten dir tolle Angebote zur Altersvorsorge in der REWE Group-Pensionskasse sowie zusätzliche Zahlungen für deinen Bausparvertrag ● Bleib mobil - mit einem rabattierten Deutschlandticket oder einem JobRad-Leasing ● Angebote für deine Freizeit - wir bieten dir Vergünstigungen in Fitnessstudios sowie Rabatte bei zahlreichen Onlineshops ● Gestalte deine Zukunft - mit unseren umfassenden Angeboten an Seminaren, Coachings und E-Learnings ● Für mehr Balance - zertifiziert durch das audit berufundfamilie unterstützen wir dich in jeder Lebenslage bei bspw. Pflege- und Kinderbetreuungsthemen durch die awo lifebalance sowie der Freizeitgestaltung u. a. mit dem Deutschen Jugendherbergswerk ● Vielfalt gemeinsam leben - konzernweite und regionale Netzwerke wie z. B. unser LGBTIQ-Netzwerk Was du bei uns bewegst: ● Du begeisterst unsere Kund:innen mit zuvorkommendem Service ● Du füllst Waren auf und prüfst das Mindesthaltbarkeitsdatum ● Du kontrollierst die Qualität und Frische unserer Waren und zeichnest die Preise aus ● Du hältst den Markt jederzeit sauber und ordentlich Was uns überzeugt: ● Deine Begeisterung für den Handel sowie deine Freude am Umgang mit Menschen ● Dein freundliches und gepflegtes Auftreten ● Deine Zuverlässigkeit und Gewissenhaftigkeit ● Deine Selbständigkeit und Motivation ● Deine Bereitschaft für folgende Einsatzzeiten: 07:00 - 11:00 Uhr Du bist dir nicht sicher, ob du alle Anforderungen erfüllst? Bewirb dich gern trotzdem auf die Stelle und wir prüfen deine Unterlagen. Weitere Informationen erhältst du unter rewe.de/karriere. Du hast noch Fragen zu deiner Online-Bewerbung oder zu unserem Bewerbungsprozess? Dann schau auf unseren FAQ vorbei. Wir betonen ausdrücklich, dass bei uns alle Menschen - unabhängig von Geschlecht/geschlechtlicher Identität, ethnischer Herkunft und Nationalität, sozialer Herkunft, Religion/Weltanschauung, körperlichen und geistigen Fähigkeiten, Alter sowie sexueller Orientierung oder weiteren individuellen Merkmalen - gleichermaßen willkommen sind. --------------------------------------------------------------------------------------------------- Wenn du dich bewerben möchtest, füge bitte den folgenden Link in die Adresszeile deines Web-Browsers (z. B. Chrome oder Firefox) ein oder bewerbe dich direkt über den „Bewerben“-Button oben rechts: https://karriere.rewe-group.com/rewe/job/Oberkirch-Aushilfe-Minijob-Warenverr%C3%A4umung-%28mwd%29-BW-77704/1465456433/?utm_source=EbayKleinanzeigen&ecid=pla_ebay_rerc|hr|enga|n|ebay_cpp_nn_nn_nn_nn_hiri",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 1.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-12T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 11,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 11
+       }
+      ],
+      "risky": false,
+      "score": 11
+     },
+     {
+      "kind": "транспорт",
+      "min": 26,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 12,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:26",
+      "arr": "07:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:26",
+        "arr": "07:34",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": null,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:52",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 26
+     },
+     {
+      "kind": "пешком",
+      "min": 29,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 29
+       }
+      ],
+      "risky": false,
+      "score": 29
+     }
+    ],
+    "best": "велосипед",
+    "min": 11,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3540318058",
+   "src": "Kleinanzeigen",
+   "title": "Helfer - Metallbearbeitung (m/w/d) ab 20,18 €/Std. (29165488)",
+   "firma": "hokify GmbH",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-metallbearbeitung-m-w-d-ab-20-18-std-29165488-/3540318058-111-8047",
+   "posted": "2026-12-12",
+   "posted_time": "12:07",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/iqf7Ugh ⬅️ - - - - - - - - ️ Wir suchen engagierte Helfer - Metallbearbeitung (m/w/d) zur Unterstützung unseres Kunden Schaeffler in Lahr/Schwarzwald. In dieser Position haben Sie die Möglichkeit, Ihre Fähigkeiten in der Metallbearbeitung einzusetzen und weiterzuentwickeln. Wir legen Wert auf ein respektvolles Miteinander und fördern eine inklusive Arbeitsumgebung. Aufgaben: - Unterstützung bei der Bearbeitung von Metallen - Bedienung einfacher Maschinen und Werkzeuge - Durchführung von Qualitätskontrollen - Reinigung und Wartung des Arbeitsplatzes - Zusammenarbeit mit anderen Teammitgliedern Anforderungen: - Interesse an metallverarbeitenden Tätigkeiten - Teamfähigkeit und Zuverlässigkeit - Bereitschaft zur Schichtarbeit erforderlich - Grundkenntnisse im Umgang mit Werkzeugen sind von Vorteil Wir bieten - Festanstellung bei der DEKRA Arbeit Gruppe nach DGB/GVP-Tarifvertrag - Attraktive Vergütung nach Tarif mit sämtlichen Sozialleistungen - Entwicklungsmöglichkeiten und Weiterbildungsoptionen - Berufliche Orientierungshilfe und Karriere-/Talentförderung Sie haben Interesse? Dann nutzen Sie Ihre Chance und senden Sie uns Ihre aussagekräftigen Bewerbungs- unterlagen noch heute zu oder rufen Sie uns an! Wir freuen uns darauf, Sie kennen zu lernen! Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/iqf7Ugh",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-12T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3596838795",
+   "src": "Kleinanzeigen",
+   "title": "Verpacker (m/w/d)",
+   "firma": "Stellenanzeigen.de GmbH & Co. KG",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/verpacker-m-w-d-/3596838795-109-9040",
+   "posted": "2026-12-12",
+   "posted_time": "09:58",
+   "desc": "Verpacker (m/w/d) MEIKO Maschinenbau GmbH & Co. KG Offenburg Ref.-Nr.: 1_000478 Produktion Berufseinsteiger Berufserfahrene Vollzeit MEIKO erfüllt das elementare Bedürfnis des Menschen nach Sauberkeit und Hygiene. Unsere Premiumtechnik zum Spülen, Reinigen und Desinfizieren arbeitet mit der Kraft der Idee und der Reinheit des Wassers. Unseren Beschäftigten bieten wir die Möglichkeit ihre individuellen Fähigkeiten in einem modernen und sicheren Umfeld anwenden und erweitern zu können. Eingebettet in unser wertegeleitetes Unternehmen haben sie damit beste Voraussetzungen für eigenverantwortliches Handeln und persönliche Weiterentwicklung. Willkommen bei MEIKO - die Quelle der Sauberkeit und Nachhaltigkeit, mit Raum für Visionen. Womit Sie uns unterstützen: ● Anfertigung von Paletten für den sicheren Transport ● Verpacken von Maschinen und Modulen unter Einhaltung unserer Qualitätsstandards ● Verladen von Paletten und Packstücken für den Versand ● Durchführung von Endmontagetätigkeiten Was Sie mitbringen: ● idealerweise Berufserfahrung in den genannten Tätigkeiten und im Umgang mit Holz ● Flexibilität und Zuverlässigkeit im Arbeitsalltag ● Freude an der Arbeit im Team und Bereitschaft zur Unterstützung in verschiedenen Bereichen Was Sie von uns erwarten können: ● Work-Life-Balance: 30 Tage Urlaub und eine 38,5-Stunden-Woche ● Sicherheit: die Sicherheit einer Stiftung als Eigentümerin des Unternehmens sowie ein global agierendes Unternehmen mit innovativen, sinnstiftenden Produkten ● Vergütung: eine attraktive Vergütung inklusive Urlaubs- und Weihnachtsgeld eine arbeitgeberfinanzierte betriebliche Altersvorsorge sowie weitere attraktive Benefits wie Bikeleasing, Mitarbeiterrabatte und eigene Ferienwohnungen ● Kultur: Wir sind MEIKOianer aus vollem Herzen und leben Teamgeist: #OneMEIKO ● Arbeitsplatz: moderne Produktion mit ergonomischen Arbeitsplätzen und sehr hohen Arbeitssicherheitsstandards ● Perspektiven/Entwicklungsmöglichkeiten: strukturierte Einarbeitung in die neue Aufgabe und verschiedene Weiterbildungsmöglichkeiten z. B. über unsere hauseigene MEIKO Academy ● Anbindung: gute Verkehrsanbindung durch Bahnhofsnähe sowie kostenlose Parkplätze ● Betriebsrestaurant: bezuschusste Mahlzeiten Willkommen bei MEIKO! Sie sind davon überzeugt, dass Sie gut zu uns passen? Dann freuen wir uns auf Ihre aussagekräftigen Unterlagen. Bitte nutzen Sie dafür unser Online-Bewerbungsportal. SIE HABEN NOCH FRAGEN? Ihr Ansprechpartner bzw. Ihre Ansprechpartnerin beantwortet Ihre Fragen gerne. Jessica Steinbrecher ● +49 (0)781 203 1337 ● ● MEIKO Maschinenbau GmbH & Co. KG Personal-/Sozialwesen Englerstr. 3 77652 Offenburg ... ________________________________________ Klicken Sie einfach oben rechts auf den Bewerben-Button, oder kopieren Sie den folgenden Link in die URL-Zeile Ihres Browers, um auf die vollständige Stellenanzeige weitergeleitet zu werden: https://www.stellenanzeigen.de/job/kleinanzeigen/SDE-139362 ________________________________________ Noch mehr passende Jobs finden Sie auf www.stellenanzeigen.de",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-12T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3596849352",
+   "src": "Kleinanzeigen",
+   "title": "#989645 - (REWE) Aushilfe / Minijob Warenverräumung (m/w/d)",
+   "firma": "REWE GROUP",
+   "ort": "Oberkirch",
+   "plz": "77704",
+   "street": "",
+   "lat": 48.5216194,
+   "lon": 8.0670732,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-989645-rewe-aushilfe-minijob-warenverraeumung-m-w-d-/3596849352-107-8226",
+   "posted": "2026-12-12",
+   "posted_time": "10:09",
+   "desc": "Ort: 77704 Oberkirch | Vertragsart: Minijob/Geringfügig, unbefristet | Job-ID: 989645 Du begeisterst dich für den Einzelhandel? Du suchst nach einem Minijob in deiner Nachbarschaft? Dann komm in unser Team und unterstütze uns dabei, dass sich in deinem REWE Markt alle willkommen fühlen. Was wir bieten: REWE ist dein sicherer und nachhaltiger Arbeitgeber - deutschlandweit und bei dir um die Ecke. Bei uns stehst du im Mittelpunkt. Du kannst schnell Verantwortung übernehmen und den Lebensmitteleinzelhandel mitgestalten - sogar bis in die Selbständigkeit mit deinem eigenen REWE Markt. Entdecke deine Vorteile in unserem Team: ● Mehr vom Gehalt - eine attraktive Vergütung und 5 % Einkaufsrabatt bei REWE und PENNY sowie weitere Rabatte beim toom Baumarkt und bei der DERTOUR Group ● Auf Nummer sicher gehen - du startest direkt in ein unbefristetes Arbeitsverhältnis: für mehr Planbarkeit und Sicherheit ● Ganz an dein Leben angepasst - flexible Einsatzplanung und die Möglichkeit, Führungspositionen in Teilzeit auszuüben ● Darf es noch etwas dazu sein? - Freu dich auf 6 Wochen Urlaub im Jahr sowie Sonderzahlungen wie Urlaubs- und Weihnachtsgeld ● Heute schon an morgen denken - wir bieten dir tolle Angebote zur Altersvorsorge in der REWE Group-Pensionskasse sowie zusätzliche Zahlungen für deinen Bausparvertrag ● Bleib mobil - mit einem rabattierten Deutschlandticket oder einem JobRad-Leasing ● Angebote für deine Freizeit - wir bieten dir Vergünstigungen in Fitnessstudios sowie Rabatte bei zahlreichen Onlineshops ● Gestalte deine Zukunft - mit unseren umfassenden Angeboten an Seminaren, Coachings und E-Learnings ● Für mehr Balance - zertifiziert durch das audit berufundfamilie unterstützen wir dich in jeder Lebenslage bei bspw. Pflege- und Kinderbetreuungsthemen durch die awo lifebalance sowie der Freizeitgestaltung u. a. mit dem Deutschen Jugendherbergswerk ● Vielfalt gemeinsam leben - konzernweite und regionale Netzwerke wie z. B. unser LGBTIQ-Netzwerk Was du bei uns bewegst: ● Du begeisterst unsere Kund:innen mit zuvorkommendem Service ● Du füllst Waren auf und prüfst das Mindesthaltbarkeitsdatum ● Du kontrollierst die Qualität und Frische unserer Waren und zeichnest die Preise aus ● Du hältst den Markt jederzeit sauber und ordentlich Was uns überzeugt: ● Deine Begeisterung für den Handel sowie deine Freude am Umgang mit Menschen ● Dein freundliches und gepflegtes Auftreten ● Deine Zuverlässigkeit und Gewissenhaftigkeit ● Deine Selbständigkeit und Motivation ● Deine Bereitschaft für folgende Einsatzzeiten: 07:00 - 11:00 Uhr Du bist dir nicht sicher, ob du alle Anforderungen erfüllst? Bewirb dich gern trotzdem auf die Stelle und wir prüfen deine Unterlagen. Weitere Informationen erhältst du unter rewe.de/karriere. Du hast noch Fragen zu deiner Online-Bewerbung oder zu unserem Bewerbungsprozess? Dann schau auf unseren FAQ vorbei. Wir betonen ausdrücklich, dass bei uns alle Menschen - unabhängig von Geschlecht/geschlechtlicher Identität, ethnischer Herkunft und Nationalität, sozialer Herkunft, Religion/Weltanschauung, körperlichen und geistigen Fähigkeiten, Alter sowie sexueller Orientierung oder weiteren individuellen Merkmalen - gleichermaßen willkommen sind. --------------------------------------------------------------------------------------------------- Wenn du dich bewerben möchtest, füge bitte den folgenden Link in die Adresszeile deines Web-Browsers (z. B. Chrome oder Firefox) ein oder bewerbe dich direkt über den „Bewerben“-Button oben rechts: https://karriere.rewe-group.com/rewe/job/Oberkirch-Aushilfe-Minijob-Warenverr%C3%A4umung-%28mwd%29-BW-77704/1465456433/?utm_source=EbayKleinanzeigen&ecid=pla_ebay_rerc|hr|enga|n|ebay_cpp_nn_nn_nn_nn_hiri",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 1.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-12T17:28",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 11,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 11
+       }
+      ],
+      "risky": false,
+      "score": 11
+     },
+     {
+      "kind": "транспорт",
+      "min": 26,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 12,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:26",
+      "arr": "07:52",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:26",
+        "arr": "07:34",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": null,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:52",
+        "min": 12
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 26
+     },
+     {
+      "kind": "пешком",
+      "min": 29,
+      "changes": 0,
+      "km": 2.2,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 29
+       }
+      ],
+      "risky": false,
+      "score": 29
+     }
+    ],
+    "best": "велосипед",
+    "min": 11,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ka_3596740457",
    "src": "Kleinanzeigen",
@@ -31073,6 +31831,245 @@
     ],
     "best": "транспорт",
     "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:jw_065430410",
+   "src": "Jobware",
+   "title": "Reinigungskraft (m/w/d)",
+   "firma": "Alten- und Pflegeheim Miksch & Partner GmbH",
+   "street": "",
+   "lat": 48.4056168,
+   "lon": 8.3068656,
+   "ort": "Bad Rippoldsau-Schapbach",
+   "url": "https://www.jobware.de/job/reinigungskraft-m-w-d-065430410",
+   "posted": "2026-12-03",
+   "desc": "",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 21.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-04T09:17",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 157,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 24,
+      "end_stop": "Vor Seebach",
+      "dep": "05:21",
+      "arr": "07:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "05:54",
+        "arr": "06:26",
+        "wait": 6,
+        "min": 32
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7266",
+        "from": "Wolfach",
+        "to": "Vor Seebach",
+        "dep": "07:10",
+        "arr": "07:35",
+        "wait": 44,
+        "min": 25
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Vor Seebach",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:58",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 163
+     },
+     {
+      "kind": "как в приложении",
+      "min": 150,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 24,
+      "end_stop": "Vor Seebach",
+      "dep": "17:36",
+      "arr": "20:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "17:36",
+        "arr": "17:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "17:47",
+        "arr": "18:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "18:41",
+        "arr": "19:14",
+        "wait": 38,
+        "min": 33
+       },
+       {
+        "walk": false,
+        "mode": "Freizeitbus",
+        "line": "F 13",
+        "from": "Wolfach",
+        "to": "Vor Seebach",
+        "dep": "19:18",
+        "arr": "19:43",
+        "wait": 4,
+        "min": 25
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Vor Seebach",
+        "to": "работа",
+        "dep": "19:43",
+        "arr": "20:06",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 168
+     },
+     {
+      "kind": "велосипед",
+      "min": 137,
+      "changes": 0,
+      "km": 33.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 137
+       }
+      ],
+      "risky": false,
+      "score": 254
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 617,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 591,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "17:36",
+      "arr": "03:53",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "17:36",
+        "arr": "17:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "17:47",
+        "arr": "18:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "18:03",
+        "arr": "03:53",
+        "min": 591
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 617
+     }
+    ],
+    "best": "транспорт",
+    "min": 157,
     "changes": 2
    },
    "status": "open",
@@ -95981,7 +96978,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3595996738-109-29372",
-    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3595996725-109-29372"
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3595996725-109-29372",
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3596818731-109-8047"
    ],
    "person": "Марина"
   },
@@ -114439,7 +115437,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "open",
+   "status": "not_interested",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-oberkirch-umgebung/3582730147-107-8226"
    ],
@@ -122515,9 +123513,7 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14641-k31595.2061-S"
-   ],
+   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -129589,121 +130585,6 @@
     "https://www.jobware.de/job/produktionshelfer-m-w-d-063379668",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-/3528693122-111-8045"
    ],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10000-1187306852-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d)",
-   "firma": "HR Management Personaldienstl. GmbH & Co. KG",
-   "ort": "Oppenau",
-   "street": "",
-   "lat": 48.4790774,
-   "lon": 8.1758206,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1187306852-S",
-   "posted": "2022-01-03",
-   "desc": "Nutzen Sie die moderne Dienstleistung einer Personalvermittlung für Ihre persönliche Zukunft! HR-Management - Ihr persönliches Karrierenetzwerk! Sie ersparen sich den Bewerbungsmarathon und es entstehen Ihnen keinerlei Kosten. Profitieren Sie von unserer langjährigen Erfahrung und gehen Sie mit uns den nächsten Schritt! Aktuell auf Jobsuche? Sie wollen in einem modernen und renommierten Unternehmen arbeiten und Erfahrung sammeln? Dann suchen wir genau Sie im Auftrag unseres Kunden, im Raum Oppenau, als Produktionshelfer (m/w/d). Die Stelle ist ab sofort in Vollzeit zu besetzen und es besteht eine Übernahmeoption und die Option zur Direktvermittlung. Ihre Aufgaben: •Unterstützung im Bereich Oberflächenbeschichtung •Vor- und nachbereitende Tätigkeiten im Bereich Oberflächenbeschichtung •Zu strahlende Teile auf- und abhängen •Verantwortung für die Ordnung und Sauberkeit im Arbeitsbereich Anforderungen: · Körperliche Belastbarkeit · Berufserfahrung in einer vergleichbaren Position · Kranführerschein · Qualitätsbewusstsein · Bereitschaft zur 2-Schichtarbeit · Gute Deutschkenntnisse; mindestens B1 · Führerschein bzw. flexible Mobilität Wir bieten Ihnen: • Ein faires und sicheres Einkommen, übertarifliche Zulage und Branchenzuschläge • Wir sind Mitglied im Arbeitgeberverband iGZ und wenden dessen Tarifvertrag an. • Wir gewähren Nachtschicht-, Sonn- und Feiertagszuschläge, Weihnachts- und Urlaubsgeld lt. Tarifvertrag. • Wir bieten Ihnen beste Kontakte zu renommierten, regionalen und überregionalen Unternehmen. • Gute Chancen zur Übernahme beim Kundenbetrieb. Sie interessieren sich für diese Stelle? Dann senden Sie Ihre Bewerbungsunterlagen am besten gleich an HR Management Personaldienstleistungen GmbH & Co.KG Herr Patrick Ullrich Langmatt 19 77770 Durbach",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 9.0,
-   "de": "нужен",
-   "de_txt": "Verantwortung für die Ordnung und Sauberkeit im Arbeitsbereich Anforderungen: · Körperliche Belastbarkeit · Berufserfahrung in einer vergleichbaren Position · K",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 35,
-      "changes": 1,
-      "min_wait": 6,
-      "walk_end": 6,
-      "end_stop": "Oppenau Oberes Stadttor",
-      "dep": "16:12",
-      "arr": "16:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "16:12",
-        "arr": "16:19",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Oppenau",
-        "dep": "16:19",
-        "arr": "16:32",
-        "wait": null,
-        "min": 13
-       },
-       {
-        "walk": false,
-        "mode": "Nationalparklinie",
-        "line": "425",
-        "from": "Oppenau",
-        "to": "Oppenau Oberes Stadttor",
-        "dep": "16:38",
-        "arr": "16:41",
-        "wait": 6,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oppenau Oberes Stadttor",
-        "to": "работа",
-        "dep": "16:41",
-        "arr": "16:47",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 38
-     },
-     {
-      "kind": "велосипед",
-      "min": 47,
-      "changes": 0,
-      "km": 11.3,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 47
-       }
-      ],
-      "risky": false,
-      "score": 74
-     }
-    ],
-    "best": "транспорт",
-    "min": 35,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -138824,132 +139705,6 @@
     ],
     "best": "транспорт",
     "min": 72,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_14527-k61529.1733-S",
-   "src": "Jobbörse",
-   "title": "Lagermitarbeiter (m/w/d)",
-   "firma": "acrobat Personaldienstleistungen GmbH",
-   "ort": "Sasbach bei Achern",
-   "street": "",
-   "lat": 48.6305114,
-   "lon": 8.1427923,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1733-S",
-   "posted": "2026-10-04",
-   "desc": "## Wir bringen zusammen, was zusammen gehört! Die acrobat GmbH bringt seit über 28 Jahren Mitarbeiter und Unternehmen erfolgreich zusammen. Mit uns gemeinsam finden Sie den perfekten Job! Einen, bei dem Sie Ihre persönlichen Fähigkeiten einsetzen können und bei dem Sie sich richtig wohl fühlen. \\# Jobs mit Aussicht # Lagermitarbeiter (m/w/d) in Sasbach # Ihre Aufgaben: - Waren für den Versand vorbereiten - Ware etikettieren - Allgemeine Lagertätigkeiten # Ihr Profil: - Sie bringen Erfahrung im Bereich Lager und Versand mit. - Sie sind bereit in 2-Schichten zu arbeiten. # Das bieten wir Ihnen: - Die Stelle ist langfristig angedacht, bei Eignung besteht die Option auf Übernahme in ein festes Arbeitsverhältnis. - Bei unserem Kunden haben Sie die Möglichkeit, Ihre Erfahrungen und Kenntnisse einzubringen und Ihr Wissen zu erweitern. - Es erwartet Sie ein freundliches Team sowie eine persönliche Betreuung bei acrobat und bei unseren Kunden. - Zusätzlich winken Ihnen mit fortschreitender Einsatzdauer sehr lukrative Branchenzuschläge. - Sie erhalten von uns kostenlose Arbeitskleidung.",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "mykyta",
-   "km": 11.8,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 89,
-      "changes": 2,
-      "min_wait": 6,
-      "walk_end": 27,
-      "end_stop": "Sasbachwalden Bischenberg",
-      "dep": "14:36",
-      "arr": "16:05",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "14:36",
-        "arr": "14:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "14:47",
-        "arr": "14:56",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "15:07",
-        "arr": "15:15",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": false,
-        "mode": "Nationalparklinie",
-        "line": "400",
-        "from": "Achern",
-        "to": "Sasbachwalden Bischenberg",
-        "dep": "15:21",
-        "arr": "15:39",
-        "wait": 6,
-        "min": 18
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Sasbachwalden Bischenberg",
-        "to": "работа",
-        "dep": "15:39",
-        "arr": "16:05",
-        "min": 27
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 95
-     },
-     {
-      "kind": "велосипед",
-      "min": 78,
-      "changes": 0,
-      "km": 19.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 78
-       }
-      ],
-      "risky": false,
-      "score": 136
-     }
-    ],
-    "best": "транспорт",
-    "min": 89,
     "changes": 2
    },
    "status": "open",
@@ -160673,7 +161428,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3579274916-247-8045",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3583778795-247-8038",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3588502658-247-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3592911502-247-8038"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3592911502-247-8038",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3597321391-247-8045"
    ],
    "person": "mykyta"
   },
@@ -161554,7 +162310,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3589486093-247-8047",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3592440857-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3592440857-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3597202552-247-8045"
    ],
    "person": "mykyta"
   },
@@ -168264,7 +169021,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "open",
+   "status": "not_interested",
    "also_urls": [],
    "person": "Марина"
   },
@@ -171694,7 +172451,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-teilzeit-mo-fr-17-bis-21-30-uhr-m-w-d-/3569973789-109-8667"
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-teilzeit-mo-fr-17-bis-21-30-uhr-m-w-d-/3569973789-109-8667",
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-teilzeit-mo-fr-17-bis-21-30-uhr-m-w-d-/3596793874-109-8667"
    ],
    "person": "Марина"
   },
@@ -176451,248 +177209,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10001-1003995449-S",
-   "src": "Jobbörse",
-   "title": "Reinigungskraft (m/w/d)",
-   "firma": "Alten- und Pflegeheim Miksch & Partner GmbH",
-   "ort": "Bad Rippoldsau-Schapbach",
-   "street": "Fürstenbergstr. 4",
-   "lat": 48.4281256,
-   "lon": 8.3286514,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003995449-S",
-   "posted": "2026-11-11",
-   "desc": "Wir freuen uns sehr, dass Sie sich für einen Arbeitsplatz als **Reinigungskraft (m/w/d)** in Teilzeit mit einem Beschäftigungsumfang von 50% in unserem Pflegeheim Haus St. Vinzenz in Bad Rippoldsau der Miksch & Partner Gruppe interessieren! Seit über 30 Jahren schaffen wir Möglichkeiten für pflegebedürftige, suchterkrankte und psychisch erkrankte Menschen. Diese Leistungen erbringen wir in jeweils spezifischen voll-, teilstationären und ambulanten Einrichtungen. Mittlerweile sind wir einer der größten privaten Anbieter im Landkreis Freudenstadt im Rahmen der vollstationären und ambulanten Pflege in Verbindung mit Eingliederungshilfe. Der schöne Kurort Bad Rippoldsau-Schapbach liegt im Wolftal zwischen Freudenstadt und Wolfach, eingebettet zwischen den bewaldeten Hängen des Schwarzwaldes. Das Haus St. Vinzenz bietet zentral im Ort für 63 Menschen ein Zuhause in familiärer Atmosphäre. **Wir bieten Ihnen** - Vergütung auf Niveau des TVÖD-Pflege inkl. Jahressonderzahlung - Bis zu 30 Tage Urlaubsanspruch - Betriebliche Altersvorsorge - Vereinbarkeit von Beruf und Familie durch Unterstützung bei Kinderbetreuungskosten - Flexible Arbeitszeitmodelle (Mütter- und Väterschichten, Wunschdienste) - Gesundheitszuschuss (z.B. Job-Rad, Fitnessstudio, Volkshochschulkurse, etc.) bis zu 360 EUR / Jahr - Betriebliches Gesundheitsmanagement - Teilnahme an internen und externen Fortbildungen (Supervision bei Bedarf) - Umfassende Einarbeitung in einem engagierten interdisziplinären Team - Kostenlose Getränke und ein frischer Obstkorb - Digitale Mitarbeiter-App für interne Kommunikation - Mitarbeiterrabatte über Corporate Benefits - Einen sicheren Arbeitsplatz in einem etablierten Unternehmen **Ihre Aufgaben** - Reinigung der Bewohnerzimmer, Gemeinschaftsräume, Sanitärräume, Verkehrsflächen und Verwaltungsbereiche - Fachgerechte Pflege und Desinfektion von Räumen, Oberflächen und Mobiliar - Arbeiten nach dem Farb-Code-System - Einsatz von verschiedenen Reinigungstechniken und Geräten - Aufbereitung der hauseigenen Wäsche - Entsorgung der anfallenden Abfälle - Dokumentation der ausgeführten Arbeiten - Einhaltung der Sicherheits- und Hygienevorschriften Bei uns erwarten Sie spannende Aufgaben, die auf Ihr Profil zugeschnitten sind und sich an den persönlichen Zielen unserer Bewohner/innen orientieren. **Wenn Sie ...** … Ihre Kompetenz und Ihre Ideen in unser Team einbringen möchten und das Herz am rechten Fleck haben, **... dann sind Sie bei uns genau richtig.** Werden Sie Teil der Miksch & Partner Gruppe und bewerben Sie sich jetzt! Wir freuen uns auf Ihre Bewerbung!",
-   "zeit": " / Teilzeit",
-   "schicht": true,
-   "quer": true,
-   "who": "marina",
-   "km": 21.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-11T10:11",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 140,
-      "changes": 2,
-      "min_wait": 6,
-      "walk_end": 2,
-      "end_stop": "Bad Rippoldsau Kirche",
-      "dep": "05:21",
-      "arr": "07:41",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Wolfach",
-        "dep": "05:54",
-        "arr": "06:26",
-        "wait": 6,
-        "min": 32
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7266",
-        "from": "Wolfach",
-        "to": "Bad Rippoldsau Kirche",
-        "dep": "07:10",
-        "arr": "07:40",
-        "wait": 44,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bad Rippoldsau Kirche",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:41",
-        "min": 2
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 146
-     },
-     {
-      "kind": "как в приложении",
-      "min": 133,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 2,
-      "end_stop": "Bad Rippoldsau Kirche",
-      "dep": "17:36",
-      "arr": "19:49",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "17:36",
-        "arr": "17:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "17:47",
-        "arr": "18:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Wolfach",
-        "dep": "18:41",
-        "arr": "19:14",
-        "wait": 38,
-        "min": 33
-       },
-       {
-        "walk": false,
-        "mode": "Freizeitbus",
-        "line": "F 13",
-        "from": "Wolfach",
-        "to": "Bad Rippoldsau Kirche",
-        "dep": "19:18",
-        "arr": "19:48",
-        "wait": 4,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bad Rippoldsau Kirche",
-        "to": "работа",
-        "dep": "19:48",
-        "arr": "19:49",
-        "min": 2
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 151
-     },
-     {
-      "kind": "велосипед",
-      "min": 133,
-      "changes": 0,
-      "km": 32.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 133
-       }
-      ],
-      "risky": false,
-      "score": 246
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 567,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 541,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "17:36",
-      "arr": "03:04",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "17:36",
-        "arr": "17:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "17:47",
-        "arr": "18:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "18:03",
-        "arr": "03:04",
-        "min": 541
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 567
-     }
-    ],
-    "best": "транспорт",
-    "min": 140,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/reinigungskraft-m-w-d-065430410"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3568107619",
    "src": "Kleinanzeigen",
    "title": "Küchenmitarbeiter (m/w/d) Betriebsrestaurant | Teilzeit | 77963",
@@ -178087,9 +178603,7 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14641-k31595.2061-S"
-   ],
+   "also_urls": [],
    "person": "Марина"
   },
   {
@@ -191149,121 +191663,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10000-1187306852-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d)",
-   "firma": "HR Management Personaldienstl. GmbH & Co. KG",
-   "ort": "Oppenau",
-   "street": "",
-   "lat": 48.4790774,
-   "lon": 8.1758206,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1187306852-S",
-   "posted": "2022-01-03",
-   "desc": "Nutzen Sie die moderne Dienstleistung einer Personalvermittlung für Ihre persönliche Zukunft! HR-Management - Ihr persönliches Karrierenetzwerk! Sie ersparen sich den Bewerbungsmarathon und es entstehen Ihnen keinerlei Kosten. Profitieren Sie von unserer langjährigen Erfahrung und gehen Sie mit uns den nächsten Schritt! Aktuell auf Jobsuche? Sie wollen in einem modernen und renommierten Unternehmen arbeiten und Erfahrung sammeln? Dann suchen wir genau Sie im Auftrag unseres Kunden, im Raum Oppenau, als Produktionshelfer (m/w/d). Die Stelle ist ab sofort in Vollzeit zu besetzen und es besteht eine Übernahmeoption und die Option zur Direktvermittlung. Ihre Aufgaben: •Unterstützung im Bereich Oberflächenbeschichtung •Vor- und nachbereitende Tätigkeiten im Bereich Oberflächenbeschichtung •Zu strahlende Teile auf- und abhängen •Verantwortung für die Ordnung und Sauberkeit im Arbeitsbereich Anforderungen: · Körperliche Belastbarkeit · Berufserfahrung in einer vergleichbaren Position · Kranführerschein · Qualitätsbewusstsein · Bereitschaft zur 2-Schichtarbeit · Gute Deutschkenntnisse; mindestens B1 · Führerschein bzw. flexible Mobilität Wir bieten Ihnen: • Ein faires und sicheres Einkommen, übertarifliche Zulage und Branchenzuschläge • Wir sind Mitglied im Arbeitgeberverband iGZ und wenden dessen Tarifvertrag an. • Wir gewähren Nachtschicht-, Sonn- und Feiertagszuschläge, Weihnachts- und Urlaubsgeld lt. Tarifvertrag. • Wir bieten Ihnen beste Kontakte zu renommierten, regionalen und überregionalen Unternehmen. • Gute Chancen zur Übernahme beim Kundenbetrieb. Sie interessieren sich für diese Stelle? Dann senden Sie Ihre Bewerbungsunterlagen am besten gleich an HR Management Personaldienstleistungen GmbH & Co.KG Herr Patrick Ullrich Langmatt 19 77770 Durbach",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 9.0,
-   "de": "нужен",
-   "de_txt": "Verantwortung für die Ordnung und Sauberkeit im Arbeitsbereich Anforderungen: · Körperliche Belastbarkeit · Berufserfahrung in einer vergleichbaren Position · K",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 35,
-      "changes": 1,
-      "min_wait": 6,
-      "walk_end": 6,
-      "end_stop": "Oppenau Oberes Stadttor",
-      "dep": "16:12",
-      "arr": "16:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "16:12",
-        "arr": "16:19",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Oppenau",
-        "dep": "16:19",
-        "arr": "16:32",
-        "wait": null,
-        "min": 13
-       },
-       {
-        "walk": false,
-        "mode": "Nationalparklinie",
-        "line": "425",
-        "from": "Oppenau",
-        "to": "Oppenau Oberes Stadttor",
-        "dep": "16:38",
-        "arr": "16:41",
-        "wait": 6,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Oppenau Oberes Stadttor",
-        "to": "работа",
-        "dep": "16:41",
-        "arr": "16:47",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 38
-     },
-     {
-      "kind": "велосипед",
-      "min": 47,
-      "changes": 0,
-      "km": 11.3,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 47
-       }
-      ],
-      "risky": false,
-      "score": 74
-     }
-    ],
-    "best": "транспорт",
-    "min": 35,
-    "changes": 1
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_10000-1203034854-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d)",
@@ -201727,7 +202126,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-innen-m-w-d-im-2-schichtsystem/3533597420-247-8047"
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-innen-m-w-d-im-2-schichtsystem/3533597420-247-8047",
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-innen-m-w-d-im-2-schichtsystem/3569251050-247-8047"
    ],
    "person": "Марина"
   },
@@ -201851,132 +202251,6 @@
     ],
     "best": "транспорт",
     "min": 72,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_14527-k61529.1733-S",
-   "src": "Jobbörse",
-   "title": "Lagermitarbeiter (m/w/d)",
-   "firma": "acrobat Personaldienstleistungen GmbH",
-   "ort": "Sasbach bei Achern",
-   "street": "",
-   "lat": 48.6305114,
-   "lon": 8.1427923,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1733-S",
-   "posted": "2026-10-04",
-   "desc": "## Wir bringen zusammen, was zusammen gehört! Die acrobat GmbH bringt seit über 28 Jahren Mitarbeiter und Unternehmen erfolgreich zusammen. Mit uns gemeinsam finden Sie den perfekten Job! Einen, bei dem Sie Ihre persönlichen Fähigkeiten einsetzen können und bei dem Sie sich richtig wohl fühlen. \\# Jobs mit Aussicht # Lagermitarbeiter (m/w/d) in Sasbach # Ihre Aufgaben: - Waren für den Versand vorbereiten - Ware etikettieren - Allgemeine Lagertätigkeiten # Ihr Profil: - Sie bringen Erfahrung im Bereich Lager und Versand mit. - Sie sind bereit in 2-Schichten zu arbeiten. # Das bieten wir Ihnen: - Die Stelle ist langfristig angedacht, bei Eignung besteht die Option auf Übernahme in ein festes Arbeitsverhältnis. - Bei unserem Kunden haben Sie die Möglichkeit, Ihre Erfahrungen und Kenntnisse einzubringen und Ihr Wissen zu erweitern. - Es erwartet Sie ein freundliches Team sowie eine persönliche Betreuung bei acrobat und bei unseren Kunden. - Zusätzlich winken Ihnen mit fortschreitender Einsatzdauer sehr lukrative Branchenzuschläge. - Sie erhalten von uns kostenlose Arbeitskleidung.",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "marina",
-   "km": 11.8,
-   "de": "?",
-   "de_txt": "",
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 89,
-      "changes": 2,
-      "min_wait": 6,
-      "walk_end": 27,
-      "end_stop": "Sasbachwalden Bischenberg",
-      "dep": "14:36",
-      "arr": "16:05",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "14:36",
-        "arr": "14:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "14:47",
-        "arr": "14:56",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "15:07",
-        "arr": "15:15",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": false,
-        "mode": "Nationalparklinie",
-        "line": "400",
-        "from": "Achern",
-        "to": "Sasbachwalden Bischenberg",
-        "dep": "15:21",
-        "arr": "15:39",
-        "wait": 6,
-        "min": 18
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Sasbachwalden Bischenberg",
-        "to": "работа",
-        "dep": "15:39",
-        "arr": "16:05",
-        "min": 27
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 95
-     },
-     {
-      "kind": "велосипед",
-      "min": 78,
-      "changes": 0,
-      "km": 19.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 78
-       }
-      ],
-      "risky": false,
-      "score": 136
-     }
-    ],
-    "best": "транспорт",
-    "min": 89,
     "changes": 2
    },
    "status": "open",
