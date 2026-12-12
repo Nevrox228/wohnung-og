@@ -1,9 +1,171 @@
 {
- "generated": "2026-12-11T17:08",
+ "generated": "2026-12-12T10:58",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1342,
+ "count": 1343,
  "items": [
+  {
+   "id": "mykyta:ka_3596740457",
+   "src": "Kleinanzeigen",
+   "title": "Aushilfe Service Frühstück (m/w/d)",
+   "firma": "HOGAPAGE Media GmbH",
+   "ort": "Durbach",
+   "plz": "77770",
+   "street": "",
+   "lat": 48.4848066,
+   "lon": 8.0287206,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/aushilfe-service-fruehstueck-m-w-d-/3596740457-107-9034",
+   "posted": "2026-12-12",
+   "posted_time": "06:00",
+   "desc": "Gastgeber:in & Service-Talent Du liebst Gastfreundschaft und möchtest unseren Gästen einen perfekten Start in den Tag bereiten? Dann werde Teil unseres Teams! Unterstütze uns am Morgen beim Frühstücksservice, sorge für eine einladende Atmosphäre und verwöhne unsere Gäste mit einem freundlichen Service. Gemeinsam schaffen wir unvergessliche Genussmomente. Werktags 6.00 - 11.00 Uhr Deine Aufgaben ● Servieren von Speisen und Getränken ● Wahrung von Sauberkeit und Ordnung im Frühstücksraum ● Weitergabe von Gästereklamationen ● Wahrung unseres hygienischen Standards Das wünschen wir uns von Dir ● Idealerweise Erfahrung im Service (kein Muss) ● Selbständiges Handeln ● Bereitschaft an Abenden und Wochenenden zu arbeiten ● Einen Blick für Details und Sauberkeit ● Freude an der Arbeit im Team ● Gute Deutschkenntnisse B2, jede weitere Sprache ist von Vorteil Das kannst du von uns erwarten ● Eine abwechslungsreiche Tätigkeit in einem inspirierenden und innovativen Umfeld ● Unterstützung durch unser erfahrenes und motiviertes Team ● Vielfältige und individuelle Entwicklungsmöglichkeiten ● Einen modernen Arbeitsplatz im Herzen des Schwarzwalds ● Eine faire Vergütung und attraktive Benefits Lust Glücksritter zu sein? Dann lerne uns ganz unkompliziert kennen: Schick uns einfach Terminvorschläge für ein kurzes digitales Kennenlernen - ganz ohne Anschreiben oder Lebenslauf. Per WhatsApp: +49 157 356 189 46 Du erfüllst noch nicht alle Anforderungen? Sofern Du motiviert bist und Dich weiterentwickeln möchtest, unterstützen wir Dich gerne auf Deinem Weg.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 6.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse B2, jede weitere Sprache ist von Vorteil Das kannst du von uns erwarten",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-11T17:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 41,
+      "changes": 0,
+      "km": 9.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 41
+       }
+      ],
+      "risky": false,
+      "score": 62
+     },
+     {
+      "kind": "транспорт",
+      "min": 103,
+      "changes": 1,
+      "min_wait": 26,
+      "walk_end": 30,
+      "end_stop": "Durbach Rebstock",
+      "dep": "06:32",
+      "arr": "08:16",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7142",
+        "from": "Offenburg Bahnhof Ost",
+        "to": "Durbach Rebstock",
+        "dep": "07:25",
+        "arr": "07:46",
+        "wait": 26,
+        "min": 21
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Durbach Rebstock",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:16",
+        "min": 30
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 145,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 119,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "16:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "16:02",
+        "min": 119
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 145
+     }
+    ],
+    "best": "велосипед",
+    "min": 41,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_21421-377573-S",
    "src": "Jobbörse",
@@ -171,167 +333,6 @@
     "best": "транспорт",
     "min": 76,
     "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_15937-k55805.130068-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter (m/w/d) Kommissionierung von Autoteilen",
-   "firma": "Neo Temp GmbH",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.496721913,
-   "lon": 7.936377556,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15937-k55805.130068-S",
-   "posted": "2026-12-11",
-   "desc": "Wir suchen # Mitarbeiter (m/w/d) Kommissionierung von Autoteilen Offenburg Vollzeit Mitarbeiter (m/w/d) Kommissionierung von Autoteilen in Offenburg Für unseren Kunden am Standort Offenburg suchen wir ab sofort einen engagierten Mitarbeiter (m/w/d) für die Kommissionierung von Autoteilen. Es erwartet Sie eine abwechslungsreiche Tätigkeit in einem modernen Logistikunternehmen mit langfristiger Perspektive. # Ihr zukünftiges Aufgabengebiet: - Kommissionierung von Autoteilen nach Vorgabe - Bedienung eines Handscanners zur Erfassung und Kontrolle von Warenbewegungen - Verpackung, Etikettierung und Versandvorbereitung der Teile - Unterstützung bei allgemeinen Lager- und Versandtätigkeiten # Ihr Profil für die Stelle Mitarbeiter (m/w/d) Kommissionierung von Autoteilen: - Berufserfahrung im Lager- oder Logistikbereich von Vorteil - Erfahrung im Umgang mit dem Handscanner - Zuverlässige, gewissenhafte und teamorientierte Arbeitsweise - Körperliche Belastbarkeit und Bereitschaft zur 2 - Schichtarbeit von Montag - Freitag - (FD 6:00 - 14:00, SD 14:00 - 22:00) - Gute Deutschkenntnisse in Wort und Schrift # Unser Angebot für Sie: - Unbefristete Festanstellung im Rahmen der Arbeitnehmerüberlassung in Münster - Leistungsgerechte Vergütung ab 15,67 €/h gemäß Qualifikation und Erfahrung - Urlaubs- und Weihnachtsgeld gemäß Tarifvertrag - Persönliche Betreuung durch unser Team # Interessiert an der Position Mitarbeiter (m/w/d) Kommissionierung von Autoteilen? So geht es weiter! Sie können über den untenstehenden Button Ihre Bewerbung für die Position als Mitarbeiter (m/w/d) Kommissionierung von Autoteilen direkt an uns absenden. Alternativ senden Sie uns Ihre Bewerbungsunterlagen direkt per E-Mail oder rufen uns an: [bewerbung.osnabrueck@neo-temp.de](mailto:bewerbung.osnabrueck@neo-temp.de?subject=Meine%20Bewerbung%20) 0541 998 961 21 WhatsApp: 0151 65729325",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 11.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Склад",
-   "first_seen": "2026-12-11T11:49",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 45,
-      "changes": 1,
-      "min_wait": 8,
-      "walk_end": 5,
-      "end_stop": "Bühl Talackerweg",
-      "dep": "06:59",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Bühl Talackerweg",
-        "dep": "07:34",
-        "arr": "07:40",
-        "wait": 8,
-        "min": 6
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl Talackerweg",
-        "to": "работа",
-        "dep": "07:40",
-        "arr": "07:45",
-        "min": 5
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 48
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 66,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 40,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:27",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:27",
-        "min": 40
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 66
-     },
-     {
-      "kind": "велосипед",
-      "min": 64,
-      "changes": 0,
-      "km": 15.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 64
-       }
-      ],
-      "risky": false,
-      "score": 108
-     }
-    ],
-    "best": "транспорт",
-    "min": 45,
-    "changes": 1
    },
    "status": "open",
    "also_urls": [],
@@ -114438,7 +114439,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "not_interested",
+   "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-oberkirch-umgebung/3582730147-107-8226"
    ],
@@ -164914,7 +164915,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.jobware.de/job/mitarbeiter-m-w-d-kommissionierung-von-autoteilen-065075401"
+    "https://www.jobware.de/job/mitarbeiter-m-w-d-kommissionierung-von-autoteilen-065075401",
+    "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-m-w-d-kommissionierung-von-autoteilen/3458648307-247-9040"
    ],
    "person": "mykyta"
   },
@@ -168262,7 +168264,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "not_interested",
+   "status": "open",
    "also_urls": [],
    "person": "Марина"
   },
@@ -175868,6 +175870,169 @@
    },
    "status": "open",
    "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_15937-k55805.130068-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter (m/w/d) Kommissionierung von Autoteilen",
+   "firma": "Neo Temp GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.496721913,
+   "lon": 7.936377556,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15937-k55805.130068-S",
+   "posted": "2026-12-11",
+   "desc": "Wir suchen # Mitarbeiter (m/w/d) Kommissionierung von Autoteilen Offenburg Vollzeit Mitarbeiter (m/w/d) Kommissionierung von Autoteilen in Offenburg Für unseren Kunden am Standort Offenburg suchen wir ab sofort einen engagierten Mitarbeiter (m/w/d) für die Kommissionierung von Autoteilen. Es erwartet Sie eine abwechslungsreiche Tätigkeit in einem modernen Logistikunternehmen mit langfristiger Perspektive. # Ihr zukünftiges Aufgabengebiet: - Kommissionierung von Autoteilen nach Vorgabe - Bedienung eines Handscanners zur Erfassung und Kontrolle von Warenbewegungen - Verpackung, Etikettierung und Versandvorbereitung der Teile - Unterstützung bei allgemeinen Lager- und Versandtätigkeiten # Ihr Profil für die Stelle Mitarbeiter (m/w/d) Kommissionierung von Autoteilen: - Berufserfahrung im Lager- oder Logistikbereich von Vorteil - Erfahrung im Umgang mit dem Handscanner - Zuverlässige, gewissenhafte und teamorientierte Arbeitsweise - Körperliche Belastbarkeit und Bereitschaft zur 2 - Schichtarbeit von Montag - Freitag - (FD 6:00 - 14:00, SD 14:00 - 22:00) - Gute Deutschkenntnisse in Wort und Schrift # Unser Angebot für Sie: - Unbefristete Festanstellung im Rahmen der Arbeitnehmerüberlassung in Münster - Leistungsgerechte Vergütung ab 15,67 €/h gemäß Qualifikation und Erfahrung - Urlaubs- und Weihnachtsgeld gemäß Tarifvertrag - Persönliche Betreuung durch unser Team # Interessiert an der Position Mitarbeiter (m/w/d) Kommissionierung von Autoteilen? So geht es weiter! Sie können über den untenstehenden Button Ihre Bewerbung für die Position als Mitarbeiter (m/w/d) Kommissionierung von Autoteilen direkt an uns absenden. Alternativ senden Sie uns Ihre Bewerbungsunterlagen direkt per E-Mail oder rufen uns an: [bewerbung.osnabrueck@neo-temp.de](mailto:bewerbung.osnabrueck@neo-temp.de?subject=Meine%20Bewerbung%20) 0541 998 961 21 WhatsApp: 0151 65729325",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 11.4,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-11-11T20:26",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 45,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 5,
+      "end_stop": "Bühl Talackerweg",
+      "dep": "06:59",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Bühl Talackerweg",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": 8,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl Talackerweg",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:45",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 48
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 66,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 40,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:27",
+        "min": 40
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 66
+     },
+     {
+      "kind": "велосипед",
+      "min": 64,
+      "changes": 0,
+      "km": 15.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 64
+       }
+      ],
+      "risky": false,
+      "score": 108
+     }
+    ],
+    "best": "транспорт",
+    "min": 45,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-m-w-d-kommissionierung-von-autoteilen/3458648307-247-9040"
+   ],
    "person": "Марина"
   },
   {
