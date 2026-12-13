@@ -1,9 +1,667 @@
 {
- "generated": "2026-12-13T00:54",
+ "generated": "2026-12-13T13:22",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1346,
+ "count": 1351,
  "items": [
+  {
+   "id": "marina:ba_15518-M6N63PLELFID8ZM4-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d/x) Vollzeit Hansgrohe",
+   "firma": "iperdi GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.459910044,
+   "lon": 7.925488618,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M6N63PLELFID8ZM4-S",
+   "posted": "2026-12-13",
+   "desc": "Produktionsmitarbeiter (m/w/d/x) in Vollzeit für unseren Kunden Hansgrohe gesucht! Standort: Offenburg Anstellungsart(en): Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Aufgaben: - Vormontieren, Montieren und Verpacken - Durchführen von Prüfungen Das bringen Sie mit: - Berufserfahrung in der Produktion ist wünschenswert - Quereinsteiger (m/w/d/x) ebenfalls herzlich willkommen - Bereitschaft zur Arbeit in 2-Schicht - Qualitätsbewusstsein und Motivation Unser Angebot: - Unbefristeter Arbeitsvertrag in Vollzeit - Sehr gute und übertarifliche Bezahlung - Kostenfreie und hochwertige Arbeitskleidung - Prämienzahlungen und Zuschläge - Urlaubs- und Weihnachtsgeld - Sehr gute Übernahmemöglichkeiten - Mitarbeiter Rabatte durch Corporate Benefits - Wohnortnahe Arbeitsplätze - Monatliche Abschlags-/Vorschusszahlungen - Persönliche Betreuung und Unterstützung - JobRad Bikeleasing möglich - Mitarbeiter werben Mitarbeiter Bonuszahlungen Kontaktdaten für Stellenanzeige: Fabian Haimerl Telefon 0781 12552280 Mobil 0151 26219802 jobs-OG@iperdi.de",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 14.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-13T12:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 10,
+      "end_stop": "Offenburg Messe Offenburg",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Messe Offenburg",
+        "dep": "05:55",
+        "arr": "06:02",
+        "wait": 7,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Messe Offenburg",
+        "to": "работа",
+        "dep": "06:02",
+        "arr": "06:11",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 63,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:36",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 63
+     },
+     {
+      "kind": "велосипед",
+      "min": 82,
+      "changes": 0,
+      "km": 20.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 82
+       }
+      ],
+      "risky": false,
+      "score": 144
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3597715595",
+   "src": "Kleinanzeigen",
+   "title": "Serviceaushilfe mit Erfahrung - Minijob",
+   "firma": "частное",
+   "ort": "Berghaupten",
+   "plz": "77791",
+   "street": "",
+   "lat": 48.402675,
+   "lon": 7.9763229,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/serviceaushilfe-mit-erfahrung-minijob/3597715595-107-9028",
+   "posted": "2026-12-13",
+   "posted_time": "08:18",
+   "desc": "Zur Verstärkung unseres Serviceteams suchen wir ab Mitte Februar 2027 oder nach Vereinbarung eine: Serviceaushilfe (m/w) auf Minijob-Basis (ca. 1-2 Einsätze pro Woche abends und Wochenende) Ausbildung im Bereich Hotel/Restaurant oder bereits Vorerfahrung im Hotel/Restaurant notwendig. Wir freuen uns auf Ihre Bewerbung. Familie Faißt und Team",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 16.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Woche abends und Wochenende) Ausbildung im Bereich Hotel/Restaurant oder bereits Vorerfahrung im Hotel",
+   "prof": true,
+   "agency": false,
+   "kind": "Отель",
+   "first_seen": "2026-12-13T12:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 90,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Berghaupten Obertal",
+      "dep": "06:32",
+      "arr": "08:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Berghaupten Obertal",
+        "dep": "07:10",
+        "arr": "07:56",
+        "wait": 11,
+        "min": 46
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Berghaupten Obertal",
+        "to": "работа",
+        "dep": "07:56",
+        "arr": "08:02",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 93
+     },
+     {
+      "kind": "велосипед",
+      "min": 96,
+      "changes": 0,
+      "km": 23.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 96
+       }
+      ],
+      "risky": false,
+      "score": 172
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 176,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 150,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "16:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "16:33",
+        "min": 150
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 176
+     }
+    ],
+    "best": "транспорт",
+    "min": 90,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3570064333",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d)*",
+   "firma": "Heyrecruit",
+   "ort": "Meißenheim",
+   "plz": "77974",
+   "street": "",
+   "lat": 48.4041504,
+   "lon": 7.7905411,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-/3570064333-111-8043",
+   "posted": "2026-12-13",
+   "posted_time": "12:08",
+   "desc": "HeiBa GmbH HeiBa GmbH Personalvermittlung - Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Meißenheim als Produktionsmitarbeiter (m/w/d)*: Ihre Aufgaben ● Bedienen von Maschinen ● Qualitätskontrolle ● Fachgerechtes Verpacken der Produkte ● Vorbereiten und Bereitstellen von Materialien ● Einhalten von Sicherheits- und Hygienestandards Das bringen Sie mit ● Erste Erfahrung in der Produktion ist von Vorteil ● Idealerweise Erfahrung im Bereich Hauswirtschaft, Reinigung oder Lagerlogistik ● Qualitätsbewusstsein ● Technisches Verständnis ● Teamfähigkeit und Zuverlässigkeit Ihr Plus bei uns ● Unkomplizierter und schneller Bewerbungsprozess ● Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen ● Fester Ansprechpartner und persönliche Betreuung ● Zugang zu einem großen und starken Unternehmensnetzwerk ● Vermittlung in einen zukunftssicheren Arbeitsplatz ● Geregelte und planbare Arbeitszeiten Kontakt Sie können nur gewinnen: ein kurzer Anruf genügt und wir besprechen dann alles Weitere. Bewerben Sie sich auch gerne per E-Mail. Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht!",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 25.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-13T12:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 102,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 14,
+      "end_stop": "Meißenheim Nord",
+      "dep": "06:32",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Meißenheim Nord",
+        "dep": "07:32",
+        "arr": "08:01",
+        "wait": 16,
+        "min": 29
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Meißenheim Nord",
+        "to": "работа",
+        "dep": "08:01",
+        "arr": "08:15",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 108
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 274,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 248,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:07",
+        "min": 248
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 274
+     },
+     {
+      "kind": "велосипед",
+      "min": 162,
+      "changes": 0,
+      "km": 39.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 162
+       }
+      ],
+      "risky": false,
+      "score": 304
+     }
+    ],
+    "best": "транспорт",
+    "min": 102,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3597715595",
+   "src": "Kleinanzeigen",
+   "title": "Serviceaushilfe mit Erfahrung - Minijob",
+   "firma": "частное",
+   "ort": "Berghaupten",
+   "plz": "77791",
+   "street": "",
+   "lat": 48.402675,
+   "lon": 7.9763229,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/serviceaushilfe-mit-erfahrung-minijob/3597715595-107-9028",
+   "posted": "2026-12-13",
+   "posted_time": "08:18",
+   "desc": "Zur Verstärkung unseres Serviceteams suchen wir ab Mitte Februar 2027 oder nach Vereinbarung eine: Serviceaushilfe (m/w) auf Minijob-Basis (ca. 1-2 Einsätze pro Woche abends und Wochenende) Ausbildung im Bereich Hotel/Restaurant oder bereits Vorerfahrung im Hotel/Restaurant notwendig. Wir freuen uns auf Ihre Bewerbung. Familie Faißt und Team",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 16.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Woche abends und Wochenende) Ausbildung im Bereich Hotel/Restaurant oder bereits Vorerfahrung im Hotel",
+   "prof": true,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-13T12:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 90,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Berghaupten Obertal",
+      "dep": "06:32",
+      "arr": "08:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Berghaupten Obertal",
+        "dep": "07:10",
+        "arr": "07:56",
+        "wait": 11,
+        "min": 46
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Berghaupten Obertal",
+        "to": "работа",
+        "dep": "07:56",
+        "arr": "08:02",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 93
+     },
+     {
+      "kind": "велосипед",
+      "min": 96,
+      "changes": 0,
+      "km": 23.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 96
+       }
+      ],
+      "risky": false,
+      "score": 172
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 176,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 150,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "16:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "16:33",
+        "min": 150
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 176
+     }
+    ],
+    "best": "транспорт",
+    "min": 90,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3597580414",
    "src": "Kleinanzeigen",
@@ -106406,7 +107064,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3581978072-114-9038",
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3585367239-114-9038",
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3589900586-114-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3593442853-114-9038"
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3593442853-114-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3542230919-114-9038"
    ],
    "person": "mykyta"
   },
@@ -130067,7 +130726,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-PLYNL67K7B8RT9VE-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -130358,6 +131019,9 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-X0QGTSUR47OLAXL7-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-DQL7X9RRI95EQLV8-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-1W900R9RZSBGIU5L-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-YBD5XSBZGHPBVM90-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-7GM98RTOTGKHTBHJ-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H0D974NG1Y6B1KEX-S",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-x-vollzeit-065079237",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-x-vollzeit-064865800",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-x-vollzeit-065080884",
@@ -131471,7 +132135,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-VLVHLOSZPCW1YSYU-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -131784,6 +132450,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-5ZL395N22NW6FNR8-S",
     "https://www.jobware.de/job/produktionshelfer-m-w-d-x-vollzeit-hansgrohe-065078681"
    ],
    "person": "mykyta"
@@ -136641,6 +137308,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-V0U8JV2XWH52MC4P-S",
     "https://www.jobware.de/job/kommissionierer-m-w-d-x-065088380",
     "https://www.kleinanzeigen.de/s-anzeige/kommissionierer-m-w-d-x-/3364414733-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/kommissionierer-m-w-d-/3364431378-247-9035"
@@ -138184,6 +138852,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-916JL8UJHENEDBMS-S",
     "https://www.jobware.de/job/helfer-lager-m-w-d-x-065086776",
     "https://www.kleinanzeigen.de/s-anzeige/lager-helfer-m-w-d-x-/3437595615-247-9040",
     "https://www.kleinanzeigen.de/s-anzeige/lager-helfer-m-w-d-x-/3437590890-247-8088",
@@ -141376,6 +142045,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-FB3GU31KR8RWATRI-S",
     "https://www.jobware.de/job/montagehelfer-m-w-d-x-065087736"
    ],
    "person": "mykyta"
@@ -141768,6 +142438,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H7TULRCH8ZM8R071-S",
     "https://www.jobware.de/job/montagehelfer-m-w-d-x-bei-hansgrohe-065086129"
    ],
    "person": "mykyta"
@@ -143472,7 +144143,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-SLJS2UY4WBYJYFQL-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -143634,7 +144307,9 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-K2XV0J4O3W3RWGBN-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-K2XV0J4O3W3RWGBN-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-0J6F3KMHQN38MLAR-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-T42QN4BQFJ01TMUK-S"
    ],
    "person": "mykyta"
   },
@@ -144586,6 +145261,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-BYFYN1RI48A2OB6E-S",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-x-vollzeit-065090915"
    ],
    "person": "mykyta"
@@ -145070,7 +145746,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-PO7QSNZINQIUI5XL-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -145442,7 +146120,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-RYAFK7W83LX04JTT-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -146481,7 +147161,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H0SUFKYZJSKSEMYM-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -146757,7 +147439,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M6N63PLELFID8ZM4-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -146920,7 +147604,10 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-ZP9CSWN65PK99Q27-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M8H6X5JRHQO4Z99P-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M8H6X5JRHQO4Z99P-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-XEBZG8UKCS6TS1SO-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-QWYBYRYLLQ0BB4V8-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-3BYY0B6HGZLHU9VS-S"
    ],
    "person": "mykyta"
   },
@@ -147276,7 +147963,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-VTMTNNASGE5KACMR-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -149514,7 +150203,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-YOLZI4OW2QJLD2AV-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -149664,7 +150355,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-CRIFZOOWERAQNUOR-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -149827,6 +150520,7 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-7F3W4NXZ63Z7U24K-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-2P9618T27ZAFY7U9-S",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3437586812-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3437605336-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364344416-111-8088",
@@ -150594,6 +151288,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-TIJO58FK38VPRF8O-S",
     "https://www.jobware.de/job/quereinsteiger-m-w-d-x-lager-065087212"
    ],
    "person": "mykyta"
@@ -170872,6 +171567,179 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3570064333",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter (m/w/d)*",
+   "firma": "Heyrecruit",
+   "ort": "Meißenheim",
+   "plz": "77974",
+   "street": "",
+   "lat": 48.4041504,
+   "lon": 7.7905411,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-m-w-d-/3570064333-111-8043",
+   "posted": "2026-11-13",
+   "posted_time": "12:57",
+   "desc": "HeiBa GmbH HeiBa GmbH Personalvermittlung - Wo Leistung auf Persönlichkeit trifft Starten Sie jetzt Ihre berufliche Zukunft in Meißenheim als Produktionsmitarbeiter (m/w/d)*: Ihre Aufgaben ● Bedienen von Maschinen ● Qualitätskontrolle ● Fachgerechtes Verpacken der Produkte ● Vorbereiten und Bereitstellen von Materialien ● Einhalten von Sicherheits- und Hygienestandards Das bringen Sie mit ● Erste Erfahrung in der Produktion ist von Vorteil ● Idealerweise Erfahrung im Bereich Hauswirtschaft, Reinigung oder Lagerlogistik ● Qualitätsbewusstsein ● Technisches Verständnis ● Teamfähigkeit und Zuverlässigkeit Ihr Plus bei uns ● Unkomplizierter und schneller Bewerbungsprozess ● Attraktive, marktgerechte Vergütung sowie zusätzliche Sozialleistungen ● Fester Ansprechpartner und persönliche Betreuung ● Zugang zu einem großen und starken Unternehmensnetzwerk ● Vermittlung in einen zukunftssicheren Arbeitsplatz ● Geregelte und planbare Arbeitszeiten Kontakt Sie können nur gewinnen: ein kurzer Anruf genügt und wir besprechen dann alles Weitere. Bewerben Sie sich auch gerne per E-Mail. Ihr HeiBa Team Mit der Kontaktaufnahme bzw. Zusendung einer Bewerbung erklären Sie sich mit der Speicherung und Weiterverarbeitung Ihrer persönlichen Daten einverstanden. * Charakter und Fähigkeiten sind entscheidend, nicht das Geschlecht!",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 25.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-13T13:14",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 102,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 14,
+      "end_stop": "Meißenheim Nord",
+      "dep": "06:32",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "106",
+        "from": "Lahr (Schwarzw)",
+        "to": "Meißenheim Nord",
+        "dep": "07:32",
+        "arr": "08:01",
+        "wait": 16,
+        "min": 29
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Meißenheim Nord",
+        "to": "работа",
+        "dep": "08:01",
+        "arr": "08:15",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 108
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 274,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 248,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:07",
+        "min": 248
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 274
+     },
+     {
+      "kind": "велосипед",
+      "min": 162,
+      "changes": 0,
+      "km": 39.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 162
+       }
+      ],
+      "risky": false,
+      "score": 304
+     }
+    ],
+    "best": "транспорт",
+    "min": 102,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "marina:ka_3570093438",
    "src": "Kleinanzeigen",
    "title": "Lagerist - Lagermitarbeiter - Kommissionierer (m/w/d)",
@@ -173087,6 +173955,168 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3540458519",
+   "src": "Kleinanzeigen",
+   "title": "Montagemitarbeiter (m/w/d) | Sasbach | Vollzeit | Adecco | Job | Montagehelfer",
+   "firma": "Adecco Deutschland",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/montagemitarbeiter-m-w-d-sasbach-vollzeit-adecco-job-montagehelfer/3540458519-109-8670",
+   "posted": "2026-11-13",
+   "posted_time": "08:08",
+   "desc": "Unser Kunde ist ein international tätiges Industrieunternehmen und Teil eines weltweit führenden Technologiekonzerns. Am Standort Sasbach werden hochwertige Lösungen für die elektrische Energieverteilung hergestellt, die in unterschiedlichsten Bereichen zum Einsatz kommen. Dabei stehen Qualität, Präzision und effiziente Produktionsabläufe im Mittelpunkt. Zur Verstärkung des Produktionsteams suchen wir motivierte Mitarbeiter (m/w/d), die bei der Montage von Bauteilen und Komponenten unterstützen möchten. **Deine Vorteile** * Einen unkomplizierten Einstieg in die industrielle Produktion - auch ohne Vorerfahrung * Eine abwechslungsreiche Tätigkeit in einem modernen Produktionsumfeld * Die Möglichkeit, praktische Fähigkeiten zu entwickeln und neue Erfahrungen zu sammeln * Einstiegslohn ab 18,00 € pro Stunde * Flexible Überstundenregelung: Entscheide selbst, ob du deine Überstunden in Freizeit umwandeln oder diese auszahlen lassen möchtest * Persönliche Betreuungdurch ein erfahrenes Team in unserer Niederlassung, das Dir jederzeit mit Rat und Tat zur Seite steht **Deine Aufgaben** * Vorbereiten der Montagearbeiten und Bereitstellen der benötigten Materialien * Einfüllen bereitgestellter Teile und Komponenten in die vorgesehenen Magazine gemäß Arbeitsplan * Prüfen der Teile und Komponenten auf Richtigkeit und Vollständigkeit, insbesondere hinsichtlich Typ, Teilenummer und Stückzahl * Melden fehlender Teile und Komponenten * Montieren von Bauteilen und vormontierten Komponenten nach klaren Arbeitsanweisungen * Anwenden einfacher Werkzeuge und Verbindungstechniken, beispielsweise Schrauben, Nieten, Stecken, Kleben oder Löten * Durchführen von Sichtprüfungen auf Vollständigkeit sowie einfacher Funktionsprüfungen * Lesen und Umsetzen von Produktionsaufträgen und Stücklisten * Sicherstellen einer sorgfältigen und qualitätsbewussten Arbeitsweise **Dein Profil** * Keine Berufserfahrung erforderlich - auch Quereinsteiger sind herzlich willkommen * Bereitschaft, sich in neue Tätigkeiten und Arbeitsabläufe einzuarbeiten * Sorgfältige und zuverlässige Arbeitsweise * Handwerkliches Geschick und Interesse an praktischen Tätigkeiten sind von Vorteil * Fähigkeit, Arbeitsanweisungen und einfache Produktionsunterlagen zu verstehen * Teamfähigkeit und Verantwortungsbewusstsein * Bereitschaft zur Arbeit im 2-Schichtsystem **Interessiert?** Du arbeitest gerne mit den Händen, bist zuverlässig und möchtest beruflich neu durchstarten? Dann bist Du bei uns genau richtig! Bewirb Dich jetzt und starte Deine berufliche Zukunft bei unserem Kunden in Sasbach. Wir freuen uns darauf, Dich kennenzulernen! **Kontakt** Luisa Hoppe Tel.: +49 721 91321 40",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-13T08:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "marina:ba_10001-1004008287-S",
    "src": "Jobbörse",
    "title": "Küchenchef (m/w/d) auf Schloss Staufenberg",
@@ -173705,7 +174735,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-PLYNL67K7B8RT9VE-S"
+   ],
    "person": "Марина"
   },
   {
@@ -173833,6 +174865,9 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-X0QGTSUR47OLAXL7-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-DQL7X9RRI95EQLV8-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-1W900R9RZSBGIU5L-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-YBD5XSBZGHPBVM90-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-7GM98RTOTGKHTBHJ-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H0D974NG1Y6B1KEX-S",
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-produktionshelfer-in-vollzeit-m-w-d-x-/3364465732-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-produktionshelfer-in-vollzeit-m-w-d-x-/3364492781-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-produktionshelfer-in-vollzeit-m-w-d-x-/3364368263-111-9035"
@@ -173986,7 +175021,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-VLVHLOSZPCW1YSYU-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174136,7 +175173,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-5ZL395N22NW6FNR8-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174286,7 +175325,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-SLJS2UY4WBYJYFQL-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174448,7 +175489,9 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-K2XV0J4O3W3RWGBN-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-K2XV0J4O3W3RWGBN-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-0J6F3KMHQN38MLAR-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-T42QN4BQFJ01TMUK-S"
    ],
    "person": "Марина"
   },
@@ -174573,7 +175616,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-BYFYN1RI48A2OB6E-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174734,7 +175779,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-PO7QSNZINQIUI5XL-S"
+   ],
    "person": "Марина"
   },
   {
@@ -174858,7 +175905,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-RYAFK7W83LX04JTT-S"
+   ],
    "person": "Марина"
   },
   {
@@ -175008,168 +176057,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_15518-82OTBTDE708Z7IVN-S",
-   "src": "Jobbörse",
-   "title": "Produktionsmitarbeiter (m/w/d/x) Vollzeit Hansgrohe",
-   "firma": "iperdi GmbH",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.461288252,
-   "lon": 7.924757749,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-82OTBTDE708Z7IVN-S",
-   "posted": "2026-11-12",
-   "desc": "Produktionsmitarbeiter (m/w/d/x) in Vollzeit für unseren Kunden Hansgrohe gesucht! Standort: Offenburg Anstellungsart(en): Vollzeit Arbeitszeit: 35 - 40 Stunden pro Woche Aufgaben: - Vormontieren, Montieren und Verpacken - Durchführen von Prüfungen Das bringen Sie mit: - Berufserfahrung in der Produktion ist wünschenswert - Quereinsteiger (m/w/d/x) ebenfalls herzlich willkommen - Bereitschaft zur Arbeit in 2-Schicht - Qualitätsbewusstsein und Motivation Unser Angebot: - Unbefristeter Arbeitsvertrag in Vollzeit - Sehr gute und übertarifliche Bezahlung - Kostenfreie und hochwertige Arbeitskleidung - Prämienzahlungen und Zuschläge - Urlaubs- und Weihnachtsgeld - Sehr gute Übernahmemöglichkeiten - Mitarbeiter Rabatte durch Corporate Benefits - Wohnortnahe Arbeitsplätze - Monatliche Abschlags-/Vorschusszahlungen - Persönliche Betreuung und Unterstützung - JobRad Bikeleasing möglich - Mitarbeiter werben Mitarbeiter Bonuszahlungen Kontaktdaten für Stellenanzeige: Fabian Haimerl Telefon 0781 12552280 Mobil 0151 26219802 jobs-OG@iperdi.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 13.9,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-12T14:38",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-FB3GU31KR8RWATRI-S"
+   ],
    "person": "Марина"
   },
   {
@@ -175332,7 +176222,10 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-ZP9CSWN65PK99Q27-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M8H6X5JRHQO4Z99P-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-M8H6X5JRHQO4Z99P-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-XEBZG8UKCS6TS1SO-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-QWYBYRYLLQ0BB4V8-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-3BYY0B6HGZLHU9VS-S"
    ],
    "person": "Марина"
   },
@@ -175494,7 +176387,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H7TULRCH8ZM8R071-S"
+   ],
    "person": "Марина"
   },
   {
@@ -175666,7 +176561,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-VTMTNNASGE5KACMR-S"
+   ],
    "person": "Марина"
   },
   {
@@ -175782,6 +176679,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-V0U8JV2XWH52MC4P-S",
     "https://www.kleinanzeigen.de/s-anzeige/kommissionierer-m-w-d-x-/3364414733-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/kommissionierer-m-w-d-/3364431378-247-9035"
    ],
@@ -175909,6 +176807,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-916JL8UJHENEDBMS-S",
     "https://www.kleinanzeigen.de/s-anzeige/lager-helfer-m-w-d-x-/3437590890-247-8088",
     "https://www.kleinanzeigen.de/s-anzeige/lager-helfer-m-w-d-x-/3437597579-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/lager-helfer-m-w-d-x-/3437595615-247-9040"
@@ -176062,7 +176961,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-YOLZI4OW2QJLD2AV-S"
+   ],
    "person": "Марина"
   },
   {
@@ -176212,7 +177113,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-CRIFZOOWERAQNUOR-S"
+   ],
    "person": "Марина"
   },
   {
@@ -176375,6 +177278,7 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-7F3W4NXZ63Z7U24K-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-2P9618T27ZAFY7U9-S",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364344416-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364348458-111-8671",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364313279-111-9035",
@@ -176542,7 +177446,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-TIJO58FK38VPRF8O-S"
+   ],
    "person": "Марина"
   },
   {
@@ -176865,7 +177771,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-H0SUFKYZJSKSEMYM-S"
+   ],
    "person": "Марина"
   },
   {
@@ -187630,169 +188538,6 @@
    "ru": "",
    "status": "open",
    "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_10001-1003889769-S",
-   "src": "Jobbörse",
-   "title": "Reinigungskräfte (Minijob) Offenburg",
-   "firma": "GSG Oliver Vieser Gebäudemanagement GbR",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.461288252,
-   "lon": 7.924757749,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003889769-S",
-   "posted": "2026-10-21",
-   "desc": "Kurzfristig mehrere Reinigungskräfte als geringfügig Beschäftigte (Minijob) in Offenburg gesucht. Die Arbeitszeiten sind täglich von Montag bis Freitag ab 17.30 Uhr. Erste Erfahrungen in der Gebäudereinigung und Wohnort in Objektnähe sind von Vorteil. Wir freuen uns auf Ihre Bewerbung.",
-   "zeit": " / Teilzeit / Minijob",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 13.9,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/reinigungskraefte-minijob-offenburg-064747387"
-   ],
    "person": "Марина"
   },
   {
@@ -209340,6 +210085,109 @@
     "best": "транспорт",
     "min": 46,
     "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:jw_064747387",
+   "src": "Jobware",
+   "title": "Reinigungskräfte (Minijob) Offenburg",
+   "firma": "GSG Oliver Vieser Gebäudemanagement GbR",
+   "street": "",
+   "lat": 48.4695984,
+   "lon": 7.9429235,
+   "ort": "Offenburg",
+   "url": "https://www.jobware.de/job/reinigungskraefte-minijob-offenburg-064747387",
+   "posted": "2026-10-22",
+   "desc": "",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.3,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 36,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 10,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:09",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:09",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 36
+     },
+     {
+      "kind": "велосипед",
+      "min": 74,
+      "changes": 0,
+      "km": 18.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 74
+       }
+      ],
+      "risky": false,
+      "score": 128
+     }
+    ],
+    "best": "транспорт",
+    "min": 36,
+    "changes": 0
    },
    "status": "open",
    "also_urls": [],
