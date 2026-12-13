@@ -1,9 +1,495 @@
 {
- "generated": "2026-12-13T15:52",
+ "generated": "2026-12-13T22:01",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1350,
+ "count": 1354,
  "items": [
+  {
+   "id": "marina:ka_3598621193",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Willstätt",
+   "firma": "Talentspring Academy",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-willstaett/3598621193-247-9037",
+   "posted": "2026-12-13",
+   "posted_time": "18:53",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Willstätt und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-13T16:23",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3598621193",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Willstätt",
+   "firma": "Talentspring Academy",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-willstaett/3598621193-247-9037",
+   "posted": "2026-12-13",
+   "posted_time": "18:53",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Willstätt und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 13.8,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-13T16:23",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3540458437",
+   "src": "Kleinanzeigen",
+   "title": "Maschinenbediener (m/w/d) | Sasbach | Vollzeit | Adecco | Job | Produktionshelfer",
+   "firma": "Adecco Deutschland",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/maschinenbediener-m-w-d-sasbach-vollzeit-adecco-job-produktionshelfer/3540458437-111-8670",
+   "posted": "2026-12-13",
+   "posted_time": "17:07",
+   "desc": "Unser Kunde ist ein international tätiges Industrieunternehmen und Teil eines weltweit führenden Technologiekonzerns. Am Standort Sasbach werden hochwertige Lösungen für die elektrische Energieverteilung hergestellt, die in unterschiedlichsten Bereichen zum Einsatz kommen. Moderne Fertigungstechnologien, hohe Qualitätsstandards und effiziente Produktionsprozesse bilden die Grundlage des Unternehmenserfolgs. Zur Verstärkung des Produktionsteams suchen wir motivierte und zuverlässige Mitarbeiter (m/w/d) für die Bedienung und Überwachung von Maschinen und Anlagen in der Metallbearbeitung. **Deine Vorteile** * Eine abwechslungsreiche Tätigkeit in einem modernen industriellen Produktionsumfeld * Einen Einsatz bei einem international tätigen Technologiekonzern * Die Möglichkeit, Ihre technischen Fähigkeiten einzubringen und weiterzuentwickeln * Einstiegslohn ab 20,00 € pro Stunde zzgl. Erhöhung * Flexible Überstundenregelung: Entscheide selbst, ob du deine Überstunden in Freizeit umwandeln oder diese auszahlen lassen möchtest * Persönliche Betreuungdurch ein erfahrenes Team in unserer Niederlassung, das Dir jederzeit mit Rat und Tat zur Seite steht **Deine Aufgaben** * Bedienen und Überwachen von Maschinen und Anlagen in der Metallbearbeitung * Einrichten und Umrüsten von Produktionsanlagen entsprechend den Fertigungsvorgaben * Durchführen von Qualitätskontrollen sowie Dokumentieren der Prüfergebnisse * Erkennen und Beheben kleinerer Maschinenstörungen * Unterstützen bei Wartungs- und Instandhaltungsarbeiten * Sicherstellen eines reibungslosen und effizienten Produktionsablaufs * Einhalten der geltenden Sicherheitsvorschriften, Qualitätsstandards und Arbeitsanweisungen **Das bringst du mit** * Eine abgeschlossene Ausbildung im technischen oder metallverarbeitenden Bereich ist von Vorteil * Erste Berufserfahrung als Maschinen- und Anlagenführer (m/w/d) oder in der industriellen Produktion ist wünschenswert * Technisches Verständnis und handwerkliches Geschick * Bereitschaft zur Arbeit im 3-Schicht-System * Zuverlässige, sorgfältige und verantwortungsbewusste Arbeitsweise * Teamfähigkeit und Motivation * Gute Deutschkenntnisse in Wort und Schrift **Interessiert?** Du hast technisches Verständnis, arbeitest gerne mit Maschinen und legst Wert auf Qualität und Präzision? Dann freuen wir uns auf Deine Bewerbung! Starte jetzt Deine berufliche Zukunft bei unserem Kunden in Sasbach und werde Teil eines engagierten Produktionsteams. **Kontakt** Luisa Hoppe Tel.: +49 721 91321 40",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 12.0,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Erste Berufserfahrung als Maschinen- und Anlagenführer (m/w/d) oder in der industriel",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-13T16:23",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_15518-PLYNL67K7B8RT9VE-S",
    "src": "Jobbörse",
@@ -173720,6 +174206,168 @@
     "best": "транспорт",
     "min": 142,
     "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3540458437",
+   "src": "Kleinanzeigen",
+   "title": "Maschinenbediener (m/w/d) | Sasbach | Vollzeit | Adecco | Job | Produktionshelfer",
+   "firma": "Adecco Deutschland",
+   "ort": "Sasbach",
+   "plz": "77880",
+   "street": "",
+   "lat": 48.6390536,
+   "lon": 8.0996858,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/maschinenbediener-m-w-d-sasbach-vollzeit-adecco-job-produktionshelfer/3540458437-111-8670",
+   "posted": "2026-11-13",
+   "posted_time": "17:07",
+   "desc": "Unser Kunde ist ein international tätiges Industrieunternehmen und Teil eines weltweit führenden Technologiekonzerns. Am Standort Sasbach werden hochwertige Lösungen für die elektrische Energieverteilung hergestellt, die in unterschiedlichsten Bereichen zum Einsatz kommen. Moderne Fertigungstechnologien, hohe Qualitätsstandards und effiziente Produktionsprozesse bilden die Grundlage des Unternehmenserfolgs. Zur Verstärkung des Produktionsteams suchen wir motivierte und zuverlässige Mitarbeiter (m/w/d) für die Bedienung und Überwachung von Maschinen und Anlagen in der Metallbearbeitung. **Deine Vorteile** * Eine abwechslungsreiche Tätigkeit in einem modernen industriellen Produktionsumfeld * Einen Einsatz bei einem international tätigen Technologiekonzern * Die Möglichkeit, Ihre technischen Fähigkeiten einzubringen und weiterzuentwickeln * Einstiegslohn ab 20,00 € pro Stunde zzgl. Erhöhung * Flexible Überstundenregelung: Entscheide selbst, ob du deine Überstunden in Freizeit umwandeln oder diese auszahlen lassen möchtest * Persönliche Betreuungdurch ein erfahrenes Team in unserer Niederlassung, das Dir jederzeit mit Rat und Tat zur Seite steht **Deine Aufgaben** * Bedienen und Überwachen von Maschinen und Anlagen in der Metallbearbeitung * Einrichten und Umrüsten von Produktionsanlagen entsprechend den Fertigungsvorgaben * Durchführen von Qualitätskontrollen sowie Dokumentieren der Prüfergebnisse * Erkennen und Beheben kleinerer Maschinenstörungen * Unterstützen bei Wartungs- und Instandhaltungsarbeiten * Sicherstellen eines reibungslosen und effizienten Produktionsablaufs * Einhalten der geltenden Sicherheitsvorschriften, Qualitätsstandards und Arbeitsanweisungen **Das bringst du mit** * Eine abgeschlossene Ausbildung im technischen oder metallverarbeitenden Bereich ist von Vorteil * Erste Berufserfahrung als Maschinen- und Anlagenführer (m/w/d) oder in der industriellen Produktion ist wünschenswert * Technisches Verständnis und handwerkliches Geschick * Bereitschaft zur Arbeit im 3-Schicht-System * Zuverlässige, sorgfältige und verantwortungsbewusste Arbeitsweise * Teamfähigkeit und Motivation * Gute Deutschkenntnisse in Wort und Schrift **Interessiert?** Du hast technisches Verständnis, arbeitest gerne mit Maschinen und legst Wert auf Qualität und Präzision? Dann freuen wir uns auf Deine Bewerbung! Starte jetzt Deine berufliche Zukunft bei unserem Kunden in Sasbach und werde Teil eines engagierten Produktionsteams. **Kontakt** Luisa Hoppe Tel.: +49 721 91321 40",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.0,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Erste Berufserfahrung als Maschinen- und Anlagenführer (m/w/d) oder in der industriel",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-13T19:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 44,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 14,
+      "end_stop": "Sasbach Heimschule Lender",
+      "dep": "07:42",
+      "arr": "08:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Sasbach Heimschule Lender",
+        "to": "работа",
+        "dep": "08:13",
+        "arr": "08:26",
+        "min": 14
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 44
+     },
+     {
+      "kind": "как в приложении",
+      "min": 47,
+      "changes": 1,
+      "min_wait": 10,
+      "walk_end": 5,
+      "end_stop": "Obersasbach Erlenb/Oberdorfstr",
+      "dep": "07:42",
+      "arr": "08:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:42",
+        "arr": "07:50",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Sasbach Heimschule Lender",
+        "dep": "07:50",
+        "arr": "08:13",
+        "wait": null,
+        "min": 23
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "423",
+        "from": "Sasbach Heimschule Lender",
+        "to": "Obersasbach Erlenb/Oberdorfstr",
+        "dep": "08:23",
+        "arr": "08:25",
+        "wait": 10,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Obersasbach Erlenb/Oberdorfstr",
+        "to": "работа",
+        "dep": "08:25",
+        "arr": "08:29",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "велосипед",
+      "min": 63,
+      "changes": 0,
+      "km": 15.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 63
+       }
+      ],
+      "risky": false,
+      "score": 106
+     }
+    ],
+    "best": "транспорт",
+    "min": 44,
+    "changes": 0
    },
    "status": "open",
    "also_urls": [],
