@@ -1,9 +1,333 @@
 {
- "generated": "2026-12-14T18:01",
+ "generated": "2026-12-14T19:21",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1352,
+ "count": 1354,
  "items": [
+  {
+   "id": "marina:ka_3599437481",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Versandmitarbeiter (m/w/d) · Offenburg",
+   "firma": "Talentspring Academy",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-versandmitarbeiter-m-w-d-offenburg/3599437481-247-9040",
+   "posted": "2026-12-14",
+   "posted_time": "18:01",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR VERSAND UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Pakete packen kann jeder? Im Versand zählt, dass die richtige Ware pünktlich und sicher rausgeht. Mit einer Qualifikation in der Lagerlogistik zeigst du, dass du das kannst, auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Offenburg und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-12-14T18:32",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3599437481",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Versandmitarbeiter (m/w/d) · Offenburg",
+   "firma": "Talentspring Academy",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-versandmitarbeiter-m-w-d-offenburg/3599437481-247-9040",
+   "posted": "2026-12-14",
+   "posted_time": "18:01",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR VERSAND UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Pakete packen kann jeder? Im Versand zählt, dass die richtige Ware pünktlich und sicher rausgeht. Mit einer Qualifikation in der Lagerlogistik zeigst du, dass du das kannst, auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Offenburg und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-14T18:32",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3570819584",
    "src": "Kleinanzeigen",
@@ -174263,6 +174587,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/15518-2P9618T27ZAFY7U9-S",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3437605336-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3437600234-111-9037",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3437586812-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364344416-111-8088",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364348458-111-8671",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-job-m-w-d-x-/3364313279-111-9035",
