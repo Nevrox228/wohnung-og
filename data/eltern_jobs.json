@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:31",
+ "generated": "2026-12-14T16:51",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1354,
@@ -97489,7 +97489,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437598270-111-8045",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437590196-111-9040",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437587614-111-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437585912-111-8671"
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437585912-111-8671",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437591672-111-18880"
    ],
    "person": "mykyta"
   },
@@ -173326,23 +173327,23 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ka_3437585912",
+   "id": "marina:ka_3437591672",
    "src": "Kleinanzeigen",
    "title": "Helfer Produktion (M/W/D/X)",
    "firma": "Iperdi GmbH",
-   "ort": "Achern",
-   "plz": "77855",
+   "ort": "Haslach im Kinzigtal",
+   "plz": "77716",
    "street": "",
-   "lat": 48.6340095,
-   "lon": 8.0373249,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437585912-111-8671",
+   "lat": 48.2812336,
+   "lon": 8.0903666,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437591672-111-18880",
    "posted": "2026-11-14",
-   "posted_time": "15:06",
+   "posted_time": "16:06",
    "desc": "Tätigkeiten: * Zuhilfsarbeiten in der Produktion * Montieren von Kleinteilen * Verpackung Qualifikation: * Quereinsteiger (m/w/d) herzlich willkommen * Motivation und Lernbereitschaft * Führerschein und Auto von Vorteil Unser Angebot: * Unbefristeter Arbeitsvertrag in Vollzeit * Sehr gute und übertarifliche Bezahlung * Kostenfreie und hochwertige Arbeitskleidung * Prämienzahlungen und Zuschläge * Urlaubs- und Weihnachtsgeld * Bezahlung von Fahrgeld * Sehr gute Übernahmemöglichkeiten * Mitarbeiter Rabatte durch Corporate Benefits bei über 1.500 Shops (z.B. Adidas, About you, Apple, Boss, Samsung und viele mehr) * Wohnortnahe Arbeitsplätze * Monatliche Abschlags-/Vorschusszahlungen * Persönliche Betreuung und Unterstützung * JobRad Bikeleasing möglich * Mitarbeiter werben Mitarbeiter Bonuszahlungen",
    "zeit": "",
    "who": "marina",
    "approx": true,
-   "km": 11.8,
+   "km": 27.8,
    "de": "?",
    "de_txt": "",
    "help": "",
@@ -173356,55 +173357,66 @@
     "opts": [
      {
       "kind": "транспорт",
-      "min": 70,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 37,
-      "end_stop": "Achern",
-      "dep": "06:25",
-      "arr": "07:35",
+      "min": 59,
+      "changes": 1,
+      "min_wait": 6,
+      "walk_end": 7,
+      "end_stop": "Haslach",
+      "dep": "05:21",
+      "arr": "06:21",
       "legs": [
        {
         "walk": true,
         "mode": "пешком",
         "line": "",
         "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
        },
        {
         "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Achern",
-        "dep": "06:33",
-        "arr": "06:58",
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
         "wait": null,
-        "min": 25
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Haslach",
+        "dep": "05:54",
+        "arr": "06:14",
+        "wait": 6,
+        "min": 20
        },
        {
         "walk": true,
         "mode": "пешком",
         "line": "",
-        "from": "Achern",
+        "from": "Haslach",
         "to": "работа",
-        "dep": "06:58",
-        "arr": "07:35",
-        "min": 37
+        "dep": "06:14",
+        "arr": "06:21",
+        "min": 7
        }
       ],
-      "full": false,
+      "full": true,
       "risky": false,
-      "score": 70
+      "score": 62
      },
      {
       "kind": "велосипед",
-      "min": 62,
+      "min": 152,
       "changes": 0,
-      "km": 15.0,
+      "km": 37.6,
       "legs": [
        {
         "walk": false,
@@ -173415,21 +173427,21 @@
         "to": "работа",
         "dep": "",
         "arr": "",
-        "min": 62
+        "min": 152
        }
       ],
       "risky": false,
-      "score": 104
+      "score": 284
      },
      {
-      "kind": "как в приложении",
-      "min": 113,
-      "changes": 2,
-      "min_wait": 4,
-      "walk_end": 22,
-      "end_stop": "Großweier Seehotel",
-      "dep": "06:32",
-      "arr": "08:26",
+      "kind": "до вокзала + пешком",
+      "min": 393,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 367,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "11:55",
       "legs": [
        {
         "walk": true,
@@ -173437,8 +173449,8 @@
         "line": "",
         "from": "дом",
         "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
+        "dep": "05:21",
+        "arr": "05:32",
         "min": 9
        },
        {
@@ -173446,67 +173458,35 @@
         "mode": "R-Bahn",
         "line": "RS2",
         "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
         "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "07:03",
-        "arr": "07:12",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Gamshurst Ziegelhütte",
-        "dep": "07:16",
-        "arr": "07:31",
-        "wait": 4,
-        "min": 15
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Gamshurst Ziegelhütte",
-        "to": "Großweier Seehotel",
-        "dep": "08:02",
-        "arr": "08:04",
-        "wait": null,
-        "min": 2
+        "min": 16
        },
        {
         "walk": true,
         "mode": "пешком",
         "line": "",
-        "from": "Großweier Seehotel",
+        "from": "Offenburg Bahnhof",
         "to": "работа",
-        "dep": "08:04",
-        "arr": "08:26",
-        "min": 22
+        "dep": "05:48",
+        "arr": "11:55",
+        "min": 367
        }
       ],
-      "full": true,
-      "risky": true,
-      "score": 131
+      "full": false,
+      "risky": false,
+      "score": 393
      }
     ],
     "best": "транспорт",
-    "min": 70,
-    "changes": 0
+    "min": 59,
+    "changes": 1
    },
    "status": "open",
    "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437585912-111-8671",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437587614-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437590196-111-9040",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3364322432-111-8047",
