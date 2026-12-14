@@ -1,9 +1,113 @@
 {
- "generated": "2026-12-13T22:01",
+ "generated": "2026-12-14T08:43",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1354,
+ "count": 1355,
  "items": [
+  {
+   "id": "marina:ba_10001-1002838138-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter m/w/d ab 19€",
+   "firma": "SOCCO GROUP GmbH NL Offenburg",
+   "ort": "Offenburg",
+   "street": "Hauptstraße 57",
+   "lat": 48.470436,
+   "lon": 7.9430985,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002838138-S",
+   "posted": "2026-03-27",
+   "desc": "Produktionsmitarbeiter m/w/d IHRE AUFGABEN: \\*\\*\\*\\*\\*\\*\\*\\*\\* - Bedienung und Reinigung von Produktionsanlagen - Qualitätskontrolle einzelner Produkte - allg. Helfertätigkeiten gemäß Anweisungen IHR PROFIL \\*\\*\\*\\*\\*\\*\\*\\*\\* - Abgeschlossene Berufsausbildung z.B. Bäcker, Koch... - Gute Deutschkenntnisse - 3 Schicht UNSER ANGEBOT: \\*\\*\\*\\*\\*\\*\\*\\*\\* - übertarifliche Vergütung + branchenbezogene Zuschläge - Zuschläge für Nacht-, Mehr-, Sonn- und Feiertagsarbeit sowie Weihnachts- und Urlaubsgeld - Bereitstellung persönlicher Arbeitskleidung und Schutzausrüstung - Fahrtkostenzuschüsse - gute Übernahmequote durch unsere namenhaften Kunden - Betreuung durch ein engagiertes Team mit einem angenehmen Arbeitsklima Kontaktdaten Socco Group GmbH Hauptstraße 57 77652 Offenburg Telefon 0781/939990 Mobil: 0157 85311431 Oder Sie senden uns Ihre Bewerbung an: offenburg@socco.de oder WhatsApp Wir haben für Sie den richtigen Job und freuen uns Sie in kürze als neuen Mitarbeiter begrüßen zu dürfen. Wir weisen Sie darauf hin, dass wir Ihnen keine Fahrtkosten für dieses Vorstellungsgespräch erstatten können.",
+   "zeit": "Vollzeit",
+   "schicht": true,
+   "quer": true,
+   "who": "marina",
+   "km": 12.2,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Abgeschlossene Berufsausbildung z.B Bäcker, Koch...",
+   "prof": true,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-14T00:02",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 36,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 10,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:09",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:09",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 36
+     },
+     {
+      "kind": "велосипед",
+      "min": 74,
+      "changes": 0,
+      "km": 18.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 74
+       }
+      ],
+      "risky": false,
+      "score": 128
+     }
+    ],
+    "best": "транспорт",
+    "min": 36,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3598621193",
    "src": "Kleinanzeigen",
@@ -121602,7 +121706,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "not_interested",
+   "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zusteller-samstagszustellung-in-oberkirch-umgebung/3582730147-107-8226"
    ],
@@ -173178,7 +173282,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "not_interested",
+   "status": "open",
    "also_urls": [],
    "person": "Марина"
   },
