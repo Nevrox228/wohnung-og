@@ -34,7 +34,7 @@ h1{font-size:18px;margin:0 0 2px}.sub{color:var(--mute);font-size:12px;margin-bo
 <div class="wrap"><div id="map"></div><aside>
 <div class="nav"><a href="./">🏠 Квартиры</a><a href="jobs.html">👩‍🏫 Оля</a><a href="werk.html" class="on">💻 Никита</a><a href="nebenjob.html">🔧 Подработка</a><a href="geld.html">💶 Мои деньги</a></div>
 <h1>Никита: Werkstudent и практика — KI, сайты, SEO, e-commerce</h1>
-<div class="sub">Обновлено 14.12 01:09 · Jobbörse, LinkedIn, StepStone, Jobware, arbeitnow · рядом = до 75 км от Oberkirch, остальное — remote · <span id="syncinfo"></span></div>
+<div class="sub">Обновлено 14.12 12:12 · Jobbörse, LinkedIn, StepStone, Jobware, arbeitnow · рядом = до 75 км от Oberkirch, остальное — remote · <span id="syncinfo"></span></div>
 <div id="news"></div><div id="dl"></div>
 <div class="f" id="f"></div>
 <div id="list"></div>
@@ -106,7 +106,8 @@ function Facets({el, groups, items, store, onChange}) {
   const saved = store.get('fx', null) || {};
   const S = {};
   groups.forEach(g => S[g.id] = new Set((saved[g.id] ?? g.def ?? []).filter(v => g.options.some(o => o.v === v))));
-  const inG = (d, g) => !S[g.id].size || g.options.some(o => S[g.id].has(o.v) && o.test(d));
+  // пункт с explicit:true (например «закрытые») показываем ТОЛЬКО если его нажали — «все» его не включает
+  const inG = (d, g) => S[g.id].size ? g.options.some(o => S[g.id].has(o.v) && o.test(d)) : !g.options.some(o => o.explicit && o.test(d));
   const pass = (d, skip) => groups.every(g => g.id === skip || inG(d, g));
   const save = () => store.set('fx', Object.fromEntries(groups.map(g => [g.id, [...S[g.id]]])));
   const isDefault = () => groups.every(g => {const a = [...S[g.id]].sort().join('|'), b = [...(g.def || [])].sort().join('|'); return a === b});
@@ -175,7 +176,7 @@ const F=Facets({el:document.getElementById('f'),store,items:()=>JOBS,onChange:()
   {id:'stars',title:'Оценка:',single:true,def:['2'],options:[5,4,3,2].map(n=>({v:String(n),label:n===5?'★★★★★':'от '+'★'.repeat(n),test:d=>d.stars>=n}))},
   {id:'age',title:'Выставлено:',single:true,options:[['0','сегодня'],['3','за 3 дня'],['7','за неделю'],['31','за месяц']].map(([n,t])=>({v:n,label:t,test:d=>days(d)<=+n}))},
   {id:'st',title:'Статус:',def:['none','написали','просмотр'],options:[{v:'none',label:'без отметки',test:d=>status(d)==='none'},
-    ...Object.keys(ST).map(k=>({v:k,label:ST[k].i+' '+ST[k].b,test:d=>status(d)===k})),{v:'gone',label:'закрытые',test:d=>status(d)==='gone'}]}]});
+    ...Object.keys(ST).map(k=>({v:k,label:ST[k].i+' '+ST[k].b,test:d=>status(d)===k})),{v:'gone',label:'закрытые',explicit:true,test:d=>status(d)==='gone'}]}]});
 const visible=d=>F.pass(d);
 DataLinks(document.getElementById('dl'),'werk_jobs',()=>JOBS.filter(visible).map(d=>d.id));
 function news(){
