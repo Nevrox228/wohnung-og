@@ -1,9 +1,333 @@
 {
- "generated": "2026-12-14T12:55",
+ "generated": "2026-12-14T14:19",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1352,
+ "count": 1351,
  "items": [
+  {
+   "id": "marina:ka_3570813563",
+   "src": "Kleinanzeigen",
+   "title": "Mitarbeiter im Bereich Schleifen (m/w/d) in 2-Schicht (29175743)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-im-bereich-schleifen-m-w-d-in-2-schicht-29175743-/3570813563-111-9039",
+   "posted": "2026-12-14",
+   "posted_time": "13:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/zXvGaTc ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Mitarbeiter im Bereich Schleifen (m/w/d) für unseren Kunden in Offenburg. In dieser Position arbeiten Sie in einem 2-Schicht-System und tragen maßgeblich zur Qualitätssicherung der Produkte bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne in einem dynamischen Umfeld arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Bedienung und Bestückung der automatisierten Schleifanlagen (Durchgangs- u. Einstechschleif-Maschinen) - Überwachung der Produktionsanlagen - Kontrolle der Prozessparameter zur Sicherstellung des optimalen Produktionsablaufs - Qualitätskontrolle der gefertigten Teile gemäß Vorgaben - Dokumentation der Produktionsdaten Anforderungen: - Erfahrung im Umgang mit Schleifmaschinen von Vorteil - Bereitschaft zur Arbeit im 2-Schicht-System - Handwerkliches Geschick - Teamfähigkeit und ein hohes Maß an Verantwortungsbewusstsein - Gute Deutschkenntnisse in Wort und Schrift Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/zXvGaTc",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.1,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift Was wir Ihnen bieten:",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-14T13:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3570813563",
+   "src": "Kleinanzeigen",
+   "title": "Mitarbeiter im Bereich Schleifen (m/w/d) in 2-Schicht (29175743)",
+   "firma": "hokify GmbH",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-im-bereich-schleifen-m-w-d-in-2-schicht-29175743-/3570813563-111-9039",
+   "posted": "2026-12-14",
+   "posted_time": "13:08",
+   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/zXvGaTc ⬅️ - - - - - - - - ️ Wir suchen einen engagierten Mitarbeiter im Bereich Schleifen (m/w/d) für unseren Kunden in Offenburg. In dieser Position arbeiten Sie in einem 2-Schicht-System und tragen maßgeblich zur Qualitätssicherung der Produkte bei. Wenn Sie eine Leidenschaft für die Produktion haben und gerne in einem dynamischen Umfeld arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Bedienung und Bestückung der automatisierten Schleifanlagen (Durchgangs- u. Einstechschleif-Maschinen) - Überwachung der Produktionsanlagen - Kontrolle der Prozessparameter zur Sicherstellung des optimalen Produktionsablaufs - Qualitätskontrolle der gefertigten Teile gemäß Vorgaben - Dokumentation der Produktionsdaten Anforderungen: - Erfahrung im Umgang mit Schleifmaschinen von Vorteil - Bereitschaft zur Arbeit im 2-Schicht-System - Handwerkliches Geschick - Teamfähigkeit und ein hohes Maß an Verantwortungsbewusstsein - Gute Deutschkenntnisse in Wort und Schrift Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/zXvGaTc",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.1,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift Was wir Ihnen bieten:",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-14T13:25",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10000-1209020602-S",
    "src": "Jobbörse",
@@ -96655,7 +96979,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-helfer-produktion-m-w-d-x-/3364488526-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-helfer-produktion-m-w-d-x-/3364484486-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437598270-111-8045",
-    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437590196-111-9040"
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437590196-111-9040",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3437587614-111-9035"
    ],
    "person": "mykyta"
   },
@@ -114027,189 +114352,6 @@
    "person": "mykyta"
   },
   {
-   "id": "marina:ba_10001-1004034401-S",
-   "src": "Jobbörse",
-   "title": "Lagermitarbeiter (m/w/d)",
-   "firma": "Logo Personalservice GmbH",
-   "ort": "Freudenstadt",
-   "street": "",
-   "lat": 48.477166012,
-   "lon": 8.396027526,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004034401-S",
-   "posted": "2026-11-18",
-   "desc": "Wir suchen in 72250 Freudenstadt: LAGER- UND TRANSPORTMITARBEITER (m/w/d) IN 2-SCHICHT # **Ihre Aufgaben als Lagermitarbeiter** • Verpacken und Kommissionieren • Sortieren, abwiegen, zählen, und etikettieren • Umgang mit dem Handscanner und Hubwagen • Buchungen in SAP • LKWs be- und entladen # **Was wir bieten** • Angenehmes Betriebsklima & optimale Betreuung • Soziale Absicherung durch **Tarifbindung** • Weihnachts- und Urlaubsgeld • Bezahlung von übertariflichen Zulagen • **16,75 Euro pro Stunde** • Einsatz in einem metallverarbeitenden, tarifgebundenen Unternehmen • 25-30 **Urlaubstage** pro Jahr • Kostenfreie Arbeitskleidung und T-Shirts • Modernes Betriebsrestaurant vor Ort • Flexibilität durch persönliches **Gleitzeitkonto** • Mitarbeiter-werben-Mitarbeiter-**Prämie** bis zu 600€ # **Was wir uns vorstellen** • Bereitschaft zur **2-Schicht** • Staplerschein von Vorteil • Erfahrung im Lagerbereich # Kontakt und Bewerbung Sie haben Interesse an dieser Stelle? Dann freuen wir uns bereits jetzt auf Ihre Bewerbung. Gerne beantworten wir Ihnen weitere Fragen auch vorab telefonisch. **Ansprechpartner**: Herr Lopez, +49 7451 5547-12, bewerbung@logo-job.de **Einfach online bewerben**: www.logo-job.de/bewerbung **Bewerbung per WhatsApp**: +49 160 92927246 **LOGO GmbH**, Geschwister-Scholl-Str. 2, 72160 Horb am Neckar Wir bieten Stellen in Vollzeit für: Lagermitarbeiter, Gabelstaplerfahrer, Fachkraft für Lagerlogistik, Fachlagerist, Kommissionierer und Produktionsmitarbeiter (m/w/d). Quereinsteiger sind willkommen",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": false,
-   "who": "marina",
-   "km": 23.8,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-18T12:51",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 142,
-      "changes": 3,
-      "min_wait": 6,
-      "walk_end": 6,
-      "end_stop": "FDS Nordstadt",
-      "dep": "05:21",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Freudenstadt Hauptbahnhof",
-        "dep": "05:54",
-        "arr": "07:09",
-        "wait": 6,
-        "min": 75
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE40",
-        "from": "Freudenstadt Hauptbahnhof",
-        "to": "Freudenstadt Stadtbahnhof",
-        "dep": "07:20",
-        "arr": "07:25",
-        "wait": 11,
-        "min": 5
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7787",
-        "from": "Freudenstadt Stadtbahnhof",
-        "to": "FDS Nordstadt",
-        "dep": "07:35",
-        "arr": "07:38",
-        "wait": 10,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "FDS Nordstadt",
-        "to": "работа",
-        "dep": "07:38",
-        "arr": "07:43",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 151
-     },
-     {
-      "kind": "велосипед",
-      "min": 149,
-      "changes": 0,
-      "km": 36.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 149
-       }
-      ],
-      "risky": false,
-      "score": 278
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 655,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 629,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "16:17",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "16:17",
-        "min": 629
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 655
-     }
-    ],
-    "best": "транспорт",
-    "min": 142,
-    "changes": 3
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3575328136",
    "src": "Kleinanzeigen",
    "title": "Mitarbeiter (m/w/d) für Maschinen- und Anlagenreinigung | Vollzei",
@@ -126879,7 +127021,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3580341123-247-8088",
-    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3592656113-247-8088"
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3592656113-247-8088",
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3599187869-247-8088"
    ],
    "person": "Марина"
   },
@@ -127055,7 +127198,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3580341123-247-8088",
-    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3592656113-247-8088"
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3592656113-247-8088",
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-m-w-d-umschlag-sa/3599187869-247-8088"
    ],
    "person": "mykyta"
   },
@@ -130199,189 +130343,6 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-222390900046e62f-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-938113900046e62f-S"
    ],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_12951-5cb16d6b-23e2-4358--S",
-   "src": "Jobbörse",
-   "title": "Küchenhilfe (m/w/d) als Minijob",
-   "firma": "BONVITA 360° HOSPITALITY GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.6912872,
-   "lon": 8.1515688,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-5cb16d6b-23e2-4358--S",
-   "posted": "2026-11-09",
-   "desc": "Willkommen bei BONVITA BONVITA betreibt deutschlandweit Betriebsrestaurants und Verpflegungskonzepte für Unternehmen und Einrichtungen. In unseren Betriebsrestaurants sorgen wir mit frischen Speisen, verlässlichen Abläufen und einem hohen Qualitätsanspruch dafür, dass sich unsere Tischgäste jeden Tag gut versorgt fühlen. Für unser BONVITA Restaurant Team am Standort Bühl, suchen wir dich als Küchenhilfe (m/w/d) auf Minijob-Basis. Deine Arbeitszeiten: 43 Stunden / Monat, geregelt nach Absprache, Montag bis Freitag zwischen 11:30 Uhr und 13:30 Uhr Küchenhilfe (m/w/d) als Minijob Betriebsrestaurant - Bühl | Minijob | Montag bis Freitag Deine Aufgaben✓ Vorbereitung kleiner Speisen wie belegter Brötchen, Salate und Mittagsgerichte✓ Ansprechpartner für unsere Gäste im täglichen Betriebsablauf✓ Ausgabe von Speisen an unsere Gäste✓ Bedienung der Kasse✓ Mithilfe bei Spül-, Reinigungs- und Aufräumarbeiten Was dich bei uns erwartet✓ Unbefristetes Arbeitsverhältnis✓ Familienfreundliche Arbeitszeiten von Montag bis Freitag✓ Freie Wochenenden, Feiertage und Brückentage✓ Kostenfreie Personalverpflegung✓ Abwechslungsreiches Aufgabengebiet✓ Bereitstellung der Arbeitskleidung Dein Profil✓ Erste Erfahrung in der Gastronomie, Küche, Gemeinschaftsverpflegung oder im Service von Vorteil✓ Quereinsteiger sind herzlich willkommen✓ Serviceorientierte Arbeitsweise und Freude am Umgang mit Gästen✓ Bereitschaft, im Team mitzuarbeiten und unterschiedliche Aufgaben zu übernehmen✓ Gute Deutschkenntnisse (mind. B2) Klingt das gut? Dann freut sich Sascha Pauli auf deine Bewerbung. Bei Fragen melde dich gerne unter 0151 / 5598 7614 bei ihm.",
-   "zeit": " / Teilzeit / Minijob",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 18.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse (mind B2) Klingt das gut?",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Другое",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -180135,189 +180096,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_12951-5cb16d6b-23e2-4358--S",
-   "src": "Jobbörse",
-   "title": "Küchenhilfe (m/w/d) als Minijob",
-   "firma": "BONVITA 360° HOSPITALITY GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.6912872,
-   "lon": 8.1515688,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-5cb16d6b-23e2-4358--S",
-   "posted": "2026-11-09",
-   "desc": "Willkommen bei BONVITA BONVITA betreibt deutschlandweit Betriebsrestaurants und Verpflegungskonzepte für Unternehmen und Einrichtungen. In unseren Betriebsrestaurants sorgen wir mit frischen Speisen, verlässlichen Abläufen und einem hohen Qualitätsanspruch dafür, dass sich unsere Tischgäste jeden Tag gut versorgt fühlen. Für unser BONVITA Restaurant Team am Standort Bühl, suchen wir dich als Küchenhilfe (m/w/d) auf Minijob-Basis. Deine Arbeitszeiten: 43 Stunden / Monat, geregelt nach Absprache, Montag bis Freitag zwischen 11:30 Uhr und 13:30 Uhr Küchenhilfe (m/w/d) als Minijob Betriebsrestaurant - Bühl | Minijob | Montag bis Freitag Deine Aufgaben✓ Vorbereitung kleiner Speisen wie belegter Brötchen, Salate und Mittagsgerichte✓ Ansprechpartner für unsere Gäste im täglichen Betriebsablauf✓ Ausgabe von Speisen an unsere Gäste✓ Bedienung der Kasse✓ Mithilfe bei Spül-, Reinigungs- und Aufräumarbeiten Was dich bei uns erwartet✓ Unbefristetes Arbeitsverhältnis✓ Familienfreundliche Arbeitszeiten von Montag bis Freitag✓ Freie Wochenenden, Feiertage und Brückentage✓ Kostenfreie Personalverpflegung✓ Abwechslungsreiches Aufgabengebiet✓ Bereitstellung der Arbeitskleidung Dein Profil✓ Erste Erfahrung in der Gastronomie, Küche, Gemeinschaftsverpflegung oder im Service von Vorteil✓ Quereinsteiger sind herzlich willkommen✓ Serviceorientierte Arbeitsweise und Freude am Umgang mit Gästen✓ Bereitschaft, im Team mitzuarbeiten und unterschiedliche Aufgaben zu übernehmen✓ Gute Deutschkenntnisse (mind. B2) Klingt das gut? Dann freut sich Sascha Pauli auf deine Bewerbung. Bei Fragen melde dich gerne unter 0151 / 5598 7614 bei ihm.",
-   "zeit": " / Teilzeit / Minijob",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 18.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse (mind B2) Klingt das gut?",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Кухня",
-   "first_seen": "2026-11-09T13:31",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_11932-167-1803199-0-S",
    "src": "Jobbörse",
    "title": "Produktionsmitarbeiter (m/w/d) Kunststoff",
@@ -186022,170 +185800,6 @@
    "ru": "",
    "status": "open",
    "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_10001-1003643271-S",
-   "src": "Jobbörse",
-   "title": "Reinigungskraft (m/w/d) in Teilzeit",
-   "firma": "NOVELLUS Integrierte Dienste GmbH",
-   "ort": "Appenweier",
-   "street": "Im Ettenbach 13a",
-   "lat": 48.550788,
-   "lon": 7.9710975,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003643271-S",
-   "posted": "2026-09-02",
-   "desc": "Du hast einen Sinn für Sauberkeit und Ordnung. Du liebst es eine saubere und ansprechende Umgebung für Mitarbeiter und Kunden zu schaffen. Du suchst eine Anstellung, in der Du montags bis freitags ab 15:45 Uhr Deine Arbeitsleistung in ein qualifiziertes, motiviertes Team einbringen kannst. **‚Dann komm als Persönlichkeit zum Q-FOX®!‘** Die **NOVELLUS Integrierte Dienste GmbH** ist ein Unternehmen der **Q-FOX® Gruppe**. Als zentraler Service-Dienstleister unserer Unternehmensgruppe erbringen wir die erforderliche technische Infrastruktur und Ausstattung sowie alle Services in den Bereichen Organisation, Immobilien, Versicherungen, Finanzen, Personal und Marketing, welche für den Geschäftsbetrieb der Inhaltsgesellschaften benötigt werden. Was Du tun wirst - Reinigung und Pflege von modernen Büro- und Funktionsräumen sowie der sanitären Anlagen - Instandhaltung aller Räumlichkeiten - Einhaltung der Reinigungsstandards - Verantwortungsvoller Umgang mit Arbeitsmaterialien und Reinigungschemikalien Was wir uns von Dir wünschen - Händchen für Sauberkeit sowie ein Auge fürs Detail - Gepflegtes Erscheinungsbild - Einsatzbereitschaft, Flexibilität sowie körperliche Belastbarkeit - Zuverlässiger Teamplayer (m/w/d) - Gute Deutschkenntnisse **… Dein großes PLUS** - Berufserfahrung in der Gebäudereinigung - Führerschein der Klasse B Was wir Dir bieten - **Wohlfühlarbeitsplatz:** Für die Arbeit wirst Du von uns technisch bestens ausgestattet und kannst Dich vor Ort auf moderne Arbeitsplätze in großzügigen, hellen Büroräumen sowie auf kostenlose Getränke inkl. Kaffee und Softdrinks freuen - **Verantwortung & Weiterbildung:** Bei uns hast Du die Möglichkeit, vieles mitzugestalten, Dir eigene Ziele zu setzen und somit schnell Verantwortung zu übernehmen. Selbstverständlich bieten wir Dir dafür auch die nötigen Weiterbildungen an - **Wertschätzende Du-Kultur:** Vom Praktikanten bis hin zum Vorstand – bei uns spricht sich jeder mit einem respektvollen „Du“ an - **Professionelles Onboarding:** Die ersten beiden Tage erhältst Du alle Infos und Schulungen, die Du für deinen Start benötigst. Nutze zudem die Möglichkeit, erste Kontakte zu knüpfen, zum Beispiel während des gemeinsamen Mittagsbuffets - **Regelmäßige Events:** Ob Oktoberfest an unserem Standort in Freiburg, Boule-Turnier auf unserer eigenen Boule-Bahn in Appenweier oder Minigolf als Teamevent – wir lieben es, gemeinsam zu feiern, und lassen Events nicht zu kurz kommen - **Corporate Benefits:** Freue Dich auf attraktive Vergünstigungen über unser Partnerprogramm, mit denen Shopping noch mehr Spaß macht **Überzeugt? Dann freuen wir uns auf Deine Bewerbung!** **Noch Zweifel oder Fragen? Dann ruf uns einfach an unter der Nummer 07805 9182200.** \\*\\*Der Q-FOX® freut sich auf Deine Unterstützung!\\*\\*",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 8.4,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse",
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 38,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 19,
-      "end_stop": "Appenweier",
-      "dep": "18:36",
-      "arr": "19:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "18:36",
-        "arr": "18:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "18:47",
-        "arr": "18:56",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier",
-        "to": "работа",
-        "dep": "18:56",
-        "arr": "19:15",
-        "min": 19
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 38
-     },
-     {
-      "kind": "как в приложении",
-      "min": 57,
-      "changes": 1,
-      "min_wait": 19,
-      "walk_end": 11,
-      "end_stop": "Urloffen Straßburger Straße",
-      "dep": "05:21",
-      "arr": "06:19",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7135",
-        "from": "Appenweier",
-        "to": "Urloffen Straßburger Straße",
-        "dep": "06:00",
-        "arr": "06:08",
-        "wait": 19,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Urloffen Straßburger Straße",
-        "to": "работа",
-        "dep": "06:08",
-        "arr": "06:19",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 60
-     },
-     {
-      "kind": "велосипед",
-      "min": 49,
-      "changes": 0,
-      "km": 11.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 49
-       }
-      ],
-      "risky": false,
-      "score": 78
-     }
-    ],
-    "best": "транспорт",
-    "min": 38,
-    "changes": 0
-   },
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209021401-S",
-    "https://www.jobware.de/job/reinigungskraft-m-w-d-in-teilzeit-063985506"
-   ],
    "person": "Марина"
   },
   {
@@ -214087,6 +213701,169 @@
    "status": "open",
    "also_urls": [],
    "person": "Алексей"
+  },
+  {
+   "id": "marina:ba_10000-1209021401-S",
+   "src": "Jobbörse",
+   "title": "Reinigungskraft (m/w/d) in Teilzeit",
+   "firma": "NOVELLUS Integrierte Dienste GmbH",
+   "ort": "Appenweier",
+   "street": "Im Ettenbach 13a",
+   "lat": 48.5507838,
+   "lon": 7.9710961,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209021401-S",
+   "posted": "2026-12-14",
+   "desc": "Du hast einen Sinn für Sauberkeit und Ordnung. Du liebst es, eine saubere und ansprechende Umgebung für Mitarbeiter und Kunden zu schaffen. Du suchst eine Anstellung, in der Du montags bis freitags von 15:45 Uhr bis 20:45 Uhr Deine Arbeitsleistung in ein qualifiziertes, motiviertes Team einbringen kannst. **Dann komm als Persönlichkeit zum Q-FOX®!** Die **NOVELLUS Integrierte Dienste GmbH** ist ein Unternehmen der **Q-FOX® Gruppe**. Als zentraler Service-Dienstleister unserer Unternehmensgruppe erbringen wir die erforderliche technische Infrastruktur und Ausstattung sowie alle Services in den Bereichen Organisation, Immobilien, Versicherungen, Finanzen, Personal und Marketing, welche für den Geschäftsbetrieb der Inhaltsgesellschaften benötigt werden.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 8.4,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-11-04T13:04",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 38,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 19,
+      "end_stop": "Appenweier",
+      "dep": "18:36",
+      "arr": "19:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "18:47",
+        "arr": "18:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier",
+        "to": "работа",
+        "dep": "18:56",
+        "arr": "19:15",
+        "min": 19
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 38
+     },
+     {
+      "kind": "как в приложении",
+      "min": 57,
+      "changes": 1,
+      "min_wait": 19,
+      "walk_end": 11,
+      "end_stop": "Urloffen Straßburger Straße",
+      "dep": "05:21",
+      "arr": "06:19",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7135",
+        "from": "Appenweier",
+        "to": "Urloffen Straßburger Straße",
+        "dep": "06:00",
+        "arr": "06:08",
+        "wait": 19,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Urloffen Straßburger Straße",
+        "to": "работа",
+        "dep": "06:08",
+        "arr": "06:19",
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 60
+     },
+     {
+      "kind": "велосипед",
+      "min": 49,
+      "changes": 0,
+      "km": 11.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 49
+       }
+      ],
+      "risky": false,
+      "score": 78
+     }
+    ],
+    "best": "транспорт",
+    "min": 38,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.jobware.de/job/reinigungskraft-m-w-d-in-teilzeit-063985506"
+   ],
+   "person": "Марина"
   }
  ]
 }
