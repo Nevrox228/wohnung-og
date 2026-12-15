@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:41",
+ "generated": "2026-12-15T18:44",
  "profile": {
   "name": "Mykyta Tkach",
   "home": "Oberkirch (77704)",
@@ -13,9 +13,9 @@
   ]
  },
  "counts": {
-  "all": 767,
-  "queue": 340,
-  "ai_focus": 417
+  "all": 769,
+  "queue": 342,
+  "ai_focus": 419
  },
  "jobs": [
   {
@@ -3363,6 +3363,64 @@
    "posted": "2026-10-18",
    "first_seen": "2026-11-04T12:29",
    "description": ""
+  },
+  {
+   "id": "an_atomistic-ml-intern-london-84701",
+   "queue": true,
+   "missing_skills": [],
+   "nice_to_have_missing": [],
+   "status": "open",
+   "stars": 4,
+   "ai_focus": true,
+   "type": "Praktikum",
+   "track": "KI / Automatisierung",
+   "title": "Atomistic ML Intern",
+   "company": "Zenithon",
+   "location": "London",
+   "distance_km": 113.8,
+   "remote": true,
+   "german_level": "normal",
+   "german_quote": "",
+   "video_in_job": false,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zenithon/atomistic-ml-intern-london-84701",
+   "apply_url": "",
+   "apply_email": "",
+   "also_urls": [],
+   "salary": "",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15T15:12",
+   "description": "Location: London Remote: Possible for exceptional candidates Degree: Master's or PhD student in chemistry, chemical physics, chemical engineering, materials science, physics or a related field. Duration: Summer 2027, 3 to 4 months About Zenithon Zenithon AI is a physics AI lab with teams in London, Paris, Montreal, Princeton and San Francisco. We build neural operator surrogates and foundation models for plasma physics. Our foundation model, Nova, is our world model for extreme physics. We work in two areas. In fusion, we model tokamaks, stellarators and inertial fusion. In semiconductors, we model the plasma reactors used to etch chips, and we are setting up our own etch lab in Princeton, NJ to collect experimental data to train on. We are also moving into EUV lithography. The work runs end to end: large simulation campaigns on HPC, data pipelines, model training on GPU clusters, and the tools customers use to run the models. The role You will work with the simulation tools used to model plasma processes in chip making, from atoms and surfaces up to the whole reactor, and find where machine learning can help. The work is grounded in physics-based tools: what each one predicts, where it breaks, how they connect, and how open atomistic datasets and ML models compare with them. What you might work on Mapping and benchmarking simulation tools across scales: global chemistry models, electron Boltzmann solvers, sheath models, surface kinetics, feature-scale profile codes, molecular dynamics and machine-learned potentials Connecting models at different scales, and testing where a learned model could replace a slow step Testing open atomistic datasets and ML models against physics-based simulations Generating new datasets with simulation codes, and checking published reaction and surface data against experiments Surface chemistry and process modelling for atomic layer deposition or etching (ALD, ALE), building on your own work What we look for Hands-on research with at least one simulation method: plasma or gas-phase kinetics, surface kinetics, molecular dynamics, DFT, kinetic Monte Carlo, or feature-scale or process simulation Python for research code, data analysis or machine learning A research project you carried from question to written result: a thesis, paper, preprint or report Nice to have Machine learning or open atomistic datasets in your research, for example machine-learned interatomic potentials such as MACE or UMA Plasma chemistry, low-temperature plasmas or surface science ALD or ALE research A simulation code you wrote or extended yourself, especially one that other people use First-author papers Research internships at semiconductor equipment makers, national laboratories, research institutes, AI labs or AI-for-science startups Projects can build on code from your own research, where your group agrees. Interns can publish. We agree with you one-to-one what your project will share, before you accept an offer. What applies to every Zenith"
+  },
+  {
+   "id": "an_ml-for-pdes-intern-london-280137",
+   "queue": true,
+   "missing_skills": [],
+   "nice_to_have_missing": [
+    "PyTorch"
+   ],
+   "status": "open",
+   "stars": 4,
+   "ai_focus": true,
+   "type": "Praktikum",
+   "track": "KI / Automatisierung",
+   "title": "ML for PDEs Intern",
+   "company": "Zenithon",
+   "location": "London",
+   "distance_km": 113.8,
+   "remote": true,
+   "german_level": "normal",
+   "german_quote": "",
+   "video_in_job": false,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zenithon/ml-for-pdes-intern-london-280137",
+   "apply_url": "",
+   "apply_email": "",
+   "also_urls": [],
+   "salary": "",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15T15:12",
+   "description": "Location: London or Paris Remote: Possible for exceptional candidates Degree: Master's or PhD student in applied maths, physics, engineering, computer science, machine learning or a related field. Duration: Summer 2027, 3 to 4 months About Zenithon Zenithon AI is a physics AI lab with teams in London, Paris, Montreal, Princeton and San Francisco. We build neural operator surrogates and foundation models for plasma physics. Our foundation model, Nova, is our world model for extreme physics. We work in two areas. In fusion, we model tokamaks, stellarators and inertial fusion. In semiconductors, we model the plasma reactors used to etch chips, and we are setting up our own etch lab in Princeton, NJ to collect experimental data to train on. We are also moving into EUV lithography. The work runs end to end: large simulation campaigns on HPC, data pipelines, model training on GPU clusters, and the tools customers use to run the models. The role You will do research on machine learning models that learn from PDE simulations and predict how physical systems change over time. Projects start from public datasets and published methods, and ask whether a model stays accurate over long runs, on cases it has not seen, and at scale. You need experience with both deep learning and PDEs. What you might work on Closing the gap between models trained on simulation and real experimental data Generalisation to new conditions and in-context learning for physical simulation Keeping neural PDE surrogates stable and physically consistent over long rollouts Uncertainty estimates for surrogate predictions, including on data unlike the training set Reproducing published methods on public benchmarks and explaining where and why they differ Scaling up pre-training of physics models on diverse datasets: data mixing, active learning and multi-GPU training What we look for Deep learning models you trained yourself in PyTorch or JAX, shown in a paper, thesis or public repository Hands-on research with PDEs: numerical solvers (finite difference, finite volume, finite element or spectral), physics simulations such as CFD, or ML models you trained on PDE data A research project you carried from question to written result: a thesis, paper, preprint or report Nice to have A PDE solver you wrote or extended yourself Neural operators, graph networks or transformers for scientific data Uncertainty quantification, or distributed training (DDP, FSDP) First-author papers, or open-source code that other people use Research internships at semiconductor equipment makers, national laboratories, research institutes, AI labs or AI-for-science startups Interns can publish. We agree with you one-to-one what your project will share, before you accept an offer. What applies to every Zenithon internship You work on a real project with a clear outcome, not a side exercise. If it works, it ships into our models or our product. You own what you build. You get a mentor from the team, and you make the call"
   },
   {
    "id": "li_4502664108",
@@ -14917,7 +14975,8 @@
    "apply_url": "",
    "apply_email": "",
    "also_urls": [
-    "https://de.linkedin.com/jobs/view/4489386847"
+    "https://de.linkedin.com/jobs/view/4489386847",
+    "https://de.linkedin.com/jobs/view/4500742191"
    ],
    "salary": "",
    "posted": "2026-10-16",
