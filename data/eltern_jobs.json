@@ -1,9 +1,334 @@
 {
- "generated": "2026-12-15T11:42",
+ "generated": "2026-12-15T14:41",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1371,
+ "count": 1373,
  "items": [
+  {
+   "id": "marina:ba_10001-1004160704-S",
+   "src": "Jobbörse",
+   "title": "Reinigungskraft (m/w/d) Teilzeit in Offenburg",
+   "firma": "SGR Venter GmbH + Co.KG",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.459910044,
+   "lon": 7.925488618,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004160704-S",
+   "posted": "2026-12-15",
+   "desc": "Für ein Objekt in Offenburg (Nähe Bushaltestelle Elgersweier Gewerbegebiet) suchen wir ab sofort eine zuverlässige Reinigungskraft (m/w/d) für die Unterhaltsreinigung. Arbeitszeiten: Montag - Freitag / jeweils 5,0 Stunden von 15:00 Uhr bis 20:00 Uhr 25,0 Stunden in der Woche Wir bieten: - eine faire Vergütung nach Tarif - eine ordentliche Einarbeitung - kompetente Ansprechpartner vor Ort Grundkenntnisse in Deutsch erwünscht. Wir freuen uns auf Ihre Bewerbung!",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 14.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-15T13:51",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 10,
+      "end_stop": "Offenburg Messe Offenburg",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Messe Offenburg",
+        "dep": "05:55",
+        "arr": "06:02",
+        "wait": 7,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Messe Offenburg",
+        "to": "работа",
+        "dep": "06:02",
+        "arr": "06:11",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 63,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:36",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 63
+     },
+     {
+      "kind": "велосипед",
+      "min": 82,
+      "changes": 0,
+      "km": 20.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 82
+       }
+      ],
+      "risky": false,
+      "score": 144
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-teilzeit-in-offenburg/3599905264-109-9039"
+   ],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3599937443",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d) Minijob Freiburg/Springerfunktion",
+   "firma": "Stuttgarter Gebäudereinigung Venter GmbH & Co.KG",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-minijob-freiburg-springerfunktion/3599937443-107-9039",
+   "posted": "2026-12-15",
+   "posted_time": "12:24",
+   "desc": "Zur Unterstützung unserer Objektleitung suchen wir ab sofort eine zuverlässige und flexibel einsetzbare Vorarbeiterin bzw. einen Vorarbeiter (m/w/d) für die Unterhaltsreinigung in Springerfunktion in Freiburg und Umgebung. Arbeitszeiten: Montag bis Freitag, jeweils 1,75 Stunden ca. 8,75 Stunden in der Woche Die Einsatzzeiten werden mit der Objektleitung abgestimmt und liegen in der Regel am Nachmittag. Auch Rentner/-innen und sowie Frührentner/-innen sind herzlich eingeladen, sich zu bewerben. Voraussetzung: Führerschein der Klasse B. Wir bieten: - eine faire Vergütung nach Tarif - eine ordentliche Einarbeitung - kompetente Ansprechpartner vor Ort Grundkenntnisse in Deutsch erwünscht. Wir freuen uns auf Ihre Bewerbung unter Telefon: 0711/13578267 Noch nicht überzeugt? Besuch uns im Internet unter www.sgr.de auf Instagram www.instagram.com/stuttgartergebaeudereinigung/ oder Facebook www.facebook.com/SGRStuttgarterGebaeudereinigung",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-15T13:51",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3599828424",
    "src": "Kleinanzeigen",
@@ -21364,7 +21689,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021560843-S"
+   ],
    "person": "Марина"
   },
   {
@@ -117052,7 +117379,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3585367239-114-9038",
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3589900586-114-9038",
     "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3593442853-114-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3542230919-114-9038"
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3542230919-114-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-m-w-d-content-erstellung-28999945-/3599829109-114-9038"
    ],
    "person": "mykyta"
   },
@@ -160124,7 +160452,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3583689993-247-8719"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3583689993-247-8719",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3599908425-247-8719"
    ],
    "person": "mykyta"
   },
@@ -171851,6 +172180,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021560843-S",
     "https://www.kleinanzeigen.de/s-anzeige/machine-operator-maschinen-und-anlagenfuehrer-m-w-d-fuer-abfuell-und-verpackungsanlagen-befristet-job-arbeit-gehalt-von-28000-bis-40000-vollzeit/3562356973-109-8746"
    ],
    "person": "mykyta"
@@ -178358,7 +178688,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3583689993-247-8719"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3583689993-247-8719",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerist-handwerklich-begabter-allrounder-m-w-d-/3599908425-247-8719"
    ],
    "person": "Марина"
   },
