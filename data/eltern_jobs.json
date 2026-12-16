@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T00:49",
+ "generated": "2026-12-16T02:03",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1376,
+ "count": 1375,
  "items": [
   {
    "id": "marina:ba_12160-13953536-S",
@@ -136613,121 +136613,6 @@
     ],
     "best": "транспорт",
     "min": 105,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10001-1003718320-S",
-   "src": "Jobbörse",
-   "title": "Minijob Food-Runner (m/w/d)",
-   "firma": "Torres Tapas Bar Restaurant",
-   "ort": "Bühl",
-   "street": "Hauptstraße 66",
-   "lat": 48.6966051,
-   "lon": 8.136889,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003718320-S",
-   "posted": "2026-09-16",
-   "desc": "Wir suchen für unsere Tapas Bar Torres mit mediterraner deutsch-spanischen A-la-carte-Küche im Zentrum von Bühl Food-Runner(m/w) auf Minijob - Basis - Essen austragen, Tische abräumen und sauber machen. - Arbeitszeit: nach Absprache Haben Sie Interesse? Dann bewerben Sie sich bitte schriftlich, per E-Mail oder telefonisch.",
-   "zeit": " / Teilzeit / Minijob",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 18.7,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Другое",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 53,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 9,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:25",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:25",
-        "min": 9
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 56
-     },
-     {
-      "kind": "велосипед",
-      "min": 118,
-      "changes": 0,
-      "km": 29.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 118
-       }
-      ],
-      "risky": false,
-      "score": 216
-     }
-    ],
-    "best": "транспорт",
-    "min": 53,
     "changes": 1
    },
    "status": "open",
