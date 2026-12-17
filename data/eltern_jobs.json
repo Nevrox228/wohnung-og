@@ -1,9 +1,182 @@
 {
- "generated": "2026-12-17T09:57",
+ "generated": "2026-12-17T11:13",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1306,
+ "count": 1307,
  "items": [
+  {
+   "id": "marina:ka_3601394846",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d) Minijob",
+   "firma": "Yourfirm GmbH & Co. KG",
+   "ort": "Schenkenzell",
+   "plz": "77773",
+   "street": "",
+   "lat": 48.3321386,
+   "lon": 8.3523189,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-minijob/3601394846-107-8529",
+   "posted": "2026-12-17",
+   "posted_time": "10:09",
+   "desc": "Reinigungskraft (m/w/d) Minijob STW Kautzmann GmbH html REINIGUNGSKRAFT (M/W/D)- FLEXIBLE ARBEITSZEITEN (AUCH VOR- /NACHMITTAGS MÖGLICH) - MINIJOB Die STW Kautzmann GmbH ist der führende Hersteller für Kurzfasern. Unsere mehr als 100-jährige Erfahrung und das breite Produktportfolio stellen sicher, dass wir unseren Kunden optimale Lösungen bieten. Durch unser Vertriebsnetzwerk finden die ausschließlich in Deutschland produzierten Fasern weltweit Anwendung. Arbeiten bei STW ist mehr als nur ein Job - wir wollen unsere Mitarbeiter langfristig binden und bieten Ihnen dafür die entsprechenden Entwicklungsmöglichkeiten. Zur Unterstützung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt einen REINIGUNGSKRAFT (M/W/D) - FLEXIBLE ARBEITSZEITEN (AUCH VOR- /NACHMITTAGS MÖGLICH) - MINIJOB Ihr Aufgabenfeld ● Reinigung und Pflege der Büroräume, Produktionsräume, Sanitäranlagen und Gemeinschaftsbereiche ● Auffüllen von Verbrauchsmaterialien (z. B. Seife, Handtücher) ● Ordnung und Sauberkeit sicherstellen Das zeichnet Sie aus ● Erfahrung im Bereich Reinigung ist von Vorteil, aber nicht zwingend erforderlich ● Zuverlässige, gründliche und eigenverantwortliche Arbeitsweise ● Freundliches Auftreten und Teamfähigkeit ● Grundlegende Deutschkenntnisse in Wort und Schrift Unser Angebot ● Sie erwartet eine umfassende Einarbeitung in unserem Unternehmen unterstützt durch Flexible Arbeitszeiten, die individuell abgestimmt werden können (auch vormittags möglich) ● Eine attraktive Bezahlung ● Bereitstellung von Arbeitskleidung ● Ein motiviertes und dynamisches Team ● Ein vielseitiges und verantwortungsvolles Aufgabenspektrum in einem erfolgreichen ● Unternehmen mit einer flachen Hierarchie Haben wir Ihr Interesse geweckt? Dann schicken Sie Ihre aussagekräftige Bewerbung unter Angabe der Referenznummer YF-55877 an: STW Kautzmann GmbH z.Hd.: Jeanette Klausien Aue 3, 77773 Schenkenzell Tel. 07836 570 ... ________________________________________ Klicken Sie einfach oben rechts auf den Bewerben-Button, oder kopieren Sie den folgenden Link in die URL-Zeile Ihres Browers, um auf die vollständige Stellenanzeige weitergeleitet zu werden: https://www.yourfirm.de/job/kleinanzeigen/YF-55877 ________________________________________ Noch mehr passende Jobs finden Sie auf www.yourfirm.de",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 29.7,
+   "de": "немного",
+   "de_txt": "Grundlegende Deutschkenntnisse in Wort und Schrift Unser Angebot",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2026-12-17T10:27",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 147,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 19,
+      "end_stop": "Vortal Abzw. Wittichen",
+      "dep": "05:21",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Alpirsbach Bahnhof",
+        "dep": "05:54",
+        "arr": "06:50",
+        "wait": 6,
+        "min": 56
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "60",
+        "from": "Alpirsbach Bahnhof",
+        "to": "Vortal Abzw. Wittichen",
+        "dep": "07:20",
+        "arr": "07:30",
+        "wait": 30,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Vortal Abzw. Wittichen",
+        "to": "работа",
+        "dep": "07:30",
+        "arr": "07:49",
+        "min": 19
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 153
+     },
+     {
+      "kind": "велосипед",
+      "min": 278,
+      "changes": 0,
+      "km": 69.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 278
+       }
+      ],
+      "risky": false,
+      "score": 536
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 739,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 713,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "17:41",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "17:41",
+        "min": 713
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 739
+     }
+    ],
+    "best": "транспорт",
+    "min": 147,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3601358011",
    "src": "Kleinanzeigen",
@@ -29683,7 +29856,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/konfektionierer-m-w-d-produktionsmitarbeiter-m-w-d-/3601428243-111-8746"
+   ],
    "person": "Марина"
   },
   {
@@ -30230,7 +30405,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/konfektionierer-m-w-d-produktionsmitarbeiter-m-w-d-/3601428243-111-8746"
+   ],
    "person": "mykyta"
   },
   {
