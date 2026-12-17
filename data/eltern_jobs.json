@@ -1,9 +1,1410 @@
 {
- "generated": "2026-12-17T11:13",
+ "generated": "2026-12-17T14:12",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1307,
+ "count": 1313,
  "items": [
+  {
+   "id": "marina:ba_10001-1004175077-S",
+   "src": "Jobbörse",
+   "title": "Alltagshelfer/in (m/w/d) – flexible Stelle in Deiner Nähe",
+   "firma": "ambria Stuttgart GmbH",
+   "ort": "Oberkirch",
+   "street": "",
+   "lat": 48.520369076,
+   "lon": 8.068269202,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175077-S",
+   "posted": "2026-12-17",
+   "desc": "**Alltagshelfer/in (m/w/d) bei der Alltagshilfe ambria** Jetzt bewerben unter: >>> [https://ambria.fillout.com/bewerbung](https://ambria.fillout.com/bewerbung) >> [https://ambria.fillout.com/bewerbung](https://ambria.fillout.com/bewerbung) <<< Hinweis: Wir nehmen Bewerbungen ausschließlich über dieses Formular an, bitte keine Anrufe, E-Mails oder Bewerbungen per Post. Wir melden uns, sobald Dein Bewerbungsbogen vorliegt.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 1.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 11,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 11
+       }
+      ],
+      "risky": false,
+      "score": 11
+     },
+     {
+      "kind": "транспорт",
+      "min": 28,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 15,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:26",
+      "arr": "07:54",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "07:26",
+        "arr": "07:34",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:34",
+        "arr": "07:40",
+        "wait": null,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:40",
+        "arr": "07:54",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 28
+     },
+     {
+      "kind": "пешком",
+      "min": 31,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 31
+       }
+      ],
+      "risky": false,
+      "score": 32
+     }
+    ],
+    "best": "велосипед",
+    "min": 11,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_10001-1004175223-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter in der Spülküche (m/w/d)",
+   "firma": "Winkelwaldklinik Nordrach GmbH",
+   "ort": "Nordrach",
+   "street": "Winkelwald 2-4",
+   "lat": 48.3961651,
+   "lon": 8.0726947,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175223-S",
+   "posted": "2026-12-17",
+   "desc": "Zur Verstärkung unseres Küchenteams suchen wir eine zuverlässige Spülkraft (m/w/d) in Teilzeit oder auf Minijob-Basis. Ihre Aufgaben: - Reinigung von Geschirr, Besteck und Küchenutensilien - Bedienung der Spülmaschine - Unterstützung bei allgemeinen Reinigungsarbeiten in der Küche - Einhaltung der Hygiene- und Sauberkeitsstandards Arbeitszeiten: - Montag bis Freitag - Jeweils von 10:00 bis 14:00 Uhr",
+   "zeit": " / Teilzeit / Minijob",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 15.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 5,
+      "end_stop": "Nordrach Grafenberg",
+      "dep": "05:21",
+      "arr": "07:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7132",
+        "from": "Biberach",
+        "to": "Zell am Harmersbach",
+        "dep": "06:36",
+        "arr": "06:41",
+        "wait": 29,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7131",
+        "from": "Zell am Harmersbach",
+        "to": "Nordrach Grafenberg",
+        "dep": "06:50",
+        "arr": "06:58",
+        "wait": 9,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nordrach Grafenberg",
+        "to": "работа",
+        "dep": "06:58",
+        "arr": "07:02",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 88,
+      "changes": 0,
+      "km": 21.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 88
+       }
+      ],
+      "risky": false,
+      "score": 156
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 278,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 252,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "19:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "19:15",
+        "min": 252
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 278
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_12384-990606063-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d)",
+   "firma": "Actief Personalmanagement GmbH Lahr",
+   "ort": "Friesenheim",
+   "street": "",
+   "lat": 48.378133736001,
+   "lon": 7.884557754,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606063-S",
+   "posted": "2026-12-17",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Wir suchen zuverlässige **Produktionsmitarbeiter (m/w/d)** für unseren namenhaften Kunden in **77948 Friesenheim-Schuttern**. - Auf- und Abstecken - Verpacken - Folieren #### Anforderung - Zuverlässigkeit - Gute Deutschkenntnisse - Bereitschaft zur 2- oder 3-Schichtarbeit - Eigenes Fahrzeug oder Wohnort in Friesenheim-Schuttern #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: lahr@actief-personal.de",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 22.4,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 92,
+      "changes": 1,
+      "min_wait": 29,
+      "walk_end": 7,
+      "end_stop": "Friesenheim Schule",
+      "dep": "05:21",
+      "arr": "06:54",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Friesenheim Schule",
+        "dep": "06:17",
+        "arr": "06:47",
+        "wait": 29,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Friesenheim Schule",
+        "to": "работа",
+        "dep": "06:47",
+        "arr": "06:54",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 95
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 203,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 177,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "09:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "09:55",
+        "min": 177
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 203
+     },
+     {
+      "kind": "велосипед",
+      "min": 127,
+      "changes": 0,
+      "km": 31.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 127
+       }
+      ],
+      "risky": false,
+      "score": 234
+     }
+    ],
+    "best": "транспорт",
+    "min": 92,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606005-S"
+   ],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_14471-SGBNLL0FMGGCVOYE-S",
+   "src": "Jobbörse",
+   "title": "Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.566645718,
+   "lon": 7.852487546,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-SGBNLL0FMGGCVOYE-S",
+   "posted": "2026-12-17",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Kehl suchen wir Dich als Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung Standort: Kehl Anstellungsart(en): Vollzeit Deine Aufgaben: - Montage von hydraulischen, pneumatischen und mechanischen Baugruppen sowie von Serienteilen - Nachbessern und Entgraten der gefertigten Teile - Bedienung, Wartung und Instandhaltung von Produktionsmaschinen - Sichtkontrolle und Qualitätsprüfung der montierten Teile inkl. Dokumentation Das bringst Du mit: - Erste Erfahrungen in der Produktion oder Montage - Fingerfertigkeit / Feinmotorik im Umgang mit Kleinteilen - Sorgfältige und genaue Arbeitsweise - Mobil mit Führerschein und PKW Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Abteilung(en): Montagemitarbeiter, Produktionsmitarbeiter Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 17.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3601462704",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft, Teilzeit, Mo - Fr, 5 - 11 Uhr oder 17 bis 21....",
+   "firma": "Stepstone",
+   "ort": "Rheinau",
+   "plz": "77866",
+   "street": "",
+   "lat": 48.6567433,
+   "lon": 7.9354027,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-teilzeit-mo-fr-5-11-uhr-oder-17-bis-21-/3601462704-109-8667",
+   "posted": "2026-12-17",
+   "posted_time": "11:29",
+   "desc": "Reinigungskraft, Teilzeit, Mo - Fr, 5 - 11 Uhr oder 17 bis 21.... bei Klüh Cleaning GmbH HIER BEWERBEN: https://www.stepstone.de/job/14895593/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- Aufgaben Profil Wir bieten View job here Reinigungskraft, Teilzeit, Mo - Fr, 5 - 11 Uhr oder 17 bis 21.30 Uhr (m/w/d) ● Teilzeit ● Am Erlenpark, 77866 Rheinau ● Mit Berufserfahrung ● 11.12.26 EUR 15 / Stunde Das familiengeführte Unternehmen Klüh Cleaning GmbH sucht ab sofort eine Reinigungskraft (m/w/d) in Teilzeit für sein Objekt WeberHaus GmbH & Co. KG in Rheinau-Linx. Arbeitszeit von Mo - Fr für entweder von 5.00 bis 11.00 Uhr morgens oder von 17.00 bis 21.30 Uhr abends. Werden auch Sie Teil des Klüh-Teams! Ihre Vorteile ● 30 Tage Urlaub/Jahr ● Direkteinstellung bei Klüh Cleaning GmbH - KEINE Zeitarbeit ● Pünktliche und sichere Vergütung nach Tarifvertrag ● Sicherer Arbeitsplatz in einem seit über 100 Jahren bestehenden Familienunternehmen ● Auch mit dem Bus erreichbar - Haltestelle \"Linx-Süd\" (Buslinie 301 von Kehl) ● Kostenloser Parkplatz ● Weiterbildungsmöglichkeiten an unserer TÜV-zertifizierten Klüh-Akademie ● Vergünstigte FitX-Mitgliedschaft deutschlandweit ohne Anmeldegebühr Ihre Aufgaben ● Reinigung von Büros ● Reinigung von Sanitärräumen ● Reinigung von Ausstellungsflächen Ihr Profil ● Erfahrung als Reinigungskraft von Vorteil ● Zuverlässigkeit ● Gute Deutschkenntnisse zur mühelosen Kommunikation mit Kollegen erforderlich ● Eigenes Fahrzeug zum Erreichen des Arbeitsplatzes von Vorteil Online bewerben Impressum | Datenschutzerklärung Powered by softgarden KLED1_DE",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.5,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse zur mühelosen Kommunikation mit Kollegen erforderlich",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 98,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 18,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:04",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 101
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 13,
+      "end_stop": "Freistett Seniorenzentrum",
+      "dep": "06:32",
+      "arr": "08:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Freistett Seniorenzentrum",
+        "dep": "07:48",
+        "arr": "07:49",
+        "wait": 2,
+        "min": 1
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Seniorenzentrum",
+        "to": "работа",
+        "dep": "07:49",
+        "arr": "08:01",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 21.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 303,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 277,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "10:24",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "10:24",
+        "min": 277
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 303
+     }
+    ],
+    "best": "транспорт",
+    "min": 98,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_12384-990606063-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d)",
+   "firma": "Actief Personalmanagement GmbH Lahr",
+   "ort": "Friesenheim",
+   "street": "",
+   "lat": 48.378133736001,
+   "lon": 7.884557754,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606063-S",
+   "posted": "2026-12-17",
+   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Wir suchen zuverlässige **Produktionsmitarbeiter (m/w/d)** für unseren namenhaften Kunden in **77948 Friesenheim-Schuttern**. - Auf- und Abstecken - Verpacken - Folieren #### Anforderung - Zuverlässigkeit - Gute Deutschkenntnisse - Bereitschaft zur 2- oder 3-Schichtarbeit - Eigenes Fahrzeug oder Wohnort in Friesenheim-Schuttern #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: lahr@actief-personal.de",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 22.4,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 92,
+      "changes": 1,
+      "min_wait": 29,
+      "walk_end": 7,
+      "end_stop": "Friesenheim Schule",
+      "dep": "05:21",
+      "arr": "06:54",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Friesenheim Schule",
+        "dep": "06:17",
+        "arr": "06:47",
+        "wait": 29,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Friesenheim Schule",
+        "to": "работа",
+        "dep": "06:47",
+        "arr": "06:54",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 95
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 203,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 177,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "09:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "09:55",
+        "min": 177
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 203
+     },
+     {
+      "kind": "велосипед",
+      "min": 127,
+      "changes": 0,
+      "km": 31.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 127
+       }
+      ],
+      "risky": false,
+      "score": 234
+     }
+    ],
+    "best": "транспорт",
+    "min": 92,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606005-S"
+   ],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_14471-SGBNLL0FMGGCVOYE-S",
+   "src": "Jobbörse",
+   "title": "Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung",
+   "firma": "Trio Personalmanagement GmbH",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.566645718,
+   "lon": 7.852487546,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-SGBNLL0FMGGCVOYE-S",
+   "posted": "2026-12-17",
+   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Kehl suchen wir Dich als Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung Standort: Kehl Anstellungsart(en): Vollzeit Deine Aufgaben: - Montage von hydraulischen, pneumatischen und mechanischen Baugruppen sowie von Serienteilen - Nachbessern und Entgraten der gefertigten Teile - Bedienung, Wartung und Instandhaltung von Produktionsmaschinen - Sichtkontrolle und Qualitätsprüfung der montierten Teile inkl. Dokumentation Das bringst Du mit: - Erste Erfahrungen in der Produktion oder Montage - Fingerfertigkeit / Feinmotorik im Umgang mit Kleinteilen - Sorgfältige und genaue Arbeitsweise - Mobil mit Führerschein und PKW Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Abteilung(en): Montagemitarbeiter, Produktionsmitarbeiter Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 17.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "Deiner Sprache",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10001-1004175223-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter in der Spülküche (m/w/d)",
+   "firma": "Winkelwaldklinik Nordrach GmbH",
+   "ort": "Nordrach",
+   "street": "Winkelwald 2-4",
+   "lat": 48.3961651,
+   "lon": 8.0726947,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004175223-S",
+   "posted": "2026-12-17",
+   "desc": "Zur Verstärkung unseres Küchenteams suchen wir eine zuverlässige Spülkraft (m/w/d) in Teilzeit oder auf Minijob-Basis. Ihre Aufgaben: - Reinigung von Geschirr, Besteck und Küchenutensilien - Bedienung der Spülmaschine - Unterstützung bei allgemeinen Reinigungsarbeiten in der Küche - Einhaltung der Hygiene- und Sauberkeitsstandards Arbeitszeiten: - Montag bis Freitag - Jeweils von 10:00 bis 14:00 Uhr",
+   "zeit": " / Teilzeit / Minijob",
+   "schicht": false,
+   "quer": true,
+   "who": "mykyta",
+   "km": 15.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-17T12:16",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 5,
+      "end_stop": "Nordrach Grafenberg",
+      "dep": "05:21",
+      "arr": "07:02",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7132",
+        "from": "Biberach",
+        "to": "Zell am Harmersbach",
+        "dep": "06:36",
+        "arr": "06:41",
+        "wait": 29,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7131",
+        "from": "Zell am Harmersbach",
+        "to": "Nordrach Grafenberg",
+        "dep": "06:50",
+        "arr": "06:58",
+        "wait": 9,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Nordrach Grafenberg",
+        "to": "работа",
+        "dep": "06:58",
+        "arr": "07:02",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 88,
+      "changes": 0,
+      "km": 21.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 88
+       }
+      ],
+      "risky": false,
+      "score": 156
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 278,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 252,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "14:36",
+      "arr": "19:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "14:47",
+        "arr": "15:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "15:03",
+        "arr": "19:15",
+        "min": 252
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 278
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3601394846",
    "src": "Kleinanzeigen",
@@ -112776,7 +114177,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/saisonkraft-m-w-d-fuer-die-gruenpflege-mit-10-0-wochenstunden/3601471200-123-8226"
+   ],
    "person": "Алексей"
   },
   {
@@ -114609,178 +116012,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_14471-PVOXJIG3WPE5IDXB-S",
-   "src": "Jobbörse",
-   "title": "Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Kehl",
-   "street": "",
-   "lat": 48.566645718,
-   "lon": 7.852487546,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-PVOXJIG3WPE5IDXB-S",
-   "posted": "2026-11-17",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Kehl suchen wir Dich als Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung Standort: Kehl Anstellungsart(en): Vollzeit Deine Aufgaben: - Montage von hydraulischen, pneumatischen und mechanischen Baugruppen sowie von Serienteilen - Nachbessern und Entgraten der gefertigten Teile - Bedienung, Wartung und Instandhaltung von Produktionsmaschinen - Sichtkontrolle und Qualitätsprüfung der montierten Teile inkl. Dokumentation Das bringst Du mit: - Erste Erfahrungen in der Produktion oder Montage - Fingerfertigkeit / Feinmotorik im Umgang mit Kleinteilen - Sorgfältige und genaue Arbeitsweise - Mobil mit Führerschein und PKW Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Abteilung(en): Montagemitarbeiter, Produktionsmitarbeiter Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 17.3,
-   "de": "?",
-   "de_txt": "",
-   "help": "Deiner Sprache",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-17T14:46",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 76,
-      "changes": 2,
-      "min_wait": 5,
-      "walk_end": 6,
-      "end_stop": "Neumühl Am Kinzigwehr",
-      "dep": "06:59",
-      "arr": "08:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Willstätt Rössel",
-        "dep": "07:34",
-        "arr": "07:55",
-        "wait": 8,
-        "min": 21
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7136",
-        "from": "Willstätt Rössel",
-        "to": "Neumühl Am Kinzigwehr",
-        "dep": "08:00",
-        "arr": "08:10",
-        "wait": 5,
-        "min": 10
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Neumühl Am Kinzigwehr",
-        "to": "работа",
-        "dep": "08:10",
-        "arr": "08:15",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 82
-     },
-     {
-      "kind": "велосипед",
-      "min": 84,
-      "changes": 0,
-      "km": 20.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 84
-       }
-      ],
-      "risky": false,
-      "score": 148
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 219,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 193,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "09:01",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "09:01",
-        "min": 193
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 219
-     }
-    ],
-    "best": "транспорт",
-    "min": 76,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_14471-HXJVCPYMGE52XLSH-S",
    "src": "Jobbörse",
    "title": "Verpacker (m/w/d)",
@@ -115113,178 +116344,6 @@
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12739-W80K7GTPZRG3YRSZ-S"
    ],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_14471-PVOXJIG3WPE5IDXB-S",
-   "src": "Jobbörse",
-   "title": "Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung",
-   "firma": "Trio Personalmanagement GmbH",
-   "ort": "Kehl",
-   "street": "",
-   "lat": 48.566645718,
-   "lon": 7.852487546,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14471-PVOXJIG3WPE5IDXB-S",
-   "posted": "2026-11-17",
-   "desc": "Wir sind Trio Personalmanagement— Dein regionaler Personaldienstleister Die gesamte Geschäftsführung, Mitarbeiterinnen und Mitarbeiter bringen langjährige Erfahrung in den Bereichen Arbeitnehmerüberlassung, Personalvermittlung, Vertrieb, Customer Service, Recruiting und Employee Care mit und leben Ihre Arbeit mit einer sehr ausgeprägten Dienstleistungsmentalität. Zur Unterstützung unseres Kunden in Kehl suchen wir Dich als Produktions- / Montagemitarbeiter (m/w/d) Baugruppenmontage & Serienfertigung Standort: Kehl Anstellungsart(en): Vollzeit Deine Aufgaben: - Montage von hydraulischen, pneumatischen und mechanischen Baugruppen sowie von Serienteilen - Nachbessern und Entgraten der gefertigten Teile - Bedienung, Wartung und Instandhaltung von Produktionsmaschinen - Sichtkontrolle und Qualitätsprüfung der montierten Teile inkl. Dokumentation Das bringst Du mit: - Erste Erfahrungen in der Produktion oder Montage - Fingerfertigkeit / Feinmotorik im Umgang mit Kleinteilen - Sorgfältige und genaue Arbeitsweise - Mobil mit Führerschein und PKW Unser Angebot: - Attraktive übertarifliche Bezahlung - Branchenzuschläge - Schichtzuschläge und Zulagen - Leichterer Einstieg in Deine Wunschbranche - Sprungbrett in die Direktanstellung beim Kunden - Einsätze in Wohnortnähe - Persönliche Betreuung durch das Trio-Team auch in Deiner Sprache (polnisch, mazedonisch, serbokroatisch, türkisch oder italienisch) Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine Bewerbung, Deinen Besuch im neuen Trio-Office in Rastatt oder auf ein Vorstellungsgespräch via WhatsApp Call. Besuche uns auch auf www.trio-personal.de, Facebook und Instagram Kontakt: Trio Personalmanagement Rappenstraße 8, 76437 Rastatt +49 7222 405 69 60 rastatt@trio-personal.de Abteilung(en): Montagemitarbeiter, Produktionsmitarbeiter Art(en) des Personalbedarfs: Neubesetzung Tarifvertrag: GVP",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 17.3,
-   "de": "?",
-   "de_txt": "",
-   "help": "Deiner Sprache",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-17T14:46",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 76,
-      "changes": 2,
-      "min_wait": 5,
-      "walk_end": 6,
-      "end_stop": "Neumühl Am Kinzigwehr",
-      "dep": "06:59",
-      "arr": "08:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7146",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Willstätt Rössel",
-        "dep": "07:34",
-        "arr": "07:55",
-        "wait": 8,
-        "min": 21
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7136",
-        "from": "Willstätt Rössel",
-        "to": "Neumühl Am Kinzigwehr",
-        "dep": "08:00",
-        "arr": "08:10",
-        "wait": 5,
-        "min": 10
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Neumühl Am Kinzigwehr",
-        "to": "работа",
-        "dep": "08:10",
-        "arr": "08:15",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 82
-     },
-     {
-      "kind": "велосипед",
-      "min": 84,
-      "changes": 0,
-      "km": 20.5,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 84
-       }
-      ],
-      "risky": false,
-      "score": 148
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 219,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 193,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "09:01",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "09:01",
-        "min": 193
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 219
-     }
-    ],
-    "best": "транспорт",
-    "min": 76,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
    "person": "mykyta"
   },
   {
@@ -136266,6 +137325,7 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-989367988-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606002-S",
     "https://www.jobware.de/job/kommissionierer-m-w-d-061862109"
    ],
    "person": "mykyta"
@@ -159491,7 +160551,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3589486093-247-8047",
     "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3592440857-247-8047",
-    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3597202552-247-8045"
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3597202552-247-8045",
+    "https://www.kleinanzeigen.de/s-anzeige/zeitungszusteller-w-m-d-zustelleraktiv-schwarzwald-/3601520924-247-8038"
    ],
    "person": "mykyta"
   },
@@ -194049,7 +195110,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-989367988-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-989367988-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-990606002-S"
    ],
    "person": "Марина"
   },
