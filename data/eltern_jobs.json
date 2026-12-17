@@ -1,9 +1,520 @@
 {
- "generated": "2026-12-17T07:02",
+ "generated": "2026-12-17T09:57",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1303,
+ "count": 1306,
  "items": [
+  {
+   "id": "marina:ka_3601358011",
+   "src": "Kleinanzeigen",
+   "title": "Tchibo Job im Supermarkt Minijob / Aushilfe / Nebenjob",
+   "firma": "TMS Trademarketing Service GmbH",
+   "ort": "Friesenheim",
+   "plz": "77948",
+   "street": "",
+   "lat": 48.3785759,
+   "lon": 7.8951348,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358011-107-8045",
+   "posted": "2026-12-17",
+   "posted_time": "09:16",
+   "desc": "Tchibo Job im Supermarkt in Friesenheim Minijob / Aushilfe / Nebenjob Der Job bei TMS: ⏰ Arbeitsort: 77948 Friesenheim ⏰ Arbeitstage: Mo+Di+Fr ⏰ Arbeitszeiten: Flexibel, montags bis spätestens 10 Uhr im Markt ⏰ Arbeitsbeginn: Ab sofort Was wir bieten: ✋ Unbefristeter Minijob ✋ Flexible Arbeitszeiten ✋ Wochenenden frei ✋ Pünktliche Bezahlung Aufgabengebiet: ✍️ Eigenständige Pflege der Tchibo-Markenwelt im Supermarkt ✍️ Bestücken der wöchentlich wechselnden Tchibo Non-Food Regalflächen ✍️ Auffüllen von Tchibo-Kaffee im Regal & an Zweitplatzierungen ✍️ Kontrolle von Qualität und Haltbarkeit ✍️ Dokumentation der Tätigkeiten per App Anforderungen: ✅ Keine Vorkenntnisse nötig - Einarbeitung inklusive ✅ Gute Deutschkenntnisse ✅ Smartphone mit Internet ✅ Zuverlässig, belastbar & freundlich ☘️ Klicke auf den „Bewerben“-Button, damit dich die zuständige Ansprechperson direkt kontaktieren kann. Wir begrüßen Bewerbungen aller Geschlechter und Hintergründe.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 21.8,
+   "de": "нужен",
+   "de_txt": "Einarbeitung inklusive ✅ Gute Deutschkenntnisse ✅ Smartphone mit Internet ✅ Zuverlässig, belastbar & freundlich ☘️ Klicke auf den „Bewerben“-Button, damit dich ",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-17T09:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 99,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 6,
+      "end_stop": "Oberweier Litzengrund",
+      "dep": "06:32",
+      "arr": "08:12",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "104",
+        "from": "Lahr (Schwarzw)",
+        "to": "Oberweier Litzengrund",
+        "dep": "07:38",
+        "arr": "08:06",
+        "wait": 22,
+        "min": 28
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberweier Litzengrund",
+        "to": "работа",
+        "dep": "08:06",
+        "arr": "08:12",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 105
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 214,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 188,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:07",
+        "min": 188
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 214
+     },
+     {
+      "kind": "велосипед",
+      "min": 130,
+      "changes": 0,
+      "km": 32.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 130
+       }
+      ],
+      "risky": false,
+      "score": 240
+     }
+    ],
+    "best": "транспорт",
+    "min": 99,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357983-107-18880"
+   ],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_16287-tmstr721054_177-S",
+   "src": "Jobbörse",
+   "title": "Tchibo Regalbetreuung / Warenpräsentation / Merchandising (m/w/d) Minijob",
+   "firma": "TMS Trademarketing Service GmbH",
+   "ort": "Friesenheim",
+   "street": "",
+   "lat": 48.378133736001,
+   "lon": 7.884557754,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr721054_177-S",
+   "posted": "2026-12-17",
+   "desc": "**Tchibo Regalbetreuung / Warenpräsentation / Merchandising (m/w/d) Minijob - Friesenheim** Die TMS-Gruppe mit Sitz in Offenbach am Main ist eine der führenden Trademarketing Agenturen in Deutschland. Im ausschließlichen Zentrum unseres Handelns stehen unsere Kunden, die wir in allen Bereichen der **klassischen Field Sales- und Marketingaktivitäten** unterstützen. Neben der cleveren Vernetzung von engagierten **Menschen** und konsequent digitalisierten **Vertriebsprozessen**, sind Geschwindigkeit, Flexibilität und maximale **Serviceorientierung** unsere zentralen **Leistungsversprechen**. **Dein Job bei TMS:** - **Arbeitsort:** 77948 Friesenheim - **Arbeitstage:** Mo+Di+Fr - **Arbeitszeiten:** Flexibel innerhalb der Marktöffnungszeiten, außer montags – an diesem Tag ist eine Anwesenheit im Markt bis spätestens 10 Uhr morgens erforderlich - **Arbeitsbeginn:** Ab sofort **Was wir bieten:** - Einen **unbefristeten Arbeitsvertrag** für langfristige Sicherheit - Einen **sicheren Arbeitsplatz** mit Zukunftsperspektive - **Flexible Arbeitszeiten** für eine ideale Vereinbarkeit von Beruf und Privatleben - **Freie Wochenenden** – keine Wochenendarbeit erforderlich - **Pünktliche** und **verlässliche Bezahlung** **Aufgabengebiet:** - Eigenständiges **Pflegen** der **Tchibo Markenwelt** im **Lebensmitteleinzelhandel** - Bestücken der **wöchentlich wechselnden** **Tchibo Non-Food** Regalflächen für eine optimale **Warenpräsentation** - Regelmäßiges **Auffüllen** von **Tchibo Kaffee** im Regal und an **Zweitplatzierungen**, um eine durchgehende Verfügbarkeit sicherzustellen - Fortlaufende **Kontrolle** der **Tchibo Produkte** auf Qualität und Haltbarkeit, um frische und makellose Ware zu gewährleisten - Effiziente und **unkomplizierte** **Dokumentation** deiner Tätigkeiten mithilfe einer App **Anforderungen:** - **Vorkenntnisse sind nicht erforderlich** – eine gründliche Einarbeitung erfolgt - **Gute Deutschkenntnisse in Wort und Schrift** - **Smartphone mit Internetzugang** zur Nutzung der Dokumentations-App - **Zuverlässigkeit, körperliche Belastbarkeit und ein freundliches Auftreten** Wir freuen uns auf deine **Onlinebewerbung**.",
+   "zeit": " / Minijob",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 22.4,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-17T09:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 92,
+      "changes": 1,
+      "min_wait": 29,
+      "walk_end": 7,
+      "end_stop": "Friesenheim Schule",
+      "dep": "05:21",
+      "arr": "06:54",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Friesenheim Schule",
+        "dep": "06:17",
+        "arr": "06:47",
+        "wait": 29,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Friesenheim Schule",
+        "to": "работа",
+        "dep": "06:47",
+        "arr": "06:54",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 95
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 203,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 177,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "09:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "09:55",
+        "min": 177
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 203
+     },
+     {
+      "kind": "велосипед",
+      "min": 127,
+      "changes": 0,
+      "km": 31.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 127
+       }
+      ],
+      "risky": false,
+      "score": 234
+     }
+    ],
+    "best": "транспорт",
+    "min": 92,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3601358011",
+   "src": "Kleinanzeigen",
+   "title": "Tchibo Job im Supermarkt Minijob / Aushilfe / Nebenjob",
+   "firma": "TMS Trademarketing Service GmbH",
+   "ort": "Friesenheim",
+   "plz": "77948",
+   "street": "",
+   "lat": 48.3785759,
+   "lon": 7.8951348,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358011-107-8045",
+   "posted": "2026-12-17",
+   "posted_time": "09:16",
+   "desc": "Tchibo Job im Supermarkt in Friesenheim Minijob / Aushilfe / Nebenjob Der Job bei TMS: ⏰ Arbeitsort: 77948 Friesenheim ⏰ Arbeitstage: Mo+Di+Fr ⏰ Arbeitszeiten: Flexibel, montags bis spätestens 10 Uhr im Markt ⏰ Arbeitsbeginn: Ab sofort Was wir bieten: ✋ Unbefristeter Minijob ✋ Flexible Arbeitszeiten ✋ Wochenenden frei ✋ Pünktliche Bezahlung Aufgabengebiet: ✍️ Eigenständige Pflege der Tchibo-Markenwelt im Supermarkt ✍️ Bestücken der wöchentlich wechselnden Tchibo Non-Food Regalflächen ✍️ Auffüllen von Tchibo-Kaffee im Regal & an Zweitplatzierungen ✍️ Kontrolle von Qualität und Haltbarkeit ✍️ Dokumentation der Tätigkeiten per App Anforderungen: ✅ Keine Vorkenntnisse nötig - Einarbeitung inklusive ✅ Gute Deutschkenntnisse ✅ Smartphone mit Internet ✅ Zuverlässig, belastbar & freundlich ☘️ Klicke auf den „Bewerben“-Button, damit dich die zuständige Ansprechperson direkt kontaktieren kann. Wir begrüßen Bewerbungen aller Geschlechter und Hintergründe.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 21.8,
+   "de": "нужен",
+   "de_txt": "Einarbeitung inklusive ✅ Gute Deutschkenntnisse ✅ Smartphone mit Internet ✅ Zuverlässig, belastbar & freundlich ☘️ Klicke auf den „Bewerben“-Button, damit dich ",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-17T09:03",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 99,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 6,
+      "end_stop": "Oberweier Litzengrund",
+      "dep": "06:32",
+      "arr": "08:12",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "104",
+        "from": "Lahr (Schwarzw)",
+        "to": "Oberweier Litzengrund",
+        "dep": "07:38",
+        "arr": "08:06",
+        "wait": 22,
+        "min": 28
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberweier Litzengrund",
+        "to": "работа",
+        "dep": "08:06",
+        "arr": "08:12",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 105
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 214,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 188,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:07",
+        "min": 188
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 214
+     },
+     {
+      "kind": "велосипед",
+      "min": 130,
+      "changes": 0,
+      "km": 32.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 130
+       }
+      ],
+      "risky": false,
+      "score": 240
+     }
+    ],
+    "best": "транспорт",
+    "min": 99,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357983-107-18880"
+   ],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ba_12489-44636098-1216-S",
    "src": "Jobbörse",
@@ -507,7 +1018,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-d6e7fe37-f50a-41d2--S"
+   ],
    "person": "Марина"
   },
   {
@@ -19945,7 +20458,11 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr718565_67-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr718565_67-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr721054_176-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr721054_58-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr721054_175-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/16287-tmstr721054_57-S"
    ],
    "person": "mykyta"
   },
@@ -40188,7 +40705,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3601293093-111-9030"
    ],
    "person": "Марина"
   },
@@ -40352,7 +40870,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3595927906-111-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3595927906-111-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3601293078-111-9032"
    ],
    "person": "Марина"
   },
@@ -90067,7 +90586,8 @@
    "status": "open",
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3592651904-111-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3595927927-111-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3595927927-111-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3601293098-111-9035"
    ],
    "person": "Марина"
   },
@@ -90523,7 +91043,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3586902102-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3587282270-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3592651808-247-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3595927814-247-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3595927814-247-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3601292989-247-9035"
    ],
    "person": "mykyta"
   },
@@ -105787,7 +106308,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/job-als-reinigungskraft-in-schutterwald-14-std-/3601324058-107-9032"
+   ],
    "person": "Марина"
   },
   {
@@ -106730,7 +107253,12 @@
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3576027200-107-8665",
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3582736373-107-8665",
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211359-107-8665",
-    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211353-107-8088"
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211353-107-8088",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358007-107-8666",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358000-107-8671",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357994-107-8671",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357092-107-8665",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357086-107-8088"
    ],
    "person": "Марина"
   },
@@ -128985,7 +129513,12 @@
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3582736434-107-8665",
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3582736427-107-8088",
     "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211359-107-8665",
-    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211353-107-8088"
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3595211353-107-8088",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358007-107-8666",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601358000-107-8671",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357994-107-8671",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357092-107-8665",
+    "https://www.kleinanzeigen.de/s-anzeige/tchibo-job-im-supermarkt-minijob-aushilfe-nebenjob/3601357086-107-8088"
    ],
    "person": "mykyta"
   },
@@ -148385,7 +148918,9 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3592650731-247-9039",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3592651810-247-9038",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595927828-247-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595926539-247-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595926539-247-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3601292996-247-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3601291890-247-9039"
    ],
    "person": "mykyta"
   },
@@ -148553,7 +149088,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3586973809-247-9032",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3587282256-247-9032",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3592651780-247-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3595927791-247-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3595927791-247-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3601292972-247-9032"
    ],
    "person": "mykyta"
   },
@@ -148826,7 +149362,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3586977240-247-9034",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3587282230-247-9034",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3592651771-247-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3595927775-247-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3595927775-247-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3601292960-247-9034"
    ],
    "person": "mykyta"
   },
@@ -148984,7 +149521,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3586902094-247-9030",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3587282259-247-9030",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3592651801-247-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3595927800-247-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3595927800-247-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3601292975-247-9030"
    ],
    "person": "mykyta"
   },
@@ -151614,7 +152152,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3586975924-111-9034",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3587282368-111-9034",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3592651874-111-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3595927897-111-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3595927897-111-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3601293072-111-9034"
    ],
    "person": "mykyta"
   },
@@ -151786,7 +152325,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587372465-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592753098-111-9039",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3595927936-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3595927936-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3601293104-111-9039"
    ],
    "person": "mykyta"
   },
@@ -151897,7 +152437,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3586976347-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3587282407-111-9035",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3592651904-111-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3595927927-111-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3595927927-111-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-appenweier-/3601293098-111-9035"
    ],
    "person": "mykyta"
   },
@@ -152065,7 +152606,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3586976066-111-9032",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3587282378-111-9032",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3592651889-111-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3595927906-111-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3595927906-111-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-schutterwald-/3601293078-111-9032"
    ],
    "person": "mykyta"
   },
@@ -152223,7 +152765,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3586903289-111-9030",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3587282388-111-9030",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3592651899-111-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3601293093-111-9030"
    ],
    "person": "mykyta"
   },
@@ -163881,7 +164424,8 @@
    "also_urls": [
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3580104795-111-9034",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3592651874-111-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3595927897-111-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3595927897-111-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-durbach-/3601293072-111-9034"
    ],
    "person": "Марина"
   },
@@ -164050,7 +164594,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3587372465-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592651915-111-9039",
     "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3592753098-111-9039",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3595927936-111-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3595927936-111-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-offenburg-/3601293104-111-9039"
    ],
    "person": "Марина"
   },
@@ -164222,7 +164767,9 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3592651810-247-9038",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3592650731-247-9039",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595927828-247-9038",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595926539-247-9039"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3595926539-247-9039",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3601292996-247-9038",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-/3601291890-247-9039"
    ],
    "person": "Марина"
   },
@@ -164389,7 +164936,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3580104731-247-9032",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3587282256-247-9032",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3592651780-247-9032",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3595927791-247-9032"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3595927791-247-9032",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-schutterwald-/3601292972-247-9032"
    ],
    "person": "Марина"
   },
@@ -164499,7 +165047,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3580104738-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3587282270-247-9035",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3592651808-247-9035",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3595927814-247-9035"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3595927814-247-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-appenweier-/3601292989-247-9035"
    ],
    "person": "Марина"
   },
@@ -164666,7 +165215,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3580104711-247-9034",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3587282230-247-9034",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3592651771-247-9034",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3595927775-247-9034"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3595927775-247-9034",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-durbach-/3601292960-247-9034"
    ],
    "person": "Марина"
   },
@@ -164823,7 +165373,8 @@
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3580104734-247-9030",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3587282259-247-9030",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3592651801-247-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3595927800-247-9030"
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3595927800-247-9030",
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-ortenberg-/3601292975-247-9030"
    ],
    "person": "Марина"
   },
