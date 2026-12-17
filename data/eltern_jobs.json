@@ -1,9 +1,170 @@
 {
- "generated": "2026-12-17T00:36",
+ "generated": "2026-12-17T01:50",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1302,
+ "count": 1303,
  "items": [
+  {
+   "id": "mykyta:ba_12489-44636098-1216-S",
+   "src": "Jobbörse",
+   "title": "Aushilfe (m/w/d) Minijob (8-10 Std./Woche)",
+   "firma": "Fressnapf Holding SE",
+   "ort": "Gengenbach",
+   "street": "Allmend 5",
+   "lat": 48.414303,
+   "lon": 8.0009417,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12489-44636098-1216-S",
+   "posted": "2026-12-17",
+   "desc": "Happier Pets. Happier People. Das bewegst du bei uns * Freundliche Begrüßung und Betreuung unserer Kunden * Zügiges und gewissenhaftes Kassieren * Effiziente Verräumung der Waren und MHD-Kontrollen * Unterstützung bei Lager- und Reinigungsarbeiten Das bringst du mit * Interesse am Einzelhandel und Freude am Kundenkontakt * Spaß an körperlicher Arbeit * Teamgeist * Schnelligkeit und Sorgfalt * Flexibilität * Auch als Quereinsteiger bist du willkommen Das bekommst du von uns * Deine Vergütung: Dein stündliches Grundgehalt beträgt mindestens €14,60*, zusätzliche Benefits können gewährt werden. * Einen sicheren Job * Eine sorgfältige Einarbeitung in deinen Aufgabenbereich * Attraktive Mitarbeiterrabatte auf unser Fressnapf Sortiment * Bezuschussung Dienstrad-Leasing und Jobticket an ausgewählten Fressnapf Standorten * Ein motiviertes, hilfsbereites Team *Das Einstiegsgehalt richtet sich nach objektiven, geschlechtsneutralen Kriterien wie einschlägiger Berufserfahrung, Komplexität der Position und erforderlichen Qualifikationen.",
+   "zeit": " / Teilzeit / Minijob",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 14.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "lechtsneutralen Kriterien wie einschlägiger Berufserfahrung, Komplexität der Position und erforderlichen Qualifikatione",
+   "prof": true,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-17T01:06",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 8,
+      "end_stop": "Reichenbach Abzweigung",
+      "dep": "06:32",
+      "arr": "07:39",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Reichenbach Abzweigung",
+        "dep": "07:10",
+        "arr": "07:31",
+        "wait": 11,
+        "min": 21
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Reichenbach Abzweigung",
+        "to": "работа",
+        "dep": "07:31",
+        "arr": "07:39",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 69
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 152,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 126,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "07:54",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "07:54",
+        "min": 126
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 152
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3600664874",
    "src": "Kleinanzeigen",
