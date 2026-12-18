@@ -1,9 +1,170 @@
 {
- "generated": "2026-12-18T13:08",
+ "generated": "2026-12-18T14:26",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1317,
  "items": [
+  {
+   "id": "alexey:ba_10001-1004182784-S",
+   "src": "Jobbörse",
+   "title": "Betonbohrer, Mauerer, Dachdecker, Landschaftsgärtner, Gerüstbauer, Facharbeiter Bau (m/w/d)",
+   "firma": "Diamantbohr GmbH",
+   "ort": "Offenburg",
+   "street": "An der Eich 13",
+   "lat": 48.4429387,
+   "lon": 7.935949,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004182784-S",
+   "posted": "2026-12-18",
+   "desc": "**Präzision im Beton - Stark im Team - Dein neuer Job im Bau!** ***Dabei gehören unter anderem folgende Aufgaben zu deinem Arbeitsalltag:*** - Durchführung und Unterstützung bei Betonbohr- und Betonsägearbeiten - Rückbauarbeiten mit modernen Robotern ***Deine Vorteile auf einen Blick:*** - Faire und überdurchschnittliche Bezahlung - Qualifikation zum „\\*\\*Bohr- und Sägefachmann/-frau (m/w/d)\\*\\*“ möglich - Sicherer Arbeitsplatz in einem starken Unternehmen mit Schweizer Mutterhaus Das bringst du mitHandwerkliches Geschick ist wichtiger als ein perfekter Lebenslauf. ***Du passt gut zu uns, wenn du:*** - eine Ausbildung im Bau oder Handwerk hast **und/oder** - bereits praktische Erfahrung im Bau oder Handwerk gesammelt hast - gerne praktisch arbeitest und mit anpackst - einen Führerschein der Klasse B besitzt - Deutsch Niveau mind. B1 besitzt ***Bewirb dich unkompliziert – ohne großen Aufwand*** Du musst uns nicht erst eine perfekte Bewerbung zusammenstellen. Schick uns einfach: - deine Kontaktdaten - deinen Lebenslauf oder - eine kurze Übersicht deiner letzten drei Arbeitgeber und deiner bisherigen Aufgaben Den Rest besprechen wir persönlich mit dir! **Klingt nach dir?** Dann bewirb dich jetzt und werde Teil unserer Bau-Community! Ihre Ansprechpartner Weitere Informationen erhalten Sie bei Herrn Manuel Hildebrandt, Handy: 0170 - 799 69 40. Gerne können Sie sich auch mit unserer Personalberatung, Personal Neuser Tel: 07628 800 668, in Verbindung setzen. Diamantbohr GmbH, An der Eich 13, 77656 Offenburg - Elgersweier Ihre online Bewerbung senden Sie an: manuel.hildebrandt@diamantbohr.com",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "alexey",
+   "km": 14.5,
+   "de": "нужен",
+   "de_txt": "Deutsch Niveau mind B1 besitzt",
+   "help": "",
+   "ru": "",
+   "prof_txt": "eine Ausbildung im Bau oder Handwerk hast",
+   "prof": true,
+   "agency": true,
+   "kind": "Garten- & Landschaftsbau",
+   "first_seen": "2026-12-18T13:38",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 55,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 8,
+      "end_stop": "Elgersweier W-v,-Siemens-Str.",
+      "dep": "06:32",
+      "arr": "07:28",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S8",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Elgersweier W-v,-Siemens-Str.",
+        "dep": "07:07",
+        "arr": "07:20",
+        "wait": 8,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Elgersweier W-v,-Siemens-Str.",
+        "to": "работа",
+        "dep": "07:20",
+        "arr": "07:28",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 58
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 90,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 64,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "08:03",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "08:03",
+        "min": 64
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 90
+     },
+     {
+      "kind": "велосипед",
+      "min": 92,
+      "changes": 0,
+      "km": 22.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 92
+       }
+      ],
+      "risky": false,
+      "score": 164
+     }
+    ],
+    "best": "транспорт",
+    "min": 55,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Алексей"
+  },
   {
    "id": "marina:ka_3602155771",
    "src": "Kleinanzeigen",
@@ -4515,6 +4676,350 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10000-1209059207-S",
+   "src": "Jobbörse",
+   "title": "Helfer (m/w/d) Produktion",
+   "firma": "Actief Personalmanagement GmbH Lahr",
+   "ort": "Lahr",
+   "street": "Rathausplatz 1",
+   "lat": 48.3385667,
+   "lon": 7.8718748,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209059207-S",
+   "posted": "2026-12-16",
+   "desc": "### Über uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. ### Aufgaben - Unterstützung bei der Maschinenbedienung - Verpacken und Etikettieren von Produkten - Qualitätskontrollen und Sichtprüfung von Fertigprodukten - Einhaltung von Sicherheits- und Hygienestandards ### Das bringst Du mit - Erste Erfahrung in der Produktion oder im Handwerk von Vorteil - Bereitschaft zur Schichtarbeit - Zuverlässigkeit und Teamfähigkeit - Selbstständige und sorgfältige Arbeitsweise - Gute Deutschkenntnisse sind von Vorteil ### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung ### Bewerbungsverfahren Email to: lahr@actief-personal.de",
+   "zeit": "",
+   "schicht": true,
+   "quer": false,
+   "who": "mykyta",
+   "km": 26.4,
+   "de": "немного",
+   "de_txt": "Gute Deutschkenntnisse sind von Vorteil",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-16T14:32",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 5,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:39",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:39",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 268,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 242,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:00",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:00",
+        "min": 242
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 268
+     },
+     {
+      "kind": "велосипед",
+      "min": 151,
+      "changes": 0,
+      "km": 37.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 151
+       }
+      ],
+      "risky": false,
+      "score": 282
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "marina:ba_10000-1209059207-S",
+   "src": "Jobbörse",
+   "title": "Helfer (m/w/d) Produktion",
+   "firma": "Actief Personalmanagement GmbH Lahr",
+   "ort": "Lahr",
+   "street": "Rathausplatz 1",
+   "lat": 48.3385667,
+   "lon": 7.8718748,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209059207-S",
+   "posted": "2026-12-16",
+   "desc": "### Über uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. ### Aufgaben - Unterstützung bei der Maschinenbedienung - Verpacken und Etikettieren von Produkten - Qualitätskontrollen und Sichtprüfung von Fertigprodukten - Einhaltung von Sicherheits- und Hygienestandards ### Das bringst Du mit - Erste Erfahrung in der Produktion oder im Handwerk von Vorteil - Bereitschaft zur Schichtarbeit - Zuverlässigkeit und Teamfähigkeit - Selbstständige und sorgfältige Arbeitsweise - Gute Deutschkenntnisse sind von Vorteil ### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung ### Bewerbungsverfahren Email to: lahr@actief-personal.de",
+   "zeit": "",
+   "schicht": true,
+   "quer": false,
+   "who": "marina",
+   "km": 26.4,
+   "de": "немного",
+   "de_txt": "Gute Deutschkenntnisse sind von Vorteil",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-16T11:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 5,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:39",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:39",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 268,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 242,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:00",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:00",
+        "min": 242
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 268
+     },
+     {
+      "kind": "велосипед",
+      "min": 151,
+      "changes": 0,
+      "km": 37.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 151
+       }
+      ],
+      "risky": false,
+      "score": 282
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
   },
   {
    "id": "marina:ka_3600664874",
@@ -103437,180 +103942,6 @@
    "person": "mykyta"
   },
   {
-   "id": "marina:ba_12384-985015101-S",
-   "src": "Jobbörse",
-   "title": "Helfer (m/w/d) Produktion",
-   "firma": "Actief Personalmanagement GmbH Lahr",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339735198,
-   "lon": 7.872018726,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-985015101-S",
-   "posted": "2026-11-20",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Bei unserem renommierten Kunden wartet eine abwechslungsreiche Tätigkeit als **Helfer (m/w/d) in der Produktion** auf Dich. Wir freuen uns auf deine Bewerbung! - Unterstützung bei der Maschinenbedienung - Verpacken und Etikettieren von Produkten - Qualitätskontrollen und Sichtprüfung von Fertigprodukten - Einhaltung von Sicherheits- und Hygienestandards #### Anforderung - Erste Erfahrung in der Produktion oder im Handwerk von Vorteil - Bereitschaft zur Schichtarbeit - Zuverlässigkeit und Teamfähigkeit - Selbstständige und sorgfältige Arbeitsweise - Gute Deutschkenntnisse sind von Vorteil #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: lahr@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 26.3,
-   "de": "немного",
-   "de_txt": "Gute Deutschkenntnisse sind von Vorteil",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-20T12:36",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209059207-S"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3547311759",
    "src": "Kleinanzeigen",
    "title": "Reinigungskraft (m/w/d)",
@@ -103786,180 +104117,6 @@
     "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3596818731-109-8047"
    ],
    "person": "Марина"
-  },
-  {
-   "id": "mykyta:ba_12384-985015101-S",
-   "src": "Jobbörse",
-   "title": "Helfer (m/w/d) Produktion",
-   "firma": "Actief Personalmanagement GmbH Lahr",
-   "ort": "Lahr",
-   "street": "",
-   "lat": 48.339735198,
-   "lon": 7.872018726,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12384-985015101-S",
-   "posted": "2026-11-20",
-   "desc": "#### Uber uns Als HOME OF THE PERFECT MATCH verfolgt ACTIEF die Mission, Menschen und Unternehmen zusammenzubringen, die wirklich zueinander passen. Fairness, Transparenz und Jobs mit echter Perspektive stehen dabei im Mittelpunkt unserer Arbeit. Als einer der größten Personaldienstleister Deutschlands, engagiert sich ACTIEF täglich an rund 80 Standorten bundesweit dafür, individuelle Potenziale zu erkennen und nachhaltige Verbindungen zu schaffen. #### Aufgaben Bei unserem renommierten Kunden wartet eine abwechslungsreiche Tätigkeit als **Helfer (m/w/d) in der Produktion** auf Dich. Wir freuen uns auf deine Bewerbung! - Unterstützung bei der Maschinenbedienung - Verpacken und Etikettieren von Produkten - Qualitätskontrollen und Sichtprüfung von Fertigprodukten - Einhaltung von Sicherheits- und Hygienestandards #### Anforderung - Erste Erfahrung in der Produktion oder im Handwerk von Vorteil - Bereitschaft zur Schichtarbeit - Zuverlässigkeit und Teamfähigkeit - Selbstständige und sorgfältige Arbeitsweise - Gute Deutschkenntnisse sind von Vorteil #### Benefits - Langfristige Beschäftigungsmöglichkeit in einem Unternehmen in der Region - Vielfältige Vergünstigungen und exklusive Mitarbeiterangebote über Corporate Benefits - Sehr gute Chancen auf eine spätere Übernahme und Festanstellung - Faire Bezahlung nach GVP-Tarif inklusive Urlaubs- und Weihnachtsgeld - Professionelle und persönliche Betreuung durch eine/n ACTIEF Ansprechpartner\\*in - Kostenfreie Vorsorgeuntersuchungen und gestellte Arbeitskleidung #### Bewerbungsverfahren Email to: lahr@actief-personal.de",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 26.3,
-   "de": "немного",
-   "de_txt": "Gute Deutschkenntnisse sind von Vorteil",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-20T12:36",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 66,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 3,
-      "end_stop": "Lahr Lammstraße",
-      "dep": "06:32",
-      "arr": "07:38",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Lammstraße",
-        "dep": "07:27",
-        "arr": "07:35",
-        "wait": 11,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Lammstraße",
-        "to": "работа",
-        "dep": "07:35",
-        "arr": "07:38",
-        "min": 3
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 72
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 266,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 240,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "10:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "10:58",
-        "min": 240
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 266
-     },
-     {
-      "kind": "велосипед",
-      "min": 146,
-      "changes": 0,
-      "km": 35.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 146
-       }
-      ],
-      "risky": false,
-      "score": 272
-     }
-    ],
-    "best": "транспорт",
-    "min": 66,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209059207-S"
-   ],
-   "person": "mykyta"
   },
   {
    "id": "marina:ka_3466153213",
@@ -111040,189 +111197,6 @@
     "best": "транспорт",
     "min": 66,
     "changes": 2
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_17907-44582012-1118-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Warenverräumung (m/w/d)",
-   "firma": "ALDI SÜD Dienstleistungs- SE & Co. oHG",
-   "ort": "Freudenstadt",
-   "street": "",
-   "lat": 48.477166,
-   "lon": 8.3960275,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17907-44582012-1118-S",
-   "posted": "2026-11-19",
-   "desc": "Einzelhandel EIN ARBEITGEBER, DER ZU DIR PASST Für rund 50.000 Mitarbeiter:innen sind wir nicht nur Händler, sondern auch ein verlässlicher und verantwortungsvoller Arbeitgeber. Als Erfinder des Discounts gehören wir, gemeinsam mit ALDI Nord, zu den führenden Lebensmitteleinzelhändlern in Deutschland. Dieser Unternehmenserfolg und die Beständigkeit der Branche geben uns die Grundlage, um unser Bestes zu geben und ein gutes Leben für alle zu ermöglichen. DAS BIETET DIR ALDI SÜD * Attraktives Gehalt (kein Minijob) * Urlaubs- und Weihnachtsgeld sowie Altersvorsorge und Zuschläge nach den vertraglichen Tarifregelungen, abhängig von der Dauer der Befristung * Sechs Wochen Urlaub pro Jahr * Minutengenaue Arbeitszeiterfassung * Obst, Gemüse und Getränke kostenlos am Arbeitsplatz * Rabatte bei zahlreichen Online-Shops und Fitnessstudios DAS SIND DEINE AUFGABEN * Verräumung der Waren (z.B. Aktionsartikel oder Obst und Gemüse) * Durchführung von Lager-, Reinigungs- und Inventurarbeiten * Beantwortung von Fragen unserer Kund:innen DAS BRINGST DU MIT * Verfügbarkeit zu folgenden Einsatzzeiten: montags bis samstags, an 3 bis 4 Tagen pro Woche, von 6-10 Uhr * Quereinsteiger:innen willkommen (auch ohne Ausbildung oder Erfahrung als Verkäuferin/Verkäufer) * Schnelligkeit und Sorgfalt * Spaß an körperlicher Arbeit * Flexibilität und Teamgeist",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 23.8,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Другое",
-   "first_seen": "2026-11-19T10:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 142,
-      "changes": 3,
-      "min_wait": 6,
-      "walk_end": 6,
-      "end_stop": "FDS Nordstadt",
-      "dep": "05:21",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS1",
-        "from": "Offenburg Bahnhof",
-        "to": "Freudenstadt Hauptbahnhof",
-        "dep": "05:54",
-        "arr": "07:09",
-        "wait": 6,
-        "min": 75
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE40",
-        "from": "Freudenstadt Hauptbahnhof",
-        "to": "Freudenstadt Stadtbahnhof",
-        "dep": "07:20",
-        "arr": "07:25",
-        "wait": 11,
-        "min": 5
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7787",
-        "from": "Freudenstadt Stadtbahnhof",
-        "to": "FDS Nordstadt",
-        "dep": "07:35",
-        "arr": "07:38",
-        "wait": 10,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "FDS Nordstadt",
-        "to": "работа",
-        "dep": "07:38",
-        "arr": "07:43",
-        "min": 6
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 151
-     },
-     {
-      "kind": "велосипед",
-      "min": 149,
-      "changes": 0,
-      "km": 36.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 149
-       }
-      ],
-      "risky": false,
-      "score": 278
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 655,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 629,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "16:17",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "16:17",
-        "min": 629
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 655
-     }
-    ],
-    "best": "транспорт",
-    "min": 142,
-    "changes": 3
    },
    "status": "open",
    "also_urls": [],
