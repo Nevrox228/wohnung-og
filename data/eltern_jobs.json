@@ -1,9 +1,505 @@
 {
- "generated": "2026-12-18T09:20",
+ "generated": "2026-12-18T10:35",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1314,
+ "count": 1316,
  "items": [
+  {
+   "id": "marina:ba_10000-1209086899-S",
+   "src": "Jobbörse",
+   "title": "Lagerist (m/w/d)",
+   "firma": "PARKER HANNIFIN MANUFACTURING GERMANY GMBH & CO. KG",
+   "ort": "Offenburg",
+   "street": "Robert-Bosch-Str. 22",
+   "lat": 48.4401128,
+   "lon": 7.9325426,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209086899-S",
+   "posted": "2026-12-18",
+   "desc": "**Wir suchen ab SOFORT: Lagerist (m/w/d)** **Was Sie erwartet:** - Warenannahme & -prüfung - Lagerung & Bestands führung - Kommissionierung & Verpackung - Warenausgang & Versand - Technik- & Gerätenutzung - Innerbetrieblicher Transport von Waren mit Flurförderfahrzeugen **Was Sie mitbringen sollten:** - Abgeschlossene Berufsausbildung, idealerweise als Fachkraft für Lagerlogistik (m/w/d) oder entsprechende Berufserfahrung in diesem Aufgabenbereich - Staplerschein - Gute EDV-Kenntnisse - Hohes Qualitätsbewusstsein und ausgeprägte Teamfähigkeit - Verantwortungsvolles und eigenständiges Arbeiten **Was wir Ihnen bieten:** - Hervoragende Sicherheitskultur - Arbeiten in einem großartigen Team - Diversität und Inklusion - Flexible Arbeitszeitengestaltung /Gleitzeit - Hauseigene Kantine - Aufstiegsmöglichkeiten - Kontinuierliche Weiterentwicklung - Leistungsorientierte Vergütung - Bezahlung angelehnt an den Metall-Tarif - Bonussystem und Gewinnbeteiligung Bei Interesse an dieser Position, bewerben Sie sich bitte mit Ihrem Lebenslauf. Ihre Bewerbung richten Sie bitte per Mail an: **Bewerbungen\\_OG@parker.com** oder telefonisch an +49 (0) 781/509 4212 Für Fragen steht Ihnen Nicolai Aukthun gerne zur Verfügung. Wir freuen uns auf Ihre Bewerbung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 14.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Staplerschein",
+   "prof": true,
+   "agency": false,
+   "kind": "Склад",
+   "first_seen": "2026-12-18T09:50",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 52,
+      "changes": 1,
+      "min_wait": 15,
+      "walk_end": 0,
+      "end_stop": "Elgersweier Hobart",
+      "dep": "05:21",
+      "arr": "06:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Elgersweier Hobart",
+        "dep": "06:03",
+        "arr": "06:14",
+        "wait": 15,
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 55
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 94,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 68,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "08:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "08:07",
+        "min": 68
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 94
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 52,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_19776-r23883-S",
+   "src": "Jobbörse",
+   "title": "Haushaltshilfe (m/w/d) – Quereinsteiger willkommen!",
+   "firma": "Agentur für Haushaltshilfe GmbH",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.69081642,
+   "lon": 8.155813322,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19776-r23883-S",
+   "posted": "2026-12-18",
+   "desc": "AGENTUR FÜR HAUSHALTSHILFE Die Nr. 1 für professionelle Haushaltshilfe und Alltagsbegleitung in Deutschland. Jeder hilfsbedürftige Mensch soll so lange wie möglich dort leben, wo er sich am wohlsten fühlt: Zuhause! Unser Betreuungsdienst geht über reine Haushaltshilfe hinaus: Wir schenken Zeit, Zuwendung und eine helfende Hand. Wir verbessern die Lebensqualität spürbar und entlasten Angehörige. Du möchtest etwas Sinnvolles tun? Dann bist du bei uns genau richtig! DAS BIETEN WIR DIR • Flexible (familienfreundliche) Arbeitszeiten – Werkstudent, Minijob und Teilzeit, Mo-Fr • Lohn Minijob: 15€/Std. (monatliche Verdienstgrenze 633€, entspricht 42 Std./Monat), Lohn Festanstellung: 17€/Std. • Fahrtkostenerstattung: 0,30€/km • Basishelferqualifikation • Corporate Benefits – Mitarbeiterrabatte mit exklusiven Vergünstigungen • Team-Events – wie Sommerfest und Weihnachtsfeier • Arbeitsklima – aufgeschlossenes, buntes und dynamisches Team & sinnvolle Arbeit • Rückenwind – vertrauliche und freiwillige digitale Unterstützung bei beruflichen und persönlichen Herausforderungen Nach der Probezeit: • Betriebliche Krankenzusatzversicherung – Gesundheitsbudget von 600€ pro Jahr für Teilzeit- und Vollzeitbeschäftigte (ausgenommen Minijobber) • Betriebliche Altersvorsorge – plus Arbeitgeberzuschuss • Deutschlandticket – als Jobticket (bezuschusst) • Jobbike DEINE ROLLE • Für Sauberkeit und Wohlbefinden sorgen – Staubwischen, Staubsaugen, Bodenwischen, Badezimmer- und Küchenreinigung sowie Bettwäsche wechseln • Frische Kleidung, wann immer sie gebraucht wird – Wäsche waschen und Bügeln • Damit immer alles Nötige im Haus ist – Einkaufsservice • Unterstützung von alten und pflegebedürftigen Menschen – den Tag gestalten und Freude bereiten • Gesunde Mahlzeiten – Essens- und Menüplanung • Damit der Tag Spaß macht – Unterstützung beim Ausführen von Hobbys • Unterstützung bei der Versorgung von Haustieren – Füttern, Gassi gehen etc. DAS BRINGST DU MIT • Ordnung, Organisation und Sauberkeit • Der Mensch steht für dich im Vordergrund und dein Herz schlägt für die Hilfe vor Ort • Erste Erfahrung im sozialen Bereich gesammelt ob als Pflegekraft, Haushaltshilfe oder Betreuungskraft, bei uns bist du willkommen! Auch als Hausfrau oder Hausmann kannst du bei uns neu durchstarten • Du möchtest dich beruflich umorientieren? Werde Teil des Teams, Quereinsteiger sind bei uns willkommen! Jetzt bewerben und Leben verändern!",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-18T09:50",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3602159015",
+   "src": "Kleinanzeigen",
+   "title": "Verpacker (m/w/d)",
+   "firma": "Stepstone",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/verpacker-m-w-d-/3602159015-109-9040",
+   "posted": "2026-12-18",
+   "posted_time": "10:26",
+   "desc": "Verpacker (m/w/d) bei MEIKO Maschinenbau GmbH & Co. KG HIER BEWERBEN: https://www.stepstone.de/job/14896307/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- MEIKO erfüllt das elementare Bedürfnis des Menschen nach Sauberkeit und Hygiene. Unsere Premiumtechnik zum Spülen, Reinigen und Desinfizieren arbeitet mit der Kraft der Idee und der Reinheit des Wassers. Unseren Beschäftigten bieten wir die Möglichkeit ihre individuellen Fähigkeiten in einem modernen und sicheren Umfeld anwenden und erweitern zu können. Eingebettet in unser wertegeleitetes Unternehmen haben sie damit beste Voraussetzungen für eigenverantwortliches Handeln und persönliche Weiterentwicklung. Willkommen bei MEIKO - die Quelle der Sauberkeit und Nachhaltigkeit, mit Raum für Visionen. Aufgaben ● Anfertigung von Paletten für den sicheren Transport ● Verpacken von Maschinen und Modulen unter Einhaltung unserer Qualitätsstandards ● Verladen von Paletten und Packstücken für den Versand ● Durchführung von Endmontagetätigkeiten Profil ● idealerweise Berufserfahrung in den genannten Tätigkeiten und im Umgang mit Holz ● Flexibilität und Zuverlässigkeit im Arbeitsalltag ● Freude an der Arbeit im Team und Bereitschaft zur Unterstützung in verschiedenen Bereichen Wir bieten ● Work-Life-Balance: 30 Tage Urlaub und eine 38,5-Stunden-Woche ● Sicherheit: die Sicherheit einer Stiftung als Eigentümerin des Unternehmens sowie ein global agierendes Unternehmen mit innovativen, sinnstiftenden Produkten ● Vergütung: eine attraktive Vergütung inklusive Urlaubs- und Weihnachtsgeld eine arbeitgeberfinanzierte betriebliche Altersvorsorge sowie weitere attraktive Benefits wie Bikeleasing, Mitarbeiterrabatte und eigene Ferienwohnungen ● Kultur: Wir sind MEIKOianer aus vollem Herzen und leben Teamgeist: #OneMEIKO ● Arbeitsplatz: moderne Produktion mit ergonomischen Arbeitsplätzen und sehr hohen Arbeitssicherheitsstandards ● Perspektiven/Entwicklungsmöglichkeiten: strukturierte Einarbeitung in die neue Aufgabe und verschiedene Weiterbildungsmöglichkeiten z. B. über unsere hauseigene MEIKO Academy ● Anbindung: gute Verkehrsanbindung durch Bahnhofsnähe sowie kostenlose Parkplätze ● Betriebsrestaurant: bezuschusste Mahlzeiten KLED1_DE",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Сортировка / упаковка",
+   "first_seen": "2026-12-18T09:50",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3602085893",
    "src": "Kleinanzeigen",
@@ -127051,167 +127547,6 @@
     ],
     "best": "транспорт",
     "min": 105,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_10000-1208150241-S",
-   "src": "Jobbörse",
-   "title": "Helfer/In - Bäcker/in (m/w/d)",
-   "firma": "Willi Lang Bäckerei Konditorei GmbH & Co. KG",
-   "ort": "Ortenberg",
-   "street": "Hauptstr. 49",
-   "lat": 48.448467,
-   "lon": 7.971354,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208150241-S",
-   "posted": "2026-10-05",
-   "desc": "## Wir backen seit Generationen für die Region – und freuen uns, wenn Du dabei bist. Bei uns beginnt der Tag, wenn es draußen noch still ist. Dann füllt sich die Backstube mit Leben, mit Wärme, mit dem Duft nach frischem Teig. Wir sind ein Familienbetrieb in fünfter Generation. Was hier entsteht, braucht Zeit. Ruhe. Und Menschen, die wissen, was sie tun. Wenn Du einer dieser Menschen werden willst – ob morgens am Ofen oder mit einem Lächeln an der Theke, dann bist Du bei uns genau richtig: ein verlässliches Team, eine moderne Arbeitsumgebung, flache Hierarchien und das gute Gefühl, etwas Sinnvolles zu tun – für die Region, für unsere Kunden und für Dich selbst. # Wir suchen Helfer/In - Bäcker (m/w/d) ## So gestaltest Du Deinen Tag bei uns - Du unterstützt unsere Backstube - Du gehst sorgsam mit unseren hochwertigen Rohstoffen um. - Du behältst unsere hohen Hygienestandards immer im Blick und setzt sie zuverlässig um. - Du hilfst mit bei der täglichen Pflege und Reinigung unserer Maschinen und hältst die Backstube sauber und hygienisch. ## So bringst Du Dich bei uns ein - Du liebst den Duft von frischem Gebäck am Morgen. - Du arbeitest sorgfältig, selbstständig und behältst auch in heißen Phasen einen kühlen Kopf. - Du hast ein gutes Gespür für Ordnung und Sauberkeit. - Du bist ein Teamplayer und packst mit an, wo Hilfe gebraucht wird. ## Wir wissen, was Du gibst. Und geben gern zurück. Das erwartet Dich in unserer Backstube: ### Arbeit, die sich lohnt Neben einer fairen Bezahlung sind bei uns Weihnachtsgeld und Mitarbeiterrabatte selbstverständlich. ### Betriebliche Altersvorsorge Wir unterstützen Dich mit einer betrieblichen Altersvorsorge und Krankenversicherung – damit Du auch in Zukunft gut aufgestellt bist. ### Ein sicherer Arbeitsplatz Als Familienbetrieb mit Tradition und Zukunft stehen wir für Stabilität – auch in unruhigen Zeiten. ### Individuelle Arbeitspläne Wir planen mit Dir, nicht über deinen Kopf hinweg. Weil das Leben eben nicht immer nach Schema F läuft. ### Raum zum Wachsen Bei uns kannst Du Dich fachlich weiterentwickeln – und als Mensch Teil eines starken Teams werden. ### Dein eigenes Jobrad Über das Jobrad-Leasing kannst Du Dir ein Fahrrad oder E-Bike zulegen – günstig, nachhaltig und steuerlich gefördert. ### Ein gutes Miteinander In der Backstube läuft nichts ohne Teamarbeit. Wir sind offen, helfen einander und packen gemeinsam an – unkompliziert und auf Augenhöhe. ### Feste und Firmenevents Ob Sommerfest oder Weihnachtsfeier – wir nehmen uns Zeit, um gemeinsam zu feiern. ### Über uns Langs Backstube ist eine familiengeführte Handwerksbäckerei in Ortenberg – seit 1896 und mittlerweile in fünfter Generation. Wir backen täglich frisch für die Region Offenburg. Dabei setzen wir auf alte Rezepte, natürliche Zutaten und echtes handwerkliches Können. Unsere Backwaren entstehen mit Zeit, Sorgfalt und modernen Techniken – ganz ohne industrielle Teiglinge oder Fertigmischungen. Regionalität, Qualität und ein respektvoller Umgang im Team sind für uns selbstverständlich. ## Du hast Fragen oder brauchst weitere Informationen? Dann melde Dich bei uns! Dein Ansprechpartner ist: ##### **Joachim Lang** Telefon: [+49 781 325 65](tel:004978132565) E-Mail: [karriere@langs-backstube.de](mailto:karriere@langs-backstube.de) Bewerbung gerne über unsere Homepage: https://www.langs-backstube.de/jobs-ausbildung/baecker-m-w-d",
-   "zeit": "Vollzeit / Teilzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "mykyta",
-   "km": 12.3,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 49,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 1,
-      "end_stop": "Ortenberg Schloß/Freudental",
-      "dep": "06:32",
-      "arr": "07:22",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7134",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Ortenberg Schloß/Freudental",
-        "dep": "07:10",
-        "arr": "07:21",
-        "wait": 11,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Ortenberg Schloß/Freudental",
-        "to": "работа",
-        "dep": "07:21",
-        "arr": "07:22",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 52
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 81,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 55,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:42",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:42",
-        "min": 55
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 81
-     },
-     {
-      "kind": "велосипед",
-      "min": 81,
-      "changes": 0,
-      "km": 19.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 81
-       }
-      ],
-      "risky": false,
-      "score": 142
-     }
-    ],
-    "best": "транспорт",
-    "min": 49,
     "changes": 1
    },
    "status": "open",
