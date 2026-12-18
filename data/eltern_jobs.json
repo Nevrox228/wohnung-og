@@ -1,9 +1,322 @@
 {
- "generated": "2026-12-18T01:04",
+ "generated": "2026-12-18T09:20",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1313,
+ "count": 1314,
  "items": [
+  {
+   "id": "marina:ka_3602085893",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d) Vollzeit im Privathaushalt in Offenburg -",
+   "firma": "BITE GmbH",
+   "ort": "Offenburg",
+   "plz": "77654",
+   "street": "",
+   "lat": 48.4755964,
+   "lon": 7.9828459,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-vollzeit-im-privathaushalt-in-offenburg-/3602085893-109-9038",
+   "posted": "2026-12-18",
+   "posted_time": "08:38",
+   "desc": "Wasserle GmbH Reinigungskraft (m/w/d) Vollzeit im Privathaushalt in Offenburg - inkl. Wohnung Einsatzort: 77654 Offenburg | Vollzeit (40 Std./Woche) | Wohnung verfügbar Wir suchen dich! Reinigungskraft (m/w/d) für einen gepflegten Privathaushalt. Für diese Stelle können wir dir ein 1-Zimmer-Apartment in 77749 Hohberg für 500,00 € monatlich anbieten. Reinigungskraft (m/w/d) Vollzeit im Privathaushalt in Offenburg - inkl. Wohnung Aufgaben: - Reinigung und Pflege der Wohnräume (z. B. Böden, Oberflächen, Möbel) - Gründliche Reinigung von Küche und Badezimmern - Reinigung von Fluren, Treppen und Eingangsbereichen - Sorgfältiger Umgang mit Einrichtung und Wertgegenständen - Einhaltung der vereinbarten Reinigungsabläufe Fähigkeiten: - Reinigung und Pflege der Wohnräume (z. B. Böden, Oberflächen, Möbel) - Gründliche Reinigung von Küche und Badezimmern - Reinigung von Fluren, Treppen und Eingangsbereichen - Sorgfältiger Umgang mit Einrichtung und Wertgegenständen - Einhaltung der vereinbarten Reinigungsabläufe Wasserle GmbH: - Sicherer Arbeitsplatz in Vollzeit - Stundenlohn von 17,00 € - 1-Zimmer-Apartment in Hohberg für 500,00 € im Monat - Weiterbildung (Schulungen, ...) - Arbeitskleidung und alle Reinigungsmittel werden gestellt Kontakt: Du arbeitest gründlich, diskret und magst ein gepflegtes Zuhause? Dann melde dich bei uns! Schick uns deine Bewerbung! Markus Wasserle freut sich auf deine Bewerbung, gern auch telefonisch unter 0176 15506500. ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖ Bewerbungsformular: https://s.b-ite.com/2g6ex (kopieren Sie die gewünschte URL einfach in die Adressleiste Ihres Browsers) ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 9.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-18T01:34",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 1,
+      "min_wait": 16,
+      "walk_end": 4,
+      "end_stop": "Zell-Weierbach Abtsberghalle",
+      "dep": "06:32",
+      "arr": "07:31",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Offenburg",
+        "line": "S1",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Zell-Weierbach Abtsberghalle",
+        "dep": "07:15",
+        "arr": "07:28",
+        "wait": 16,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Zell-Weierbach Abtsberghalle",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:31",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 62
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 68,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 42,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:29",
+        "min": 42
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 68
+     },
+     {
+      "kind": "велосипед",
+      "min": 66,
+      "changes": 0,
+      "km": 16.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 66
+       }
+      ],
+      "risky": false,
+      "score": 112
+     }
+    ],
+    "best": "транспорт",
+    "min": 59,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_10000-1209086899-S",
+   "src": "Jobbörse",
+   "title": "Lagerist (m/w/d)",
+   "firma": "PARKER HANNIFIN MANUFACTURING GERMANY GMBH & CO. KG",
+   "ort": "Offenburg",
+   "street": "Robert-Bosch-Str. 22",
+   "lat": 48.4401128,
+   "lon": 7.9325426,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209086899-S",
+   "posted": "2026-12-18",
+   "desc": "**Wir suchen ab SOFORT: Lagerist (m/w/d)** **Was Sie erwartet:** - Warenannahme & -prüfung - Lagerung & Bestands führung - Kommissionierung & Verpackung - Warenausgang & Versand - Technik- & Gerätenutzung - Innerbetrieblicher Transport von Waren mit Flurförderfahrzeugen **Was Sie mitbringen sollten:** - Abgeschlossene Berufsausbildung, idealerweise als Fachkraft für Lagerlogistik (m/w/d) oder entsprechende Berufserfahrung in diesem Aufgabenbereich - Staplerschein - Gute EDV-Kenntnisse - Hohes Qualitätsbewusstsein und ausgeprägte Teamfähigkeit - Verantwortungsvolles und eigenständiges Arbeiten **Was wir Ihnen bieten:** - Hervoragende Sicherheitskultur - Arbeiten in einem großartigen Team - Diversität und Inklusion - Flexible Arbeitszeitengestaltung /Gleitzeit - Hauseigene Kantine - Aufstiegsmöglichkeiten - Kontinuierliche Weiterentwicklung - Leistungsorientierte Vergütung - Bezahlung angelehnt an den Metall-Tarif - Bonussystem und Gewinnbeteiligung Bei Interesse an dieser Position, bewerben Sie sich bitte mit Ihrem Lebenslauf. Ihre Bewerbung richten Sie bitte per Mail an: **Bewerbungen\\_OG@parker.com** oder telefonisch an +49 (0) 781/509 4212 Für Fragen steht Ihnen Nicolai Aukthun gerne zur Verfügung. Wir freuen uns auf Ihre Bewerbung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 14.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Staplerschein",
+   "prof": true,
+   "agency": false,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-18T01:34",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 52,
+      "changes": 1,
+      "min_wait": 15,
+      "walk_end": 0,
+      "end_stop": "Elgersweier Hobart",
+      "dep": "05:21",
+      "arr": "06:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Elgersweier Hobart",
+        "dep": "06:03",
+        "arr": "06:14",
+        "wait": 15,
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 55
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 94,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 68,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "08:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "08:07",
+        "min": 68
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 94
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 52,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "mykyta:ka_3601677890",
    "src": "Kleinanzeigen",
@@ -125808,7 +126121,6 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-363991900046e62f-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-163991900046e62f-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-709011900046e62f-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-222390900046e62f-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14048-938113900046e62f-S"
    ],
    "person": "mykyta"
@@ -200631,189 +200943,6 @@
     "best": "велосипед",
     "min": 138,
     "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ba_19776-r21891-S",
-   "src": "Jobbörse",
-   "title": "Haushaltshilfe (m/w/d) – Quereinsteiger willkommen!",
-   "firma": "Agentur für Haushaltshilfe GmbH",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.691287219,
-   "lon": 8.151568768,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19776-r21891-S",
-   "posted": "2026-09-18",
-   "desc": "AGENTUR FÜR HAUSHALTSHILFE Die Nr. 1 für professionelle Haushaltshilfe und Alltagsbegleitung in Deutschland. Jeder hilfsbedürftige Mensch soll so lange wie möglich dort leben, wo er sich am wohlsten fühlt: Zuhause! Unser Betreuungsdienst geht über reine Haushaltshilfe hinaus: Wir schenken Zeit, Zuwendung und eine helfende Hand. Wir verbessern die Lebensqualität spürbar und entlasten Angehörige. Du möchtest etwas Sinnvolles tun? Dann bist du bei uns genau richtig! DAS BIETEN WIR DIR • Flexible (familienfreundliche) Arbeitszeiten – Werkstudent, Minijob und Teilzeit, Mo-Fr • Lohn Minijob: 15€/Std. (monatliche Verdienstgrenze 603€, entspricht 40 Std./Monat), Lohn Festanstellung: 17€/Std. • Fahrtkostenerstattung: 0,30€/km • Basishelferqualifikation • Betriebliche Krankenzusatzversicherung – Gesundheitsbudget von 600€ pro Jahr (nach Probezeit) • Betriebliche Altersvorsorge – plus Arbeitgeberzuschuss (nach Probezeit) • Deutschlandticket – als Jobticket • Jobbike • Corporate Benefits – Mitarbeiterrabatte mit exklusiven Vergünstigungen • Team-Events – wie Sommerfest und Weihnachtsfeier • Arbeitsklima – aufgeschlossenes, buntes und dynamisches Team & sinnvolle Arbeit DEINE ROLLE • Für Sauberkeit und Wohlbefinden sorgen – Staubwischen, Staubsaugen, Bodenwischen, Badezimmer- und Küchenreinigung sowie Bettwäsche wechseln • Frische Kleidung, wann immer sie gebraucht wird – Wäsche waschen und Bügeln • Damit immer alles Nötige im Haus ist – Einkaufsservice • Unterstützung von alten und pflegebedürftigen Menschen – den Tag gestalten und Freude bereiten • Gesunde Mahlzeiten – Essens- und Menüplanung • Damit der Tag Spaß macht – Unterstützung beim Ausführen von Hobbys • Unterstützung bei der Versorgung von Haustieren – Füttern, Gassi gehen etc. DAS BRINGST DU MIT • Ordnung, Organisation und Sauberkeit • Der Mensch steht für dich im Vordergrund und dein Herz schlägt für die Hilfe vor Ort • Erste Erfahrung im sozialen Bereich gesammelt ob als Pflegekraft, Haushaltshilfe oder Betreuungskraft, bei uns bist du willkommen! Auch als Hausfrau oder Hausmann kannst du bei uns neu durchstarten • Du möchtest dich beruflich umorientieren? Werde Teil des Teams, Quereinsteiger sind bei uns willkommen! Jetzt bewerben und Leben verändern!",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
    },
    "status": "open",
    "also_urls": [],
