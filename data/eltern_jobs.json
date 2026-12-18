@@ -1,9 +1,182 @@
 {
- "generated": "2026-12-18T10:35",
+ "generated": "2026-12-18T11:52",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1316,
+ "count": 1317,
  "items": [
+  {
+   "id": "marina:ka_3602155771",
+   "src": "Kleinanzeigen",
+   "title": "Mitarbeiter (m/w/d) im Bereich Kanalreinigung",
+   "firma": "Stepstone",
+   "ort": "Biberach",
+   "plz": "77781",
+   "street": "",
+   "lat": 48.3322296,
+   "lon": 8.0108583,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-m-w-d-im-bereich-kanalreinigung/3602155771-109-8049",
+   "posted": "2026-12-18",
+   "posted_time": "10:23",
+   "desc": "Mitarbeiter (m/w/d) im Bereich Kanalreinigung bei Stadt Biberach an der Riß HIER BEWERBEN: https://www.stepstone.de/job/14895735/application/redirection?cid=Partner_kleinanzeigendirekt___ST-T --------------------- Die Große Kreisstadt Biberach an der Riß (rund 35 000 Einwohner) ist eine reiz­volle Hochschulstadt mit großer Wirt­schafts­kraft und viel­fältigem, anspruchs­vollem Kultur­leben im Herzen Oberschwabens. Es sind sämtliche Kinder­betreuungs­einrichtungen, Schul­arten und moderne Freizeit­einrichtungen in weit über­durch­schnittlicher Qualität vor Ort. In unserem Baubetriebsamt ist folgende Stelle unbefristet zu besetzen: Mitarbeiter (m/w/d) im Bereich Kanalreinigung in Vollzeit Aufgaben ● Reinigen und Unterhalten von Abwasserkanälen und abwassertechnischen Anlagen ● Sinkkastenreinigung ● Mitarbeit im Winterdienst ● Unterstützung bei weiteren Aufgaben, beispielsweise am Schützenfest Profil ● Eine abgeschlossene Ausbildung als Fachkraft für Rohr-, Kanal- und Industrieservice, als Kanalbauer (m/w/d), Straßenbauer (m/w/d), Straßenwärter (m/w/d), Berufskraftfahrer (m/w/d) oder eine vergleichbare handwerkliche Qualifikation ● Führerschein der Klasse C, idealerweise CE, oder die Bereitschaft, diesen auf Kosten des Arbeitgebers zu erwerben ● Bereitschaft zu Arbeiten außerhalb der regulären Dienstzeit Wir bieten ● Eine sichere und unbefristete Beschäftigung nach TVöD bis Entgelt­gruppe 6, zusätzlich Erschwernis­zuschläge ● Ein umfassendes Personalentwicklungskonzept mit fachlichen und persönlichen Fort- und Weiter­bildungsmög­lichkeiten ● Ein attraktives Gesundheitsmanagement mit Fitnesskursen, Präventions­maßnahmen und Vergünstigungen, einen Zuschuss zum Jobticket und JobRad, flexible Beschäftigungs­modelle zur Verein­barkeit von Beruf und Familie ● Eine zusätzliche Altersvorsorge des öffentlichen Dienstes KLED1_DE",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 22.7,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Eine abgeschlossene Ausbildung als Fachkraft für Rohr-, Kanal- und Industrieservice, als K",
+   "prof": true,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2026-12-18T11:05",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 29,
+      "end_stop": "Biberach Volksbank",
+      "dep": "07:23",
+      "arr": "09:03",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:23",
+        "arr": "07:34",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "07:34",
+        "arr": "07:43",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Gengenbach",
+        "dep": "07:49",
+        "arr": "08:03",
+        "wait": 6,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Gengenbach Bahnhofstraße",
+        "to": "Biberach Volksbank",
+        "dep": "08:18",
+        "arr": "08:35",
+        "wait": 15,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Biberach Volksbank",
+        "to": "работа",
+        "dep": "08:35",
+        "arr": "09:03",
+        "min": 29
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 135,
+      "changes": 0,
+      "km": 33.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 135
+       }
+      ],
+      "risky": false,
+      "score": 250
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 300,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 274,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "13:36",
+      "arr": "18:37",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "13:36",
+        "arr": "13:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "13:47",
+        "arr": "14:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "14:03",
+        "arr": "18:37",
+        "min": 274
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 300
+     }
+    ],
+    "best": "транспорт",
+    "min": 100,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ba_10000-1209086899-S",
    "src": "Jobbörse",
@@ -2975,7 +3148,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-teilzeit-mo-fr-5-11-uhr-oder-17-bis-21-/3602162212-109-8667"
+   ],
    "person": "Марина"
   },
   {
