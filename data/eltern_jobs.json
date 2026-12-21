@@ -1,9 +1,159 @@
 {
- "generated": "2026-12-21T16:07",
+ "generated": "2026-12-21T19:37",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1311,
+ "count": 1307,
  "items": [
+  {
+   "id": "mykyta:ba_14385-403-2672319-26-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer Lagerhelfer (m/w/d)",
+   "firma": "ARWA Personaldienstleistungen GmbH",
+   "ort": "Appenweier",
+   "street": "",
+   "lat": 48.542563334,
+   "lon": 7.990583587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-403-2672319-26-S",
+   "posted": "2026-12-21",
+   "desc": "Starte jetzt erfolgreich bei uns als Kommissionierer Lagerhelfer (m/w/d) im Rahmen der Arbeitnehmerüberlassung durch! Freue Dich auf eine attraktive Vergütung: 15,33 € pro Stunde! Dein neuer Job ist in Vollzeit in Appenweier im Bereich Lager & Logistik. Deine Vorteile in diesem Job - Abschlagszahlungen - Arbeitsplatz in einem modernen Unternehmen - Freundliche und sympathische Kollegen/innen vor Ort - Übertarifliche Bezahlung Diese Aufgaben erwarten Dich - Kommissionieren von Versandaufträgen - Ware Scannen - Führen von Flurförderfahrzeugen - Allgemeine Kommissioniertätigkeiten - Tätigkeiten im Warenein-/ausgang - Palettieren - Warenbereitstellung - Be- und Entladung von LKW`s - Retourenbearbeitung - Einhaltung von QM-Richtlinien Du bringst diese Kenntnisse und Fähigkeiten mit - Deutsch (A1-A2 / Grundkenntnisse) - Berufseinsteiger - Organisationsfähigkeit - Zuverlässigkeit - Sorgfalt/Genauigkeit - Teamfähigkeit - Zielstrebigkeit/Ergebnisorientierung Du hast noch Fragen zum Job? Kontaktiere uns unter 0721 / 9 84 75 - 0 oder per E-Mail an karlsruhe@arwa.de von Montag bis Donnerstag zwischen 08:00 und 17:00 Uhr und am Freitag zwischen 08:00 und 15:00 Uhr, oder besuche uns persönlich in der Niederlassung. Mit Deiner Bewerbung erklärst Du Dich mit den Datenschutzrichtlinien der Firma ARWA Personaldienstleistungen GmbH einverstanden (zu finden auf unserer Homepage unter „Datenschutz“).",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 6.8,
+   "de": "немного",
+   "de_txt": "Deutsch (A1-A2 / Grundkenntnisse)",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-21T16:37",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 34,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 13,
+      "end_stop": "Appenweier Oberkircher Straße",
+      "dep": "23:37",
+      "arr": "00:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "23:37",
+        "arr": "23:44",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Appenweier Oberkircher Straße",
+        "dep": "23:44",
+        "arr": "23:58",
+        "wait": null,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier Oberkircher Straße",
+        "to": "работа",
+        "dep": "23:58",
+        "arr": "00:10",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 34
+     },
+     {
+      "kind": "велосипед",
+      "min": 38,
+      "changes": 0,
+      "km": 9.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 38
+       }
+      ],
+      "risky": false,
+      "score": 56
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 145,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 119,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "07:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "07:46",
+        "min": 119
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 145
+     }
+    ],
+    "best": "транспорт",
+    "min": 34,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10001-1004191089-S",
    "src": "Jobbörse",
@@ -25502,6 +25652,160 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3595927917",
+   "src": "Kleinanzeigen",
+   "title": "Produktionshelfer (m/w/d) (Ortenberg)",
+   "firma": "JOB RACCOON",
+   "ort": "Ortenberg",
+   "plz": "77799",
+   "street": "",
+   "lat": 48.4494408,
+   "lon": 7.9720423,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030",
+   "posted": "2026-12-11",
+   "posted_time": "05:05",
+   "desc": "JOBRACCOON sucht: Produktionshelfer (m/w/d) JETZT BEWERBEN unter www.jobraccoon.de/stellenangebot/?id=a1WbG000002fUinUAE&utm_source=kleinanzeigen&timepartner_medium=jobraccoon&timepartner_source=kleinanzeigen ___________________________________________ Möchtest du im Raum Ortenberg als Produktionshelfer (m/w/d), Produktionsmitarbeiter (m/w/d) oder Produktionskraft (m/w/d) arbeiten? Dann bist du direkt an der Fertigung beteiligt und unterstützt das Team tatkräftig. Das bringst du mit: -> Selbstständigkeit und Einsatzbereitschaft -> Sorgfalt und eine strukturierte Arbeitsweise -> Teamgeist und ein kollegiales Auftreten -> Bereitschaft zur Arbeit im Schichtsystem -> Quereinsteiger sind herzlich willkommen __________________ Als Produktionshelfer (m/w/d) unterstützt du die tägliche Fertigung und trägst dazu bei, dass sämtliche Abläufe reibungslos funktionieren. Deine Tätigkeit ist abwechslungsreich und praxisorientiert. -> Unterstützung bei der Maschinenbedienung -> Montage und Verpackung von Produkten -> Kontrolle der gefertigten Waren -> Materialien bereitstellen und ordnen -> Allgemeine unterstützende Aufgaben im Produktionsbereich __________________ Dich erwartet ein zeitgemäßer Arbeitsplatz mit klaren Abläufen und einem freundlichen Team. Schichtarbeit ist Teil der Position und wird dafür angemessen vergütet. -> Stundenlohn ab 15,33 € -> Zuverlässige Schichtpläne (Frühschicht, Spätschicht und/oder Nachtschicht) -> Teamorientierte Kolleginnen und Kollegen, die dich unterstützen -> Corporate Benefits und attraktive Vergünstigungen -> Moderne Produktionsanlage __________________ ___________________________________________ Um sich auf dieses Stellenangebot zu bewerben, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: www.jobraccoon.de/stellenangebot/?id=a1WbG000002fUinUAE&utm_source=kleinanzeigen&timepartner_medium=jobraccoon&timepartner_source=kleinanzeigen ___________________________________________",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 12.2,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-10T20:01",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 48,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 0,
+      "end_stop": "Ortenberg Schloß/Freudental",
+      "dep": "06:32",
+      "arr": "07:21",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Ortenberg Schloß/Freudental",
+        "dep": "07:10",
+        "arr": "07:21",
+        "wait": 11,
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 51
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 80,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 54,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:41",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:41",
+        "min": 54
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 80
+     },
+     {
+      "kind": "велосипед",
+      "min": 80,
+      "changes": 0,
+      "km": 19.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 80
+       }
+      ],
+      "risky": false,
+      "score": 140
+     }
+    ],
+    "best": "транспорт",
+    "min": 48,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3601293093-111-9030"
+   ],
+   "person": "Марина"
+  },
+  {
    "id": "marina:ka_3595808820",
    "src": "Kleinanzeigen",
    "title": "Aushilfe / Minijob im Skiverleih (m/w/d) – Wintersaison 2026/2027",
@@ -26419,6 +26723,179 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
+  },
+  {
+   "id": "marina:ka_3595551997",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskraft (m/w/d)",
+   "firma": "ISD Immobilien Service Deutschland GmbH & Co. KG",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3595551997-109-8047",
+   "posted": "2026-12-10",
+   "posted_time": "15:48",
+   "desc": "​ Was wir suchen Du suchst einen Nebenjob in der Reinigung? Perfekt - sorge mit uns als Reinigungskraft (m/w/d) für Ordnung und Sauberkeit auf Minijob-Basis in Lahr/Schwarzwald. Wer wir sind Der Immobilien Service Deutschland. Mit 105 Niederlassungen und 7000 Mitarbeitenden gehören wir zu den großen nationalen Gebäudedienstleistern. Deine Aufgaben Dein Auftrag ● Als Reinigungskraft (m/w/d) kümmerst Du Dich um die Unterhaltsreinigung, die Reinigung von Gemeinschaftsräumen und Verkaufsraum und die Sanitärreinigung ● Du arbeitest Montag, Mittwoch und Freitag ab 7:15 Uhr und Dienstag und Donnerstag flexibel während der Öffnungszeiten, ca. 9 Stunden pro Woche Dein Profil Was Du mitbringst ● Idealerweise konntest Du bereits Erfahrung als Reinigungskraft (m/w/d) sammeln ● Du zeichnest Dich durch Deine Zuverlässigkeit aus ● Du besitzt einen Sinn für Sauberkeit und Ordnung Was wir bieten Was wir Dir bieten ● Ein unbefristetes Arbeitsverhältnis ● Tarifgerechte und pünktliche Entlohnung ● Einen persönlichen Ansprechpartner ● Eigenverantwortliches Arbeiten ● 30 Tage bezahlten Urlaub ● Urlaubsgeld ● Kostenfreie, hochwertige Arbeitskleidung ● Mitarbeiterrabatte bei vielen bekannten Händlern bis zu 70% ● Spannende Gesundheitsaktionen zum Beispiel Vorsorgeuntersuchung ● Sorgfältige Einarbeitung ● Firmeneigene Mitarbeiter-APP für Unternehmensnews, zum Austausch mit Kollegen (m/w/d) sowie zur Arbeitszeiterfassung ● Attraktives Mitarbeiter werben Mitarbeiter Programm Unsere Niederlassung ISD Immobilien Service Deutschland GmbH & Co. KG Niederlassung Freiburg Torsten Langer Tullastr. 84 79108 Freiburg Telefon: 0761/5578434 Bewirb Dich jetzt ganz einfach über den „Bewerben“-Button. Alternativ kannst Du Dich auch über das Bewerbungsformular bewerben: https://easyapply.jobs/r/HLnuKxH27Lcf4H1qtWWw (kopiere den Link in die Adress-Zeile Deines Webbrowsers)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-10T16:19",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
   },
   {
    "id": "marina:ka_3595480165",
@@ -31841,7 +32318,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/lagermitarbeiter-kommissionierer-m-w-d-g-u-t-offenburg-/3605231523-109-8088"
+   ],
    "person": "mykyta"
   },
   {
@@ -40470,181 +40949,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ka_3593556218",
-   "src": "Kleinanzeigen",
-   "title": "Reinigungskraft (m/w/d)",
-   "firma": "persona service AG & Co. KG",
-   "ort": "Lahr (Schwarzwald)",
-   "plz": "77933",
-   "street": "",
-   "lat": 48.3355086,
-   "lon": 7.8723584,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3593556218-109-8047",
-   "posted": "2026-12-08",
-   "posted_time": "09:02",
-   "desc": "​ Was wir suchen Du suchst einen Nebenjob in der Reinigung? Perfekt - sorge mit uns als Reinigungskraft (m/w/d) für Ordnung und Sauberkeit auf Minijob-Basis in Lahr/Schwarzwald. Wer wir sind Der Immobilien Service Deutschland. Mit 105 Niederlassungen und 7000 Mitarbeitenden gehören wir zu den großen nationalen Gebäudedienstleistern. Deine Aufgaben Dein Auftrag ● Als Reinigungskraft (m/w/d) kümmerst Du Dich um die Unterhaltsreinigung, die Reinigung von Gemeinschaftsräumen und Verkaufsraum und die Sanitärreinigung ● Du arbeitest Montag, Mittwoch und Freitag ab 7:15 Uhr und Dienstag und Donnerstag flexibel während der Öffnungszeiten, ca. 9 Stunden pro Woche Dein Profil Was Du mitbringst ● Idealerweise konntest Du bereits Erfahrung als Reinigungskraft (m/w/d) sammeln ● Du zeichnest Dich durch Deine Zuverlässigkeit aus ● Du besitzt einen Sinn für Sauberkeit und Ordnung Was wir bieten Was wir Dir bieten ● Ein unbefristetes Arbeitsverhältnis ● Tarifgerechte und pünktliche Entlohnung ● Einen persönlichen Ansprechpartner ● Eigenverantwortliches Arbeiten ● 30 Tage bezahlten Urlaub ● Urlaubsgeld ● Kostenfreie, hochwertige Arbeitskleidung ● Mitarbeiterrabatte bei vielen bekannten Händlern bis zu 70% ● Spannende Gesundheitsaktionen zum Beispiel Vorsorgeuntersuchung ● Sorgfältige Einarbeitung ● Firmeneigene Mitarbeiter-APP für Unternehmensnews, zum Austausch mit Kollegen (m/w/d) sowie zur Arbeitszeiterfassung ● Attraktives Mitarbeiter werben Mitarbeiter Programm Unsere Niederlassung ISD Immobilien Service Deutschland GmbH & Co. KG Niederlassung Freiburg Torsten Langer Tullastr. 84 79108 Freiburg Telefon: 0761/5578434",
-   "zeit": "",
-   "who": "marina",
-   "approx": true,
-   "km": 26.6,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Уборка",
-   "first_seen": "2026-12-08T09:23",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 70,
-      "changes": 2,
-      "min_wait": 7,
-      "walk_end": 9,
-      "end_stop": "Lahr Goethestraße",
-      "dep": "06:32",
-      "arr": "07:42",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RB26",
-        "from": "Offenburg Bahnhof",
-        "to": "Lahr (Schwarzw)",
-        "dep": "07:06",
-        "arr": "07:16",
-        "wait": 7,
-        "min": 10
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Lahr",
-        "line": "105",
-        "from": "Lahr (Schwarzw)",
-        "to": "Lahr Goethestraße",
-        "dep": "07:27",
-        "arr": "07:34",
-        "wait": 11,
-        "min": 7
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Lahr Goethestraße",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:42",
-        "min": 9
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 76
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 273,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 247,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "11:06",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "11:06",
-        "min": 247
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 273
-     },
-     {
-      "kind": "велосипед",
-      "min": 152,
-      "changes": 0,
-      "km": 37.4,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 152
-       }
-      ],
-      "risky": false,
-      "score": 284
-     }
-    ],
-    "best": "транспорт",
-    "min": 70,
-    "changes": 2
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/reinigungskraft-m-w-d-/3595551997-109-8047"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3593530391",
    "src": "Kleinanzeigen",
    "title": "Job als Reinigungskraft in Lahr – 14 € /Std.",
@@ -43382,168 +43686,6 @@
     ],
     "best": "транспорт",
     "min": 113,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ka_3564767109",
-   "src": "Kleinanzeigen",
-   "title": "Produktionsmitarbeiter Montage (m/w/d) (29175740)",
-   "firma": "hokify GmbH",
-   "ort": "Offenburg",
-   "plz": "77654",
-   "street": "",
-   "lat": 48.4755964,
-   "lon": 7.9828459,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-montage-m-w-d-29175740-/3564767109-111-9038",
-   "posted": "2026-12-07",
-   "posted_time": "15:09",
-   "desc": "- - - - - - - - Bewerbungen bitte ausschließlich unter folgendem Link. Kopiere den Link in die Adresszeile deines Browsers um die Bewerbung via hokify Job-Plattform zu starten! ➡️ -> https://hy.hokify.de/f8WiBIi ⬅️ - - - - - - - - ️ Wir suchen einen Produktionsmitarbeiter für die Montage (m/w/d) für unseren Kunden in Offenburg. In dieser Position sind Sie verantwortlich für die Montage. Wenn Sie eine Leidenschaft für präzise Arbeit und technische Herausforderungen haben, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Durchführung von Montagearbeiten an verschiedenen Metallprodukten - Überprüfung der gefertigten Teile auf Qualität und Maßhaltigkeit - Zusammenarbeit mit anderen Abteilungen, um Produktionsziele zu erreichen - Dokumentation des Montageprozesses und Meldung von Abweichungen - Einhaltung von Sicherheits- und Qualitätsstandards während des gesamten Arbeitsprozesses Anforderungen: - Abgeschlossene Ausbildung im Bereich Metall oder vergleichbare Qualifikation von Vorteil - Hohe Fingerfertigkeit und Geschicklichkeit für filigrane Bauteile - Erfahrung in der Montage oder Produktion wünschenswert - Kenntnisse im Lesen von technischen Zeichnungen - Technisches Verständnis sowie handwerkliches Geschick - Teamfähigkeit und eine strukturierte Arbeitsweise - Bereitschaft zur Schichtarbeit Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen. Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Bitte hier bewerben ➡️ -> https://hy.hokify.de/f8WiBIi",
-   "zeit": "",
-   "who": "marina",
-   "approx": true,
-   "km": 9.6,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-12-07T15:48",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 59,
-      "changes": 1,
-      "min_wait": 16,
-      "walk_end": 4,
-      "end_stop": "Zell-Weierbach Abtsberghalle",
-      "dep": "06:32",
-      "arr": "07:31",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Stadtbus Offenburg",
-        "line": "S1",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Zell-Weierbach Abtsberghalle",
-        "dep": "07:15",
-        "arr": "07:28",
-        "wait": 16,
-        "min": 13
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Zell-Weierbach Abtsberghalle",
-        "to": "работа",
-        "dep": "07:28",
-        "arr": "07:31",
-        "min": 4
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 68,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 42,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:29",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:29",
-        "min": 42
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 68
-     },
-     {
-      "kind": "велосипед",
-      "min": 66,
-      "changes": 0,
-      "km": 16.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 66
-       }
-      ],
-      "risky": false,
-      "score": 112
-     }
-    ],
-    "best": "транспорт",
-    "min": 59,
     "changes": 1
    },
    "status": "open",
@@ -48848,161 +48990,6 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
-  },
-  {
-   "id": "marina:ka_3592651899",
-   "src": "Kleinanzeigen",
-   "title": "Produktionshelfer (m/w/d) (Ortenberg)",
-   "firma": "JOB RACCOON",
-   "ort": "Ortenberg",
-   "plz": "77799",
-   "street": "",
-   "lat": 48.4494408,
-   "lon": 7.9720423,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3592651899-111-9030",
-   "posted": "2026-12-07",
-   "posted_time": "05:01",
-   "desc": "JOBRACCOON sucht: Produktionshelfer (m/w/d) JETZT BEWERBEN unter www.jobraccoon.de/stellenangebot/?id=a1WbG000002fUinUAE&utm_source=kleinanzeigen&timepartner_medium=jobraccoon&timepartner_source=kleinanzeigen ___________________________________________ Möchtest du im Raum Ortenberg als Produktionshelfer (m/w/d), Produktionsmitarbeiter (m/w/d) oder Produktionskraft (m/w/d) arbeiten? Dann bist du direkt an der Fertigung beteiligt und unterstützt das Team tatkräftig. Das bringst du mit: -> Selbstständigkeit und Einsatzbereitschaft -> Sorgfalt und eine strukturierte Arbeitsweise -> Teamgeist und ein kollegiales Auftreten -> Bereitschaft zur Arbeit im Schichtsystem -> Quereinsteiger sind herzlich willkommen __________________ Als Produktionshelfer (m/w/d) unterstützt du die tägliche Fertigung und trägst dazu bei, dass sämtliche Abläufe reibungslos funktionieren. Deine Tätigkeit ist abwechslungsreich und praxisorientiert. -> Unterstützung bei der Maschinenbedienung -> Montage und Verpackung von Produkten -> Kontrolle der gefertigten Waren -> Materialien bereitstellen und ordnen -> Allgemeine unterstützende Aufgaben im Produktionsbereich __________________ Dich erwartet ein zeitgemäßer Arbeitsplatz mit klaren Abläufen und einem freundlichen Team. Schichtarbeit ist Teil der Position und wird dafür angemessen vergütet. -> Stundenlohn ab 15,33 € -> Zuverlässige Schichtpläne (Frühschicht, Spätschicht und/oder Nachtschicht) -> Teamorientierte Kolleginnen und Kollegen, die dich unterstützen -> Corporate Benefits und attraktive Vergünstigungen -> Moderne Produktionsanlage __________________ ___________________________________________ Um sich auf dieses Stellenangebot zu bewerben, kopieren Sie folgenden Link in die Adresszeile Ihres Browsers: www.jobraccoon.de/stellenangebot/?id=a1WbG000002fUinUAE&utm_source=kleinanzeigen&timepartner_medium=jobraccoon&timepartner_source=kleinanzeigen ___________________________________________",
-   "zeit": "",
-   "who": "marina",
-   "approx": true,
-   "km": 12.2,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-12-07T05:09",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 0,
-      "end_stop": "Ortenberg Schloß/Freudental",
-      "dep": "06:32",
-      "arr": "07:21",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7134",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Ortenberg Schloß/Freudental",
-        "dep": "07:10",
-        "arr": "07:21",
-        "wait": 11,
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 80,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 54,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "06:41",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "06:41",
-        "min": 54
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 80
-     },
-     {
-      "kind": "велосипед",
-      "min": 80,
-      "changes": 0,
-      "km": 19.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 80
-       }
-      ],
-      "risky": false,
-      "score": 140
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3595927917-111-9030",
-    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-ortenberg-/3601293093-111-9030"
-   ],
-   "person": "Марина"
   },
   {
    "id": "marina:ka_3592651889",
@@ -105266,6 +105253,168 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3172067117",
+   "src": "Kleinanzeigen",
+   "title": "Mitarbeiter Lager Teilzeit (w/m/d)",
+   "firma": "GLS Germany GmbH & Co. OHG",
+   "ort": "Schutterwald",
+   "plz": "77746",
+   "street": "",
+   "lat": 48.4630245,
+   "lon": 7.872718,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-lager-teilzeit-w-m-d-/3172067117-247-9032",
+   "posted": "2026-11-20",
+   "posted_time": "19:03",
+   "desc": "2910471 Werden Sie ein Teil der GLS-Familie! Ihre Arbeitszeiten sind Montag bis Freitag zwischen 5:45 Uhr- 8:00 Uhr und/oder zwischen 14:00 Uhr- 19:00 Uhr. gestaltbar Was sind Ihre Aufgaben? ● Sie scannen und sortieren Pakete. ● Sie be- und entladen Transportfahrzeuge. Was haben Sie von uns? ● Sicherheit: Eine zukunftssichere Branche, die von Wachstum geprägt ist. ● Fitness: Muskeln inklusive ● Gehalt: Bezahlte Überstunden und jeden Monat pünktlicher Lohn. ● Teamwork: Zusammenhalt und gegenseitige Unterstützung Interesse? Dann machen Sie den ersten Schritt und bewerben sich bevorzugt über den Bewerben-Button. Profitieren Sie von unseren vielfältigen Karrieremöglichkeiten. Wir freuen uns auf Sie! Schwerbehinderte Menschen werden bei gleicher Eignung bevorzugt eingestellt. Fragen? General Logistics Systems Germany GmbH & Co.OHG Nils Cartarius Depot 76 Drei Linden 10 77746 Schutterwald T +49 (0) 6677 646 76 100 ********************************************** Bitte bewirb Dich jetzt direkt per WhatsApp über diesen Link: https://gls-group.pitchyou.de/8EHLW (oder klicke einfach auf den Bewerben-Button) **********************************************",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-11-20T17:49",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 65,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 11,
+      "end_stop": "Schutterwald Brandhau",
+      "dep": "06:59",
+      "arr": "08:05",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Schutterwald Brandhau",
+        "dep": "07:35",
+        "arr": "07:54",
+        "wait": 9,
+        "min": 19
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Schutterwald Brandhau",
+        "to": "работа",
+        "dep": "07:54",
+        "arr": "08:05",
+        "min": 11
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 68
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 125,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 99,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "20:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "20:42",
+        "min": 99
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 125
+     },
+     {
+      "kind": "велосипед",
+      "min": 106,
+      "changes": 0,
+      "km": 26.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 106
+       }
+      ],
+      "risky": false,
+      "score": 192
+     }
+    ],
+    "best": "транспорт",
+    "min": 65,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "mykyta:ka_3547320281",
    "src": "Kleinanzeigen",
    "title": "Lagermitarbeiter (m/w/d) bei Hansgrohe | Offenburg | Vollzeit | Adecco | Job | Staplerfahrer",
@@ -136426,167 +136575,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_12632-5b8b0e5b_JB5278284-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) bei Hansgrohe in Offenburg",
-   "firma": "Adecco Personaldienstleistung GmbH",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.4612883,
-   "lon": 7.9247577,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12632-5b8b0e5b_JB5278284-S",
-   "posted": "2026-10-21",
-   "desc": "Du bist motiviert, zuverlässig und arbeitest gerne mit deinen Händen? Dann haben wir genau den richtigen Job für dich! Für unseren Kunden Hansgrohe suchen wir ab sofort engagierte Produktionshelfer/innen, die das Produktionsteam tatkräftig unterstützen. Die vorliegende Stelle ist im Rahmen der Arbeitnehmerüberlassung zu besetzen. Produktionshelfer (m/w/d) bei Hansgrohe in Offenburg Ihre Aufgaben: • Vormontieren von Bauteilen und Komponenten • Montieren und Verpacken von Teilprodukten und Fertigprodukten nach Stücklisten • Durchführen von Sicht- und Funktionskontrollen zur Qualitätssicherung • Führen und Dokumentieren von Prozessdatenblättern • Einhalten von Qualitäts- und Produktionsvorgaben Ihre Qualifikationen: • Erste Erfahrung in der Produktion oder Montage von Vorteil • Handwerkliches Geschick und eine sorgfältige Arbeitsweise • Zuverlässigkeit, Teamfähigkeit und Einsatzbereitschaft • Gute Deutschkenntnisse zum Verstehen von Arbeitsanweisungen • Bereitschaft zur Schichtarbeit, falls erforderlich Was Sie erwartet: • Einen spannenden Einsatz bei unserem Kunden Hansgrohe • Direkte Ansprechpartner • Langfristige Einsatzmöglichkeiten bei guter Zusammenarbeit Dann bewirb dich jetzt bei uns und starte schon morgen deinen nächsten Karriereschritt bei Hansgrohe!\\n\\nSämtliche Personenbezeichnungen gelten gleichermaßen für alle Geschlechter.",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 13.9,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse zum Verstehen von Arbeitsanweisungen",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10000-1206519964-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d) / Mitarbeiter in der Produktion (m/w/d)",
@@ -139353,167 +139341,6 @@
    "person": "mykyta"
   },
   {
-   "id": "mykyta:ba_15863-789595870-S",
-   "src": "Jobbörse",
-   "title": "Aushilfe / Minijob als Lagerhelfer (w/m/d) in 77746 Schutterwald",
-   "firma": "General Logistics Systems Germany GmbH & Co. OHG",
-   "ort": "Schutterwald",
-   "street": "",
-   "lat": 48.4592019,
-   "lon": 7.8866213,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15863-789595870-S",
-   "posted": "2025-03-20",
-   "desc": "**Aushilfe / Minijob als Lagerhelfer (w/m/d) in 77746 Schutterwald** **Werden Sie ein Teil der GLS-Familie! Ihre Arbeitszeiten sind Montag bis Freitag zwischen 5:45 Uhr- 8:00 Uhr oder zwischen 14:00 Uhr- 19:00 Uhr.** **Was sind Ihre Aufgaben?** - Sie scannen und sortieren Pakete. - Sie be- und entladen Transportfahrzeuge. Hier muss nichts hinterlegt werden! Feld ist ausgeblendet. Dieser Satz wird ebenfalls nicht angezeigt ;) **Was haben Sie von uns?** - Sicherheit: Eine zukunftssichere Branche, die von Wachstum geprägt ist. - Fitness: Muskeln inklusive - Gehalt: Bezahlte Überstunden und jeden Monat pünktlicher Lohn. - Teamwork: Zusammenhalt und gegenseitige Unterstützung **Interesse?** Dann machen Sie den ersten Schritt und bewerben sich bevorzugt über den Bewerben-Button. Profitieren Sie von unseren vielfältigen Karrieremöglichkeiten. Wir freuen uns auf Sie! Schwerbehinderte Menschen werden bei gleicher Eignung bevorzugt eingestellt. **Fragen?** General Logistics Systems Germany GmbH & Co.OHG Nils Cartarius Depot 76 Drei Linden 10 77746 Schutterwald T +49 (0) 6677 646 76 100",
-   "zeit": "",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 16.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-15T20:24",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 60,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 10,
-      "end_stop": "Schutterwald Mitte",
-      "dep": "06:59",
-      "arr": "08:00",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Schutterwald Mitte",
-        "dep": "07:35",
-        "arr": "07:50",
-        "wait": 9,
-        "min": 15
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Schutterwald Mitte",
-        "to": "работа",
-        "dep": "07:50",
-        "arr": "08:00",
-        "min": 10
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 63
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 111,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 85,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:13",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:13",
-        "min": 85
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 111
-     },
-     {
-      "kind": "велосипед",
-      "min": 102,
-      "changes": 0,
-      "km": 24.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 102
-       }
-      ],
-      "risky": false,
-      "score": 184
-     }
-    ],
-    "best": "транспорт",
-    "min": 60,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ba_10001-1003742191-S",
    "src": "Jobbörse",
    "title": "Lagerhelfer - Kommissionierer (m/w/d) ab 17€ / Std.",
@@ -140798,6 +140625,7 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-151110-1589716-0-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-991401481-S",
     "https://www.jobware.de/job/kommissionierer-m-w-d-062593559"
    ],
    "person": "mykyta"
@@ -180358,169 +180186,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_15863-782538565-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Lager (w/m/d) in Teilzeit",
-   "firma": "General Logistics Systems Germany GmbH & Co. OHG",
-   "ort": "Schutterwald",
-   "street": "",
-   "lat": 48.4592019,
-   "lon": 7.8866213,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15863-782538565-S",
-   "posted": "2025-02-21",
-   "desc": "**Mitarbeiter Lager (w/m/d) in Teilzeit** Wir suchen in Schutterwald ab sofort **Werden Sie ein Teil der GLS-Familie!** Ihre Arbeitszeiten sind **Montag bis Freitag** zwischen **05:45 Uhr - ca. 08:00 Uhr** und/oder zwischen **15:45 Uhr - 19:00 Uhr** **Der Job:** - Be- und Entladen von Containern, sowie sortieren und scannen von Paketen. - Sie können entscheiden, wo Sie eingesetzt werden möchten! - Ihre Arbeitszeiten liegen montags bis freitags entweder zwischen 05:45 und 08:00 Uhr und/oder zwischen 15:30 und 19:30 Uhr **Das Angebot:** - Sie erhalten jeden Monat pünktlich Ihren Lohn - Planbare Arbeitszeiten, die wir gemeinsam abstimmen sowie freie Wochenenden und Feiertage - Sie werden umfangreich durch ein Team eingearbeitet, das Ihnen hilfsbereit zur Seite steht Wir bieten Chancen für Quereinsteiger oder engagierte Mitarbeiter auch ohne Berufsausbildung. **Die Anforderungen:** - Deutschkenntnisse von Vorteil - Bereitschaft zur körperlicher Arbeit **Klingt gut?** Dann machen Sie den ersten Schritt und bewerben sich bevorzugt über den Bewerben-Button. Profitieren Sie von unseren vielfältigen Karrieremöglichkeiten. Wir freuen uns auf Sie und sind gut vorbereitet! Schwerbehinderte Menschen werden bei gleicher Eignung bevorzugt eingestellt. **Fragen?** General Logistics Systems Germany GmbH & Co.OHG Nils Cartarius Depot 76 Drei Linden 10 77746 Schutterwald T +49 (0) 6677 646 76 100",
-   "zeit": "",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 16.4,
-   "de": "немного",
-   "de_txt": "Deutschkenntnisse von Vorteil",
-   "agency": true,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 60,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 10,
-      "end_stop": "Schutterwald Mitte",
-      "dep": "06:59",
-      "arr": "08:00",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Schutterwald Mitte",
-        "dep": "07:35",
-        "arr": "07:50",
-        "wait": 9,
-        "min": 15
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Schutterwald Mitte",
-        "to": "работа",
-        "dep": "07:50",
-        "arr": "08:00",
-        "min": 10
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 63
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 111,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 85,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:13",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:13",
-        "min": 85
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 111
-     },
-     {
-      "kind": "велосипед",
-      "min": 102,
-      "changes": 0,
-      "km": 24.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 102
-       }
-      ],
-      "risky": false,
-      "score": 184
-     }
-    ],
-    "best": "транспорт",
-    "min": 60,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/mitarbeiter-lager-teilzeit-w-m-d-/3172067117-247-9032"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_16334-n3kqc8eho68nwvq8ne-S",
    "src": "Jobbörse",
    "title": "Reinigungskraft (m/w/d)",
@@ -188670,167 +188335,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_12632-5b8b0e5b_JB5278284-S",
-   "src": "Jobbörse",
-   "title": "Produktionshelfer (m/w/d) bei Hansgrohe in Offenburg",
-   "firma": "Adecco Personaldienstleistung GmbH",
-   "ort": "Offenburg",
-   "street": "",
-   "lat": 48.4612883,
-   "lon": 7.9247577,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12632-5b8b0e5b_JB5278284-S",
-   "posted": "2026-10-21",
-   "desc": "Du bist motiviert, zuverlässig und arbeitest gerne mit deinen Händen? Dann haben wir genau den richtigen Job für dich! Für unseren Kunden Hansgrohe suchen wir ab sofort engagierte Produktionshelfer/innen, die das Produktionsteam tatkräftig unterstützen. Die vorliegende Stelle ist im Rahmen der Arbeitnehmerüberlassung zu besetzen. Produktionshelfer (m/w/d) bei Hansgrohe in Offenburg Ihre Aufgaben: • Vormontieren von Bauteilen und Komponenten • Montieren und Verpacken von Teilprodukten und Fertigprodukten nach Stücklisten • Durchführen von Sicht- und Funktionskontrollen zur Qualitätssicherung • Führen und Dokumentieren von Prozessdatenblättern • Einhalten von Qualitäts- und Produktionsvorgaben Ihre Qualifikationen: • Erste Erfahrung in der Produktion oder Montage von Vorteil • Handwerkliches Geschick und eine sorgfältige Arbeitsweise • Zuverlässigkeit, Teamfähigkeit und Einsatzbereitschaft • Gute Deutschkenntnisse zum Verstehen von Arbeitsanweisungen • Bereitschaft zur Schichtarbeit, falls erforderlich Was Sie erwartet: • Einen spannenden Einsatz bei unserem Kunden Hansgrohe • Direkte Ansprechpartner • Langfristige Einsatzmöglichkeiten bei guter Zusammenarbeit Dann bewirb dich jetzt bei uns und starte schon morgen deinen nächsten Karriereschritt bei Hansgrohe!\\n\\nSämtliche Personenbezeichnungen gelten gleichermaßen für alle Geschlechter.",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 13.9,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse zum Verstehen von Arbeitsanweisungen",
-   "agency": true,
-   "kind": "Производство",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 48,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 1,
-      "end_stop": "Offenburg Eichendorff-Schule",
-      "dep": "06:59",
-      "arr": "07:47",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Eichendorff-Schule",
-        "dep": "07:35",
-        "arr": "07:46",
-        "wait": 9,
-        "min": 11
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Eichendorff-Schule",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "07:47",
-        "min": 1
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 51
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 62,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 36,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:34",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:34",
-        "min": 36
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 62
-     },
-     {
-      "kind": "велосипед",
-      "min": 82,
-      "changes": 0,
-      "km": 20.0,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 82
-       }
-      ],
-      "risky": false,
-      "score": 144
-     }
-    ],
-    "best": "транспорт",
-    "min": 48,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_13343-k11957.3207760-S",
    "src": "Jobbörse",
    "title": "Produktionshelfer (m/w/d) in Vollzeit Manufaktur",
@@ -194714,167 +194218,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_15863-789595870-S",
-   "src": "Jobbörse",
-   "title": "Aushilfe / Minijob als Lagerhelfer (w/m/d) in 77746 Schutterwald",
-   "firma": "General Logistics Systems Germany GmbH & Co. OHG",
-   "ort": "Schutterwald",
-   "street": "",
-   "lat": 48.4592019,
-   "lon": 7.8866213,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15863-789595870-S",
-   "posted": "2025-03-20",
-   "desc": "**Aushilfe / Minijob als Lagerhelfer (w/m/d) in 77746 Schutterwald** **Werden Sie ein Teil der GLS-Familie! Ihre Arbeitszeiten sind Montag bis Freitag zwischen 5:45 Uhr- 8:00 Uhr oder zwischen 14:00 Uhr- 19:00 Uhr.** **Was sind Ihre Aufgaben?** - Sie scannen und sortieren Pakete. - Sie be- und entladen Transportfahrzeuge. Hier muss nichts hinterlegt werden! Feld ist ausgeblendet. Dieser Satz wird ebenfalls nicht angezeigt ;) **Was haben Sie von uns?** - Sicherheit: Eine zukunftssichere Branche, die von Wachstum geprägt ist. - Fitness: Muskeln inklusive - Gehalt: Bezahlte Überstunden und jeden Monat pünktlicher Lohn. - Teamwork: Zusammenhalt und gegenseitige Unterstützung **Interesse?** Dann machen Sie den ersten Schritt und bewerben sich bevorzugt über den Bewerben-Button. Profitieren Sie von unseren vielfältigen Karrieremöglichkeiten. Wir freuen uns auf Sie! Schwerbehinderte Menschen werden bei gleicher Eignung bevorzugt eingestellt. **Fragen?** General Logistics Systems Germany GmbH & Co.OHG Nils Cartarius Depot 76 Drei Linden 10 77746 Schutterwald T +49 (0) 6677 646 76 100",
-   "zeit": "",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 16.4,
-   "de": "?",
-   "de_txt": "",
-   "agency": false,
-   "kind": "Склад",
-   "first_seen": "2026-11-04T13:04",
-   "prof": false,
-   "prof_txt": "",
-   "help": "",
-   "ru": "",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 60,
-      "changes": 1,
-      "min_wait": 9,
-      "walk_end": 10,
-      "end_stop": "Schutterwald Mitte",
-      "dep": "06:59",
-      "arr": "08:00",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:59",
-        "arr": "07:10",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "07:10",
-        "arr": "07:26",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "R2",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Schutterwald Mitte",
-        "dep": "07:35",
-        "arr": "07:50",
-        "wait": 9,
-        "min": 15
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Schutterwald Mitte",
-        "to": "работа",
-        "dep": "07:50",
-        "arr": "08:00",
-        "min": 10
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 63
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 111,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 85,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "05:21",
-      "arr": "07:13",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "05:48",
-        "arr": "07:13",
-        "min": 85
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 111
-     },
-     {
-      "kind": "велосипед",
-      "min": 102,
-      "changes": 0,
-      "km": 24.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 102
-       }
-      ],
-      "risky": false,
-      "score": 184
-     }
-    ],
-    "best": "транспорт",
-    "min": 60,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_10001-1003742191-S",
    "src": "Jobbörse",
    "title": "Lagerhelfer - Kommissionierer (m/w/d) ab 17€ / Std.",
@@ -196155,7 +195498,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-151110-1589716-0-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-151110-1589716-0-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-991401481-S"
    ],
    "person": "Марина"
   },
