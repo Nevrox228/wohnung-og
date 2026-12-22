@@ -1,9 +1,365 @@
 {
- "generated": "2026-12-22T12:13",
+ "generated": "2026-12-22T13:58",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1302,
+ "count": 1304,
  "items": [
+  {
+   "id": "marina:ba_10001-1004195649-S",
+   "src": "Jobbörse",
+   "title": "Küchenhilfe (m/w/d)",
+   "firma": "Zur Großen Tanne GmbH",
+   "ort": "Sasbach bei Achern",
+   "street": "Unterstmatt 1",
+   "lat": 48.6290744,
+   "lon": 8.2075103,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195649-S",
+   "posted": "2026-12-22",
+   "desc": "# Küchenhilfe (m/w/d) *Gaststätte & Pension „Zur großen Tanne“ · Unterstmatt / Schwarzwald* Wir sind die **Gaststätte und Pension „Zur großen Tanne“** – ein herzlicher Treffpunkt für Wanderer, Biker, Skifahrer und Genießer mitten im Naturpark Nordschwarzwald auf 930 m Höhe. Regionale Küche, hausgemachte Kuchen und eine urige Atmosphäre machen uns zum beliebten Rastplatz an der Schwarzwaldhochstraße. Zur Verstärkung unseres Küchenteams suchen wir ab sofort oder nach Vereinbarung eine engagierte **Küchenhilfe (m/w/d)** in Voll- oder Teilzeit. ## Ihre Aufgaben - Unterstützung des Küchenteams bei der Vorbereitung und Zubereitung von Speisen - Vor- und Nachbereitung des Arbeitsplatzes sowie Spülen und Reinigung der Küche - Portionieren, Anrichten und Ausgabe der Gerichte - Einhaltung der Hygienevorschriften (HACCP) und Sauberkeit in der Küche - Unterstützung bei der Warenannahme und Einlagerung - Mitarbeit bei saisonalen Angeboten, Events und in der Hochsaison ## Ihr Profil - Freude an der Arbeit in der Küche und am Umgang mit Lebensmitteln - Zuverlässigkeit, Teamfähigkeit und eine positive, freundliche Einstellung - Körperliche Belastbarkeit und die Bereitschaft zu flexiblen Arbeitszeiten (auch Wochenenden und Feiertage) - Idealerweise erste Erfahrungen in der Gastronomie oder Küche – Quereinsteiger sind willkommen - Gute Deutschkenntnisse (mindestens B1) und ein gepflegtes Erscheinungsbild ## Wir bieten - Einen abwechslungsreichen Arbeitsplatz in einzigartiger Lage mitten im Schwarzwald - Ein kollegiales, familiäres Team und kurze Entscheidungswege - Faire Bezahlung - Flexible Arbeitszeitmodelle (Vollzeit oder Teilzeit nach Absprache) - Möglichkeit zur Weiterentwicklung und Übernahme von mehr Verantwortung - Einen sicheren Arbeitsplatz in einem etablierten Haus mit treuem Gästestamm ## Interesse geweckt? Dann freuen wir uns auf Ihre Bewerbung – gerne per E-Mail mit kurzem Lebenslauf und ggf. Zeugnissen an: **info@zurgrossentanne.de** Bitte geben Sie in Ihrer Bewerbung an, ab wann Sie starten können und ob Sie Voll- oder Teilzeit anstreben.",
+   "zeit": "Vollzeit / Teilzeit",
+   "schicht": true,
+   "quer": true,
+   "who": "marina",
+   "km": 14.2,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse (mindestens B1) und ein gepflegtes Erscheinungsbild",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Кухня",
+   "first_seen": "2026-12-22T12:43",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 96,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 24,
+      "end_stop": "Kaltenbrunnen (B 500)",
+      "dep": "16:36",
+      "arr": "18:13",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:16",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Kaltenbrunnen (B 500)",
+        "dep": "17:21",
+        "arr": "17:49",
+        "wait": 5,
+        "min": 28
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kaltenbrunnen (B 500)",
+        "to": "работа",
+        "dep": "17:49",
+        "arr": "18:13",
+        "min": 24
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 102
+     },
+     {
+      "kind": "как в приложении",
+      "min": 112,
+      "changes": 2,
+      "min_wait": 10,
+      "walk_end": 1,
+      "end_stop": "Unterstmatt",
+      "dep": "14:36",
+      "arr": "16:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "14:36",
+        "arr": "14:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "14:47",
+        "arr": "14:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Baden-Baden",
+        "dep": "15:07",
+        "arr": "15:28",
+        "wait": 11,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "X45",
+        "from": "Baden-Baden Bahnhof",
+        "to": "Unterstmatt",
+        "dep": "15:38",
+        "arr": "16:28",
+        "wait": 10,
+        "min": 50
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Unterstmatt",
+        "to": "работа",
+        "dep": "16:28",
+        "arr": "16:29",
+        "min": 1
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "велосипед",
+      "min": 78,
+      "changes": 0,
+      "km": 18.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 78
+       }
+      ],
+      "risky": false,
+      "score": 136
+     }
+    ],
+    "best": "транспорт",
+    "min": 96,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3605656481",
+   "src": "Kleinanzeigen",
+   "title": "Reinigungskräfte (m/w/d) Teilzeit vormittags in Hausach",
+   "firma": "Stuttgarter Gebäudereinigung Venter GmbH & Co.KG",
+   "ort": "Hausach",
+   "plz": "77756",
+   "street": "",
+   "lat": 48.2945442,
+   "lon": 8.1661014,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reinigungskraefte-m-w-d-teilzeit-vormittags-in-hausach/3605656481-109-8533",
+   "posted": "2026-12-22",
+   "posted_time": "12:31",
+   "desc": "Für ein Objekt in Hausach (Nähe Bahnhof Hausach) suchen wir ab sofort zuverlässige Reinigungskräfte (m/w/d) für die Unterhaltsreinigung. Teilzeit Arbeitszeiten wählbar zwischen Variante A und Variante B Variante A: Montag - Freitag / jeweils 4,0 Stunden von 6:00 Uhr - 10:00 Uhr 20,0 Stunden in der Woche Variante B: Montag - Freitag / jeweils 3,0 Stunden von 10:00 Uhr - 13:00 Uhr 15,0 Stunden in der Woche Wir bieten: - eine faire Vergütung nach Tarif - eine ordentliche Einarbeitung - kompetente Ansprechpartner vor Ort Grundkenntnisse in Deutsch erwünscht. Wir freuen uns auf Ihre Bewerbung unter Telefon: 0711/13578267 Noch nicht überzeugt? Besuch uns im Internet unter www.sgr.de auf Instagram www.instagram.com/stuttgartergebaeudereinigung/ oder Facebook www.facebook.com/SGRStuttgarterGebaeudereinigung",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 27.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-12-22T12:43",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 86,
+      "changes": 1,
+      "min_wait": 6,
+      "walk_end": 27,
+      "end_stop": "Hausach",
+      "dep": "05:21",
+      "arr": "06:48",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Hausach",
+        "dep": "05:54",
+        "arr": "06:21",
+        "wait": 6,
+        "min": 27
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Hausach",
+        "to": "работа",
+        "dep": "06:21",
+        "arr": "06:48",
+        "min": 27
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 89
+     },
+     {
+      "kind": "велосипед",
+      "min": 184,
+      "changes": 0,
+      "km": 45.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 184
+       }
+      ],
+      "risky": false,
+      "score": 348
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 485,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 459,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "13:26",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "13:26",
+        "min": 459
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 485
+     }
+    ],
+    "best": "транспорт",
+    "min": 86,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ka_3605598821",
    "src": "Kleinanzeigen",
@@ -27245,7 +27601,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3597513532-109-8226"
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3597513532-109-8226",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3605633416-109-8226"
    ],
    "person": "Марина"
   },
@@ -28296,7 +28653,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3597513532-109-8226"
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3597513532-109-8226",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-w-m-d-wisag-/3605633416-109-8226"
    ],
    "person": "mykyta"
   },
@@ -128085,9 +128443,7 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-5e244a1e-ad8e-4b02--S"
-   ],
+   "also_urls": [],
    "person": "mykyta"
   },
   {
