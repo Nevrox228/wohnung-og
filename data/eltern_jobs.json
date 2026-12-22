@@ -1,9 +1,333 @@
 {
- "generated": "2026-12-22T10:13",
+ "generated": "2026-12-22T12:13",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1300,
+ "count": 1302,
  "items": [
+  {
+   "id": "marina:ka_3605598821",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Offenburg",
+   "firma": "Talentspring Academy",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-offenburg/3605598821-247-9040",
+   "posted": "2026-12-22",
+   "posted_time": "11:20",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Offenburg und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-22T10:43",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3605598821",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Offenburg",
+   "firma": "Talentspring Academy",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-offenburg/3605598821-247-9040",
+   "posted": "2026-12-22",
+   "posted_time": "11:20",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Offenburg und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-22T10:43",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_13356-105550A38971C52-S",
    "src": "Jobbörse",
@@ -98952,6 +99276,114 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3364421686",
+   "src": "Kleinanzeigen",
+   "title": "Helfer Qualitätskontrolle in Tagschicht (m/w/d/x)",
+   "firma": "iperdi GmbH OSM",
+   "ort": "Appenweier",
+   "plz": "77767",
+   "street": "",
+   "lat": 48.5531521,
+   "lon": 7.9795969,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-qualitaetskontrolle-in-tagschicht-m-w-d-x-/3364421686-111-9035",
+   "posted": "2026-11-22",
+   "posted_time": "10:04",
+   "desc": "Für die Qualitätskontrolle von Automobilteilen suchen wir nach einem zuverlässigen Mitarbeiter (m/w/d/x). Das sind deine Aufgaben: * Endkontrolle von lackierten Autoteilen * Nacharbeit und Dokumentation Das wünschen wir uns von Dir: * Du bist handwerklich geschickt und arbeitest sorgfältig * Du verfügst über eine selbständige Arbeitsweise und ein gutes Augenmaß * Teamfähigkeit und Motivation * Gute Deutschkenntnisse Diese Stelle könnte Deine Zukunft sein: * Unbefristeter Arbeitsvertrag in Vollzeit * übertarifliche Bezahlung * Kostenfreie und hochwertige Arbeitskleidung * Urlaubs- und Weihnachtsgeld * Sehr gute Übernahmemöglichkeiten * Mitarbeiter Rabatte durch Corporate Benefits bei über 1.500 Shops (z.B. Adidas, About you, Apple, Boss, Samsung und viele mehr) * Monatliche Abschlags-/Vorschusszahlungen * Persönliche Betreuung und Unterstützung * Mitarbeiter werben Mitarbeiter Bonuszahlungen",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 7.9,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Diese Stelle könnte Deine Zukunft sein:",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-11-22T11:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 35,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 13,
+      "end_stop": "Appenweier Poststraße",
+      "dep": "23:37",
+      "arr": "00:12",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "23:37",
+        "arr": "23:44",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7137",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Appenweier Poststraße",
+        "dep": "23:44",
+        "arr": "23:59",
+        "wait": null,
+        "min": 15
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Appenweier Poststraße",
+        "to": "работа",
+        "dep": "23:59",
+        "arr": "00:12",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 35
+     },
+     {
+      "kind": "велосипед",
+      "min": 45,
+      "changes": 0,
+      "km": 10.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 45
+       }
+      ],
+      "risky": false,
+      "score": 70
+     }
+    ],
+    "best": "транспорт",
+    "min": 35,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-qualitaetskontrolle-in-tagschicht-m-w-d-x-/3364438805-111-9035",
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-qualitaetskontrolle-in-tagschicht-m-w-d-x-/3364372674-111-8088"
+   ],
+   "person": "Марина"
+  },
+  {
    "id": "marina:ka_3364366085",
    "src": "Kleinanzeigen",
    "title": "Job in Produktion von Luxus Autos (m/w/d/x)",
@@ -99054,113 +99486,6 @@
    },
    "status": "open",
    "also_urls": [],
-   "person": "Марина"
-  },
-  {
-   "id": "marina:ka_3364438805",
-   "src": "Kleinanzeigen",
-   "title": "Helfer Qualitätskontrolle in Tagschicht (m/w/d/x)",
-   "firma": "iperdi GmbH OSM",
-   "ort": "Appenweier",
-   "plz": "77767",
-   "street": "",
-   "lat": 48.5531521,
-   "lon": 7.9795969,
-   "url": "https://www.kleinanzeigen.de/s-anzeige/helfer-qualitaetskontrolle-in-tagschicht-m-w-d-x-/3364438805-111-9035",
-   "posted": "2026-11-22",
-   "posted_time": "08:04",
-   "desc": "Für die Qualitätskontrolle von Automobilteilen suchen wir nach einem zuverlässigen Mitarbeiter (m/w/d/x). Das sind deine Aufgaben: * Endkontrolle von lackierten Autoteilen * Nacharbeit und Dokumentation Das wünschen wir uns von Dir: * Du bist handwerklich geschickt und arbeitest sorgfältig * Du verfügst über eine selbständige Arbeitsweise und ein gutes Augenmaß * Teamfähigkeit und Motivation * Gute Deutschkenntnisse Diese Stelle könnte Deine Zukunft sein: * Unbefristeter Arbeitsvertrag in Vollzeit * übertarifliche Bezahlung * Kostenfreie und hochwertige Arbeitskleidung * Urlaubs- und Weihnachtsgeld * Sehr gute Übernahmemöglichkeiten * Mitarbeiter Rabatte durch Corporate Benefits bei über 1.500 Shops (z.B. Adidas, About you, Apple, Boss, Samsung und viele mehr) * Monatliche Abschlags-/Vorschusszahlungen * Persönliche Betreuung und Unterstützung * Mitarbeiter werben Mitarbeiter Bonuszahlungen",
-   "zeit": "",
-   "who": "marina",
-   "approx": true,
-   "km": 7.9,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse Diese Stelle könnte Deine Zukunft sein:",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-22T11:39",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 35,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 13,
-      "end_stop": "Appenweier Poststraße",
-      "dep": "23:37",
-      "arr": "00:12",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Bismarckstraße",
-        "dep": "23:37",
-        "arr": "23:44",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7137",
-        "from": "Oberkirch Bismarckstraße",
-        "to": "Appenweier Poststraße",
-        "dep": "23:44",
-        "arr": "23:59",
-        "wait": null,
-        "min": 15
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier Poststraße",
-        "to": "работа",
-        "dep": "23:59",
-        "arr": "00:12",
-        "min": 13
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 35
-     },
-     {
-      "kind": "велосипед",
-      "min": 45,
-      "changes": 0,
-      "km": 10.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 45
-       }
-      ],
-      "risky": false,
-      "score": 70
-     }
-    ],
-    "best": "транспорт",
-    "min": 35,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/helfer-qualitaetskontrolle-in-tagschicht-m-w-d-x-/3364372674-111-8088"
-   ],
    "person": "Марина"
   },
   {
@@ -99757,6 +100082,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3364322432-111-8047",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3364323768-111-8047",
     "https://www.kleinanzeigen.de/s-anzeige/helfer-produktion-m-w-d-x-/3364297620-111-8226",
     "https://www.kleinanzeigen.de/s-anzeige/-job-als-helfer-produktion-m-w-d-x-/3364488526-111-9035",
@@ -132933,7 +133259,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-bereich-customer-service-m-w-d-/3605547152-107-8049"
+   ],
    "person": "mykyta"
   },
   {
