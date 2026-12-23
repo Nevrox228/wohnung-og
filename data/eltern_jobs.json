@@ -1,9 +1,2263 @@
 {
- "generated": "2026-12-22T23:50",
+ "generated": "2026-12-23T09:37",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1308,
+ "count": 1325,
  "items": [
+  {
+   "id": "marina:ba_13356-207418A38865C46-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter (m/w/d) Arbeitsvorbereitung - Referenznummer: 1029",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.566645718,
+   "lon": 7.852487546,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-207418A38865C46-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Raum Kehl **Arbeitszeitmodell:** Vollzeit **Branche:** Metall **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Mitarbeiter (m/w/d) Arbeitsvorbereitung - Referenznummer: 1029 in der Metallbranche** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit attraktiven Zusatzleistungen * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Abwechslung**: Vielseitige und spannende Aufgaben * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können**: Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Arbeitspläne erstellen * Beschaffung von Materialien sowie Werkzeugen * Erfassung von Musterteilen sowie dazugehörigen Daten * Berechnung entsprechender Daten * Erstellung von Angeboten * Artikelstammpflege * Durchführung von Vor- und Nachkalkulationen Ihr Profil: * **Ausbildung**: Abgeschlossenes Studium im Maschinenbau mit Schwerpunkt Konstruktion, alternativ abgeschlossene Weiterbildung zum Techniker oder Industriemeister * **Berufserfahrung**: Berufserfahrung in einer vergleichbaren Position wünschenswert * **Hard Skills**: CAD-Kenntnisse in SolidWorks wünschenswert, Kenntnisse in der metallverarbeitenden Industrie von Vorteil, gutes technisches Verständnis, fließende Deutschkenntnisse * **Soft Skills**: Teambewusstsein, Kommunikationsfähigkeit und eine strukturierte Arbeitsweise Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote in der Region!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 17.3,
+   "de": "нужен",
+   "de_txt": ": CAD-Kenntnisse in SolidWorks wünschenswert, Kenntnisse in der metallverarbeitenden Industrie von Vorteil, gutes technisches Verständnis, fließende Deutschkenn",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_12122-991706345-S",
+   "src": "Jobbörse",
+   "title": "Montagehelfer (m/w/d)",
+   "firma": "persona service AG & Co. KG",
+   "ort": "Freudenstadt",
+   "street": "",
+   "lat": 48.477166012001,
+   "lon": 8.396027526,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-991706345-S",
+   "posted": "2026-12-23",
+   "desc": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du montierst Baugruppen und Anlagen mechanisch nach Zeichnungen und Stückliste - während des Montageprozesses führst du Qualitäts- und Sichtprüfungen durch - Einzelteile fertigst und bearbeitest du mit konventionellen Fertigungsverfahren - Materialien und Komponenten transportierst du mithilfe von Flurförderfahrzeugen - du demontierst Anlagen fachgerecht, wenn es der Auftrag verlangt - Komponenten verpackst du und bereitest sie für den Versand vor - bei Umbauten, Nachrüstungen und Reparaturen unterstützt du die Kolleg:innen ## Das wünschen wir uns - idealerweise konntest du bereits erste Erfahrung in der mechanischen Montage oder in der Produktion sammeln - Deutschkenntnisse in Wort sowie eine gültige Arbeitserlaubnis gehören zu deinem Profil - handwerkliches Geschick und technisches Verständnis zeichnen dich aus - du liest Zeichnungen und Stücklisten oder bist bereit, dich schnell darin einzuarbeiten - ein Staplerschein für Flurförderfahrzeuge spricht für dich, ist aber kein Muss - zudem pflegst du einen verantwortungsbewussten Umgang mit Werkzeugen, Betriebsmitteln und Materialien - Zuverlässigkeit und Teamfähigkeit sind für dich selbstverständlich - eine sorgfältige, zuverlässige, qualitätsbewusste und genaue Arbeitsweise, besonders bei Qualitäts- und Sichtprüfungen, rundet dein Profil ab ## Das bieten wir - Mobilitätsprämie - attraktive Partnerprogramme - gemeinsame Firmenevents **Worauf du dich immer bei persona service verlassen kannst:** - 50 € monatlich geschenkt für deine Mobilität je nach Stelle, z. B. für das Deutschlandticket uvm. - Prämien sowie Urlaubs- und Weihnachtsgeld - kostenlose Nachhilfe für deine Kinder auf der Lern- und Nachhilfeplattform Ubimaster - zahlreiche Shopping-Rabatte bei namhaften Marken über unser corporate benefits Programm - exzellente persönliche Betreuung und regelmäßige Feedbackgespräche - vielfältige Weiterbildungsmöglichkeiten Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt – deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(\\*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (\\*) Innerhalb unserer ausgeschriebenen Geschäftszeiten",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 23.8,
+   "de": "нужен",
+   "de_txt": "Deutschkenntnisse in Wort sowie eine gültige Arbeitserlaubnis gehören zu deinem Profil",
+   "help": "",
+   "ru": "",
+   "prof_txt": "ein Staplerschein für Flurförderfahrzeuge spricht für dich, ist aber kein Mus",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 142,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 6,
+      "end_stop": "FDS Nordstadt",
+      "dep": "05:21",
+      "arr": "07:43",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Freudenstadt Hauptbahnhof",
+        "dep": "05:54",
+        "arr": "07:09",
+        "wait": 6,
+        "min": 75
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE40",
+        "from": "Freudenstadt Hauptbahnhof",
+        "to": "Freudenstadt Stadtbahnhof",
+        "dep": "07:20",
+        "arr": "07:25",
+        "wait": 11,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7787",
+        "from": "Freudenstadt Stadtbahnhof",
+        "to": "FDS Nordstadt",
+        "dep": "07:35",
+        "arr": "07:38",
+        "wait": 10,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "FDS Nordstadt",
+        "to": "работа",
+        "dep": "07:38",
+        "arr": "07:43",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 151
+     },
+     {
+      "kind": "велосипед",
+      "min": 149,
+      "changes": 0,
+      "km": 36.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 149
+       }
+      ],
+      "risky": false,
+      "score": 278
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 655,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 629,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "16:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "16:17",
+        "min": 629
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 655
+     }
+    ],
+    "best": "транспорт",
+    "min": 142,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-102626A27495C76-S",
+   "src": "Jobbörse",
+   "title": "Metallbau - Produktionshelfer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.566645718,
+   "lon": 7.852487546,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102626A27495C76-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Kehl **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Metall **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Metallbau - Produktionshelfer (m/w/d) Langfristige Beschäftigungsoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Abwechslung**: Vielseitige und spannende Aufgaben * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können**: Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Entgraten**vom Metallteilen * **Sägen und Schleifen** von Metallteilen * **Verpacken** von Kleinteilen aus Metall Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in der metallverarbeitenden Industrie * **Hard Skills**: Technisches Verständnis und handwerkliches Geschick * **Soft Skills**: Teambewusstsein und eine gute Kommunikationsfähigkeit * **Arbeitsweise:**Sorgfältig und strukturiert Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Metallbauproduktionsgehilfe (m/w/d) in Kehl und Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 17.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-105555A26677C78-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Oberkirch",
+   "street": "",
+   "lat": 48.519867587,
+   "lon": 8.068633213,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A26677C78-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Oberkirch **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Druck **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d) mit Übernahmeoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Unterstützung im **Verpacken und Schneide**n von Folien * Prüfung der Produkte auf **Qualität und Vollständigkeit** * **Ein- und Auslagerung**von Waren * **Kommissionieren** der fertigen Produkte * Durchführung**innerbetrieblicher Transporte** * **Warenein- und -ausgang** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung im Produktionsumfeld * **Hard Skills**: Gute Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Tagschicht (10.00 - 18.00 Uhr) * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d) in Oberkirch und Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 1.6,
+   "de": "нужен",
+   "de_txt": ": Gute Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 12,
+      "changes": 0,
+      "km": 2.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 12
+       }
+      ],
+      "risky": false,
+      "score": 12
+     },
+     {
+      "kind": "транспорт",
+      "min": 30,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 17,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:15",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:15",
+        "arr": "07:25",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB2",
+        "from": "Oberkirch",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:25",
+        "arr": "07:28",
+        "wait": null,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:45",
+        "min": 17
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 30
+     },
+     {
+      "kind": "пешком",
+      "min": 33,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 33
+       }
+      ],
+      "risky": false,
+      "score": 36
+     }
+    ],
+    "best": "велосипед",
+    "min": 12,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-105553A26535C57-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) in der elektroverarbeitenden Industrie",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.474212684,
+   "lon": 7.943509714,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105553A26535C57-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Offenburg **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Elektro **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d) in der elektroverarbeitenden Industrie** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Durchführung von **Funktionsprüfungen** * **Fehlersuche und Fehlerbehebung** * **Montage**von Elektro-Kleinteilen * **Verpacken**der fertigen Produkte Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einem elektroverarbeitenden Unternehmen * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Schichtarbeit * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d) in Offenburg und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 12.0,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 31,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 5,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:04",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 31
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 31,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_13356-105553A26873C79-S",
+   "src": "Jobbörse",
+   "title": "Montagemitarbeiter (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Lichtenau",
+   "street": "",
+   "lat": 48.718537762,
+   "lon": 8.000844103,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105553A26873C79-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Großraum Lichtenau **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Kunststoff **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Montagemitarbeiter (m/w/d) mit Übernahmeoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Montieren**von Kunststoffteilen * Prüfung der Produkte auf **Qualität** * **Verpacken** der Ware und **innerbetrieblicher Transport** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in der Produktion * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur 2-Schichtarbeit * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Montagemitarbeiter (m/w/d) im Großraum Lichtenau und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 21.6,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 92,
+      "changes": 2,
+      "min_wait": 8,
+      "walk_end": 23,
+      "end_stop": "Ulm (Lichtenau) Rathaus",
+      "dep": "06:32",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "X34",
+        "from": "Bühl (Baden)",
+        "to": "Ulm (Lichtenau) Rathaus",
+        "dep": "07:25",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Ulm (Lichtenau) Rathaus",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "08:04",
+        "min": 23
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 98
+     },
+     {
+      "kind": "как в приложении",
+      "min": 84,
+      "changes": 3,
+      "min_wait": 3,
+      "walk_end": 9,
+      "end_stop": "Lichtenau Sommerfeldstraße",
+      "dep": "06:32",
+      "arr": "07:56",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "X34",
+        "from": "Bühl (Baden)",
+        "to": "Ulm (Lichtenau) Rathaus",
+        "dep": "07:25",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 17
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "268",
+        "from": "Ulm (Lichtenau) Rathaus",
+        "to": "Lichtenau Sommerfeldstraße",
+        "dep": "07:45",
+        "arr": "07:48",
+        "wait": 3,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lichtenau Sommerfeldstraße",
+        "to": "работа",
+        "dep": "07:48",
+        "arr": "07:56",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 105
+     },
+     {
+      "kind": "велосипед",
+      "min": 109,
+      "changes": 0,
+      "km": 26.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 109
+       }
+      ],
+      "risky": false,
+      "score": 198
+     }
+    ],
+    "best": "транспорт",
+    "min": 92,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_13356-102626A27495C76-S",
+   "src": "Jobbörse",
+   "title": "Metallbau - Produktionshelfer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Kehl",
+   "street": "",
+   "lat": 48.566645718,
+   "lon": 7.852487546,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102626A27495C76-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Kehl **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Metall **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Metallbau - Produktionshelfer (m/w/d) Langfristige Beschäftigungsoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Abwechslung**: Vielseitige und spannende Aufgaben * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können**: Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Entgraten**vom Metallteilen * **Sägen und Schleifen** von Metallteilen * **Verpacken** von Kleinteilen aus Metall Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in der metallverarbeitenden Industrie * **Hard Skills**: Technisches Verständnis und handwerkliches Geschick * **Soft Skills**: Teambewusstsein und eine gute Kommunikationsfähigkeit * **Arbeitsweise:**Sorgfältig und strukturiert Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Metallbauproduktionsgehilfe (m/w/d) in Kehl und Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 17.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 76,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 6,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:15",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 82
+     },
+     {
+      "kind": "велосипед",
+      "min": 84,
+      "changes": 0,
+      "km": 20.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 84
+       }
+      ],
+      "risky": false,
+      "score": 148
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 219,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 193,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:01",
+        "min": 193
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 219
+     }
+    ],
+    "best": "транспорт",
+    "min": 76,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105555A26677C78-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Oberkirch",
+   "street": "",
+   "lat": 48.519867587,
+   "lon": 8.068633213,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A26677C78-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Oberkirch **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Druck **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d) mit Übernahmeoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Unterstützung im **Verpacken und Schneide**n von Folien * Prüfung der Produkte auf **Qualität und Vollständigkeit** * **Ein- und Auslagerung**von Waren * **Kommissionieren** der fertigen Produkte * Durchführung**innerbetrieblicher Transporte** * **Warenein- und -ausgang** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung im Produktionsumfeld * **Hard Skills**: Gute Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Tagschicht (10.00 - 18.00 Uhr) * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d)/ Kommissionierer (m/w/d) in Oberkirch und Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 1.6,
+   "de": "нужен",
+   "de_txt": ": Gute Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 12,
+      "changes": 0,
+      "km": 2.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 12
+       }
+      ],
+      "risky": false,
+      "score": 12
+     },
+     {
+      "kind": "транспорт",
+      "min": 30,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 17,
+      "end_stop": "Oberkirch H.-Furler-Gymnasium",
+      "dep": "07:15",
+      "arr": "07:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "07:15",
+        "arr": "07:25",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "RB2",
+        "from": "Oberkirch",
+        "to": "Oberkirch H.-Furler-Gymnasium",
+        "dep": "07:25",
+        "arr": "07:28",
+        "wait": null,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Oberkirch H.-Furler-Gymnasium",
+        "to": "работа",
+        "dep": "07:28",
+        "arr": "07:45",
+        "min": 17
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 30
+     },
+     {
+      "kind": "пешком",
+      "min": 33,
+      "changes": 0,
+      "km": 2.3,
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 33
+       }
+      ],
+      "risky": false,
+      "score": 36
+     }
+    ],
+    "best": "велосипед",
+    "min": 12,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105553A37747C48-S",
+   "src": "Jobbörse",
+   "title": "Montagehelfer (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.474212684,
+   "lon": 7.943509714,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105553A37747C48-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Offenburg **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Maschinenbau **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Montagehelfer (m/w/d) Attraktives Vorteilspaket** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Abwechslung**: Vielseitige und spannende Aufgaben * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können**: Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Eigenständige**Montage**von Kleinteilen aus Metall * Mitwirkung im Bereich **Baugruppenmontage** * **Konfektionierung**sowie Prüfungen an Komponenten * Durchführung von **Funktionskontrollen** an den montierten Teilen * **Technische Dokumentation** derausgeführter Arbeiten Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einer vergleichbaren Position * **Hard Skills**: Technisches Grundverständnis und handwerkliches Geschick * **Soft Skills**: Teambewusstsein und eine gute Kommunikationsfähigkeit * **Arbeitsweise:**Sorgfältig und strukturiert Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Montagemitarbeiter (m/w/d) in Offenburg und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 31,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 5,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:04",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 31
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 31,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12122-991706345-S",
+   "src": "Jobbörse",
+   "title": "Montagehelfer (m/w/d)",
+   "firma": "persona service AG & Co. KG",
+   "ort": "Freudenstadt",
+   "street": "",
+   "lat": 48.477166012001,
+   "lon": 8.396027526,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-991706345-S",
+   "posted": "2026-12-23",
+   "desc": "#### ​ Du willst durchstarten, ganz ohne komplizierten Bewerbungsprozess? Dann bist du bei genau uns richtig. Wir haben für dich den richtigen Job, der zu deinem Leben passt! ## Deine Aufgaben - du montierst Baugruppen und Anlagen mechanisch nach Zeichnungen und Stückliste - während des Montageprozesses führst du Qualitäts- und Sichtprüfungen durch - Einzelteile fertigst und bearbeitest du mit konventionellen Fertigungsverfahren - Materialien und Komponenten transportierst du mithilfe von Flurförderfahrzeugen - du demontierst Anlagen fachgerecht, wenn es der Auftrag verlangt - Komponenten verpackst du und bereitest sie für den Versand vor - bei Umbauten, Nachrüstungen und Reparaturen unterstützt du die Kolleg:innen ## Das wünschen wir uns - idealerweise konntest du bereits erste Erfahrung in der mechanischen Montage oder in der Produktion sammeln - Deutschkenntnisse in Wort sowie eine gültige Arbeitserlaubnis gehören zu deinem Profil - handwerkliches Geschick und technisches Verständnis zeichnen dich aus - du liest Zeichnungen und Stücklisten oder bist bereit, dich schnell darin einzuarbeiten - ein Staplerschein für Flurförderfahrzeuge spricht für dich, ist aber kein Muss - zudem pflegst du einen verantwortungsbewussten Umgang mit Werkzeugen, Betriebsmitteln und Materialien - Zuverlässigkeit und Teamfähigkeit sind für dich selbstverständlich - eine sorgfältige, zuverlässige, qualitätsbewusste und genaue Arbeitsweise, besonders bei Qualitäts- und Sichtprüfungen, rundet dein Profil ab ## Das bieten wir - Mobilitätsprämie - attraktive Partnerprogramme - gemeinsame Firmenevents **Worauf du dich immer bei persona service verlassen kannst:** - 50 € monatlich geschenkt für deine Mobilität je nach Stelle, z. B. für das Deutschlandticket uvm. - Prämien sowie Urlaubs- und Weihnachtsgeld - kostenlose Nachhilfe für deine Kinder auf der Lern- und Nachhilfeplattform Ubimaster - zahlreiche Shopping-Rabatte bei namhaften Marken über unser corporate benefits Programm - exzellente persönliche Betreuung und regelmäßige Feedbackgespräche - vielfältige Weiterbildungsmöglichkeiten Bei persona service geben wir 100% für dich! Deine Arbeitssuche hat Vorfahrt – deshalb garantieren wir dir einen Erstkontakt innerhalb von 100 Minuten(\\*). Und weil wir dich sehen, kannst du dich auch ohne Lebenslauf bewerben. Entdecke viele weitere Vorteile und starte jetzt unkompliziert durch! (\\*) Innerhalb unserer ausgeschriebenen Geschäftszeiten",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 23.8,
+   "de": "нужен",
+   "de_txt": "Deutschkenntnisse in Wort sowie eine gültige Arbeitserlaubnis gehören zu deinem Profil",
+   "help": "",
+   "ru": "",
+   "prof_txt": "ein Staplerschein für Flurförderfahrzeuge spricht für dich, ist aber kein Mus",
+   "prof": true,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 142,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 6,
+      "end_stop": "FDS Nordstadt",
+      "dep": "05:21",
+      "arr": "07:43",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Freudenstadt Hauptbahnhof",
+        "dep": "05:54",
+        "arr": "07:09",
+        "wait": 6,
+        "min": 75
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE40",
+        "from": "Freudenstadt Hauptbahnhof",
+        "to": "Freudenstadt Stadtbahnhof",
+        "dep": "07:20",
+        "arr": "07:25",
+        "wait": 11,
+        "min": 5
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7787",
+        "from": "Freudenstadt Stadtbahnhof",
+        "to": "FDS Nordstadt",
+        "dep": "07:35",
+        "arr": "07:38",
+        "wait": 10,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "FDS Nordstadt",
+        "to": "работа",
+        "dep": "07:38",
+        "arr": "07:43",
+        "min": 6
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 151
+     },
+     {
+      "kind": "велосипед",
+      "min": 149,
+      "changes": 0,
+      "km": 36.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 149
+       }
+      ],
+      "risky": false,
+      "score": 278
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 655,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 629,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "16:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "16:17",
+        "min": 629
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 655
+     }
+    ],
+    "best": "транспорт",
+    "min": 142,
+    "changes": 3
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105555A28077C74-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter in der Produktion (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Ottersweier",
+   "street": "",
+   "lat": 48.678737867001,
+   "lon": 8.088792362,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28077C74-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Ottersweier **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Elektro **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Mitarbeiter in der Produktion (m/w/d) Langfristige Beschäftigungsoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Abwechslung**: Vielseitige und spannende Aufgaben * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können**: Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Montage**von Elektronik-Komponenten * **Konfektionierung**einzelner Komponenten * **Verpackungstätigkeiten** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einer vergleichbaren Position * **Hard Skills**: Fingerfertigkeit und technisches Grundverständnis * **Soft Skills**: Teambewusstsein und eine gute Kommunikationsfähigkeit * **Arbeitsweise:**Sorgfältig und strukturiert Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Mitarbeiter in der Produktion (m/w/d) in Ottersweier und Umgebung!",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 16.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 84,
+      "changes": 2,
+      "min_wait": 4,
+      "walk_end": 22,
+      "end_stop": "Ottersweier Abzw. Hatzenweier",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "05:53",
+        "arr": "06:07",
+        "wait": 12,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "266",
+        "from": "Bühl (Baden)",
+        "to": "Ottersweier Abzw. Hatzenweier",
+        "dep": "06:11",
+        "arr": "06:24",
+        "wait": 4,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Ottersweier Abzw. Hatzenweier",
+        "to": "работа",
+        "dep": "06:24",
+        "arr": "06:45",
+        "min": 22
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 102
+     },
+     {
+      "kind": "велосипед",
+      "min": 95,
+      "changes": 0,
+      "km": 23.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 95
+       }
+      ],
+      "risky": false,
+      "score": 170
+     }
+    ],
+    "best": "транспорт",
+    "min": 84,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105553A26873C79-S",
+   "src": "Jobbörse",
+   "title": "Montagemitarbeiter (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Lichtenau",
+   "street": "",
+   "lat": 48.718537762,
+   "lon": 8.000844103,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105553A26873C79-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Großraum Lichtenau **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Kunststoff **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Montagemitarbeiter (m/w/d) mit Übernahmeoption** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Montieren**von Kunststoffteilen * Prüfung der Produkte auf **Qualität** * **Verpacken** der Ware und **innerbetrieblicher Transport** Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in der Produktion * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur 2-Schichtarbeit * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Montagemitarbeiter (m/w/d) im Großraum Lichtenau und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 21.6,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 92,
+      "changes": 2,
+      "min_wait": 8,
+      "walk_end": 23,
+      "end_stop": "Ulm (Lichtenau) Rathaus",
+      "dep": "06:32",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "X34",
+        "from": "Bühl (Baden)",
+        "to": "Ulm (Lichtenau) Rathaus",
+        "dep": "07:25",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 17
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Ulm (Lichtenau) Rathaus",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "08:04",
+        "min": 23
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 98
+     },
+     {
+      "kind": "как в приложении",
+      "min": 84,
+      "changes": 3,
+      "min_wait": 3,
+      "walk_end": 9,
+      "end_stop": "Lichtenau Sommerfeldstraße",
+      "dep": "06:32",
+      "arr": "07:56",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "X34",
+        "from": "Bühl (Baden)",
+        "to": "Ulm (Lichtenau) Rathaus",
+        "dep": "07:25",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 17
+       },
+       {
+        "walk": false,
+        "mode": "Bus",
+        "line": "268",
+        "from": "Ulm (Lichtenau) Rathaus",
+        "to": "Lichtenau Sommerfeldstraße",
+        "dep": "07:45",
+        "arr": "07:48",
+        "wait": 3,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lichtenau Sommerfeldstraße",
+        "to": "работа",
+        "dep": "07:48",
+        "arr": "07:56",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 105
+     },
+     {
+      "kind": "велосипед",
+      "min": 109,
+      "changes": 0,
+      "km": 26.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 109
+       }
+      ],
+      "risky": false,
+      "score": 198
+     }
+    ],
+    "best": "транспорт",
+    "min": 92,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105550A47177C25-S",
+   "src": "Jobbörse",
+   "title": "Maschinenbediener (m/w/d)",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Zell am Harmersbach",
+   "street": "",
+   "lat": 48.343856671,
+   "lon": 8.087533316,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105550A47177C25-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Raum Zell am Harmersbach **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Maschinenbediener (m/w/d) in der holzverarbeitenden Industrie** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * **Maschinen- und Anlagenbedienung** * **Störungsbehebung** * **Qualitätskontrolle**der produzierten Teile Ihr Profil: * Ausbildung: keine * **Berufserfahrung**: nicht erforderlich * **Hard Skills**: Technisches Verständnis und Leistungsbereitschaft * **Arbeitszeit**: Bereitschaft zur 2-Schichtarbeit * **Soft Skills**: Teamgeist und Flexibilität Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Maschinenbediener (m/w/d) im Raum Zell am Harmersbach!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 20.9,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 72,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 15,
+      "end_stop": "Birach",
+      "dep": "05:21",
+      "arr": "06:33",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Biberach",
+        "dep": "05:54",
+        "arr": "06:07",
+        "wait": 6,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS12",
+        "from": "Biberach",
+        "to": "Birach",
+        "dep": "06:13",
+        "arr": "06:19",
+        "wait": 6,
+        "min": 6
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Birach",
+        "to": "работа",
+        "dep": "06:19",
+        "arr": "06:33",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 78
+     },
+     {
+      "kind": "велосипед",
+      "min": 120,
+      "changes": 0,
+      "km": 29.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 120
+       }
+      ],
+      "risky": false,
+      "score": 220
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 343,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 317,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "11:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "11:04",
+        "min": 317
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 343
+     }
+    ],
+    "best": "транспорт",
+    "min": 72,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_13356-105553A26535C57-S",
+   "src": "Jobbörse",
+   "title": "Produktionsmitarbeiter (m/w/d) in der elektroverarbeitenden Industrie",
+   "firma": "BS Pfeiffer GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.474212684,
+   "lon": 7.943509714,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105553A26535C57-S",
+   "posted": "2026-12-23",
+   "desc": "**Ort:** Offenburg **Arbeitszeitmodell:** Vollzeit **Vertragsart:** Arbeitnehmerüberlassung mit Übernahmeoption **Branche:** Elektro **Startzeitpunkt:** ab sofort **Die BS Pfeiffer GmbH ist Ihr Dienstleister im Großraum Achern für eine faire, professionelle Umsetzung Ihrer neuen beruflichen Herausforderungen. Gestalten auch Sie Ihre berufliche Zukunft mit uns!** **Zum nächstmöglichen Zeitpunkt suchen wir die ideale Besetzung für die Position:** **Produktionsmitarbeiter (m/w/d) in der elektroverarbeitenden Industrie** Ihre Vorteile: * **All-in-One**: Umfassende Beratung und unkomplizierter Bewerbungsprozess mit BS Pfeiffer * **Bezahlung:**Attraktives Gehalt mit Zusatzleistungen (z.B. Weihnachtsgeld) * **Sicherheit**: Vermittlung in einen zukunftssicheren Arbeitsplatz * **Work-Life-Balance**: Geregelte Arbeitszeiten * **Onboarding**: Umfangreiche und gründliche Einarbeitung * **Arbeitsumgebung:**Flache Hierarchien, modernes Arbeitsumfeld und ein aufgeschlossenes Team * **Was wir von BS immer bieten können** : Persönlicher Ansprechpartner, großes Unternehmensnetzwerk, kostenlose Arbeitskleidung sowie eine zeitnahe Rückmeldung zum Bewerbungsstatus Ihre Aufgaben: * Durchführung von **Funktionsprüfungen** * **Fehlersuche und Fehlerbehebung** * **Montage**von Elektro-Kleinteilen * **Verpacken**der fertigen Produkte Ihr Profil: * **Berufserfahrung**: Idealerweise erste Berufserfahrung in einem elektroverarbeitenden Unternehmen * **Hard Skills**: Kenntnisse der deutschen Sprache * **Arbeitszeit**: Bereitschaft zur Schichtarbeit * **Soft Skills**: Teamgeist und Flexibilität * **Arbeitsweise:** Strukturiert und selbstständig Bewerben Sie sich jetzt und erfahren Sie mehr über den Kunden und weitere interessante Jobangebote als Produktionsmitarbeiter (m/w/d) in Offenburg und Umgebung!",
+   "zeit": "",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 12.0,
+   "de": "немного",
+   "de_txt": ": Kenntnisse der deutschen Sprache",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 31,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 5,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:04",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 31
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 31,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10000-1209132963-S",
+   "src": "Jobbörse",
+   "title": "Kraftfahrer*in (w/m/d) im Personalcenter Logistik",
+   "firma": "Bundesagentur für Arbeit Agentur für Arbeit Offenburg",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.4742127,
+   "lon": 7.9435097,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209132963-S",
+   "posted": "2026-12-23",
+   "desc": "# Kraftfahrer\\*in (w/m/d) im Personalcenter Logistik (Arbeitsort ist Offenburg) Voll- oder Teilzeit mit Referenzcode 2026\\_E\\_003613 **Arbeitsumfeld** Die Bundesagentur für Arbeit, kurz BA – das sind rund 113.000 Mitarbeitende in ganz Deutschland, die sich für unsere Gesellschaft engagieren. Sie bieten Orientierung auf dem Arbeitsmarkt, unterstützen und sichern Existenzen. Mit ihrem Einsatz tragen sie jeden Tag dazu bei, das Leben von Menschen in herausfordernden Zeiten ein Stück besser zu machen. **Aufgaben und Tätigkeiten** - Sie übernehmen im Schwerpunkt Personenfahrten, jedoch auch Besorgungs- und Kurierfahrten - eine sorgfältige Führung der Fahrtenbücher ist elementar -- Sie kümmern sich um die Überwachung, Reinigung und Pflege der Dienstfahrzeuge **Voraussetzungen** - eine abgeschlossene Berufsausbildung oder eine vergleichbare Qualifikation -- einen Führerschein mit der Fahrerlaubnisklasse B **Idealerweise bringen Sie noch mit:** - einen Führerschein mit der Fahrerlaubnisklasse D ; Sprinter fahren - Erfahrung im Umgang mit E-PKW -- - langjährige, unfallfreie Fahrpraxis (ohne aktuelle Einträge in das Zentralregister des Kraftfahrtbundesamtes) -- - Grundkenntnisse in der Handhabung von Navigationssystemen -- Grundkenntnisse in der Handhabung der Fahrzeuge Ihr Dienstort ist die Agentur für Arbeit Offenburg. Die Fahrten werden hauptsächlich in Baden-Württemberg stattfinden, sind jedoch auch im ganzen Bundesgebiet möglich. Auch Abend- und Wochenendtermine sind möglich, in Einzelfällen auch ggf. Übernachtungen vor Ort. Vergütung fair und transparent: Ihr Gehalt entspricht mindestens der Tätigkeitsebene VII, Entwicklungsstufe 1 des Tarifvertrags der Bundesagentur für Arbeit (www.arbeitsagentur.de/batarifvertrag, derzeit rund 2.819,64 € mtl. brutto, zuzüglich einer Kraftfahrerpauschale von 30%) **Wir bieten:** - Umfassend versorgt: Wir unterstützen Sie mit betrieblicher Altersvorsorge, einem Zuschuss zum Jobticket und vermögenswirksamen Leistungen. - Zeit für Erholung: Sie haben Anspruch auf 31 Urlaubstage pro Jahr sowie zusätzlich frei am 24.12. und 31.12. - Entwicklung ohne Grenzen: Die Karrierewege und Weiterbildungsmöglichkeiten an den über 750 Standorten der Bundesagentur für Arbeit sind umfangreich und vielfältig – lassen Sie uns Ihre Entwicklung zusammen gestalten! - Willkommen mit Plan: Mit unserem strukturierten Onboarding-Programm heißen wir Sie willkommen und machen Sie fit für Ihren neuen Aufgabenbereich. - Flexibilität, die zu Ihrem Leben passt: Ob Gleitzeit, Teilzeit oder Job-Sharing – wir bieten je nach Bereich unterschiedliche, moderne Arbeitsmodelle – lassen Sie uns darüber sprechen! - Familienfreundlich in jeder Lebensphase: Ihr sorgenfreies Arbeiten auch in herausfordernden Lebensabschnitten liegt uns am Herzen – wir unterstützen sie bei der Vereinbarkeit von Familie und Beruf, zum Beispiel bei Betreuungsaufgaben oder beim Wiedereinstieg. - Arbeit, die Sinn macht: Ihr Arbeitsplatz bei uns ist sicher und sinnstiftend, denn Sie tragen dazu bei, den sozialen Frieden in Deutschland zu sichern. - Gleichstellung leben: Nach dem Bundesgleichstellungsgesetz fördern wir aktiv und auf allen Ebenen die Chancengleichheit von Frauen und Männern. - Wertschätzung von Vielfalt: Wir leben kulturelle Offenheit und legen höchsten Wert auf Gleichbehandlung. Wir freuen uns besonders über die Bewerbung von schwerbehinderten und diesen gleichgestellten Menschen. Wir glauben fest daran, dass jeder Mensch seine Fähigkeiten einbringen kann. Mit unserer Inklusionsvereinbarung setzen wir uns aktiv für Inklusion und Diversität ein: Bei uns ist jeder 10. Beschäftigte ein Mensch mit Schwerbehinderung. Dadurch verfügen wir über umfangreiche Erfahrungen, z.B. im achtsamen Umgang miteinander durch die enge Zusammenarbeit mit unseren Schwerbehindertenvertretungen oder durch unsere technischen Berater\\*innen, die die individuell notwendige Arbeitsplatzausstattung prüfen und Sie bei der behinderungsspezifischen Ausstattung Ihres Arbeitsplatzes unterstützen. Bitte fügen Sie Ihren Unterlagen einen Nachweis über Ihre Schwerbehinderung oder Gleichstellung bei. Die Stelle ist nach § 14 Abs. 2 des Teilzeit- und Befristungsgesetzes für 2 Jahre befristet. Aus arbeitsrechtlichen Gründen können gemäß § 14 Abs. 2 des Teilzeit- und Befristungsgesetzes nur Bewerbende berücksichtigt werden, die noch nicht bei der Bundesagentur für Arbeit beschäftigt waren. Eine Teilzeitbeschäftigung ist möglich. Die Auswahlgespräche sind für den 26. Januar 2027 in der Agentur für Arbeit Offenburg geplant. Die Einladungen werden kurzfristig versandt. Bitte bewerben Sie sich mit vollständigen Bewerbungsunterlagen. Für die Bearbeitung Ihrer Bewerbung benötigen wir Ihren Lebenslauf, Abschluss- und Arbeitszeugnisse, einen Nachweis Ihrer Fahrerlaubnis sowie ggf. Ihren Schwerbehindertennachweis (soweit vorhanden). Es werden ausschließlich vollständige Bewerbungsunterlagen berücksichtigt. Bewerben Sie sich jetzt online über unser Bewerbungsportal. Dort können Sie nach einer Registrierung Ihr Bewerbungsprofil erstellen. Bei Unklarheiten hilft unser Erklärvideo weiter: https://www.arbeitsagentur.de/ ba-karriere/bewerbungsportalerklaervideo. Bei technischen Problemen rufen Sie bitte unsere gebührenfreie Hotline an: 0800-4 5555-01. Wir freuen uns auf Sie und Ihre Bewerbung!",
+   "zeit": "Vollzeit / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 12.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "eine abgeschlossene Berufsausbildung oder eine vergleichbare Qualifikation",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 31,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 5,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:04",
+        "min": 5
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 31
+     },
+     {
+      "kind": "велосипед",
+      "min": 72,
+      "changes": 0,
+      "km": 17.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 72
+       }
+      ],
+      "risky": false,
+      "score": 124
+     }
+    ],
+    "best": "транспорт",
+    "min": 31,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3605755110",
    "src": "Kleinanzeigen",
@@ -27705,7 +29959,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-104240A31043C64-S"
+   ],
    "person": "Марина"
   },
   {
@@ -28873,7 +31129,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-104240A31043C64-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -42423,7 +44681,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102626A29876C67-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43230C36-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43230C36-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102627A37769C48-S"
    ],
    "person": "Марина"
   },
@@ -42551,7 +44810,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37463C50-S"
    ],
    "person": "Марина"
   },
@@ -43447,10 +45707,11 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37600C49-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43231C36-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A49639C6-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35999C50-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C28-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C28-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35379C53-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105550A48439C18-S"
    ],
    "person": "Марина"
   },
@@ -44503,7 +46764,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102626A29876C67-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43230C36-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43230C36-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-102627A37769C48-S"
    ],
    "person": "mykyta"
   },
@@ -44631,7 +46893,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28914C69-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37463C50-S"
    ],
    "person": "mykyta"
   },
@@ -45953,10 +48216,11 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37600C49-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A43231C36-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A49639C6-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35999C50-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C28-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A37581C28-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A35379C53-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105550A48439C18-S"
    ],
    "person": "mykyta"
   },
@@ -112601,7 +114865,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-buehl/3606180046-111-8746"
+   ],
    "person": "Марина"
   },
   {
@@ -114390,7 +116656,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/produktionshelfer-m-w-d-buehl/3606180046-111-8746"
+   ],
    "person": "mykyta"
   },
   {
@@ -129119,7 +131387,10 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1478398-8229-1-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-883042bf-477a-4cb9--S"
+   ],
    "person": "mykyta"
   },
   {
@@ -137107,7 +139378,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A45721C29-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28264C73-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28264C73-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A36010C51-S"
    ],
    "person": "mykyta"
   },
@@ -148983,6 +151255,189 @@
     "best": "велосипед",
     "min": 11,
     "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_10001-1001483764-S",
+   "src": "Jobbörse",
+   "title": "Wir suchen eine/n Helfer/in in der Holzproduktion.",
+   "firma": "Ludwig Züfle Holzwerk GmbH",
+   "ort": "Baiersbronn",
+   "street": "Ruhesteinstr. 173",
+   "lat": 48.5159114,
+   "lon": 8.345587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001483764-S",
+   "posted": "2025-06-05",
+   "desc": "# Holz hat Zukunft: Wir machen mehr aus Holz **Ludwig Züfle Holzwerk – Familienbetrieb seit über 100 Jahren** Die Ludwig Züfle Holzwerk GmbH besteht als Familienbetrieb schon seit über 100 Jahren. Die zwischenzeitlich 4. Generation wirkt und leitet unsere Firma in Baiersbronn-Mitteltal. In unserem Unternehmen sind aktuell mehr als 25 erfahrene und qualifizierte Mitarbeitende tätig. Bereits vor 40 Jahren haben wir uns auf die Verarbeitung von Kiefernholz, Douglasie und Lärche spezialisiert. Auf entsprechenden Standorten, und natürlich im einheimischen Umfeld im Schwarzwald und in ganz Baden-Württemberg, wachsen die Hölzer sehr langsam und haben eine Qualität ähnlich der nordischen Hölzer, feinjährig und kleinastig. Diese Kriterien stehen für das Markenzeichen Züfle Holz. Seit vielen Jahren sind wir PEFC- und FSC-zertifiziert, d.h. wir arbeiten nachhaltig. Kapp- und Restholz nutzen wir in unserem modernen Heizwerk thermisch; durch diese Restholzverwertung entsteht bei uns kein Abfall. Unseren Strom erzeugen wir über mehrere Solaranlagen (PV), so unterstützt uns die Sonne dabei den CO2-Ausstoß zu verringern. Zur Ergänzung unseres Teams stellen wir ab sofort eine weitere Unterstützung für unsere Fachkräfte. **Deine Aufgabe:** - Du hilfst unseren Fachkräften bei verschiedenen Aufgaben in der Produktion unserer Produkte. **Dein Profil:** - Vorzugsweise hast du bereits Erfahrung bei Arbeiten mit Holz. **Wir bieten dir:** *Unbefristeten Arbeitsvertrag - Individuelle Einarbeitung: Wir wollen dich aufbauen und mit dir weiter wachsen. - Einen krisensicheren Arbeitsplatz, denn Holz hat Zukunft und uns gibt es schon seit über 111 Jahren. - Gute Bezahlung, ... mehr dazu im Bewerbungsgespräch. - Vermögenswirksame Zusatzleistungen - Job-E-Bike zur privaten und geschäftlichen Nutzung - Unterkunftsmöglichkeit: Wir bieten eine Wohnung zur Anmietung an. Die Miete ist selbst zu tragen, aber die Unterkunft ist eine ideale Lösung für Bewerber, die nicht vor Ort wohnen. **Haben wir dein Interesse geweckt? Du bist interessiert und motiviert?** Wenn du Teil unseres Teams werden möchtest und Freude an einer abwechslungsreichen Tätigkeit mit Holz hast, sende uns eine Bewerbung per E-Mail zu oder schau einfach persönlich vorbei. Wir freuen uns darauf, dich kennen zu lernen.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "mykyta",
+   "km": 19.4,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-11-15T20:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 135,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 1,
+      "end_stop": "Baiersbronn Sternen",
+      "dep": "16:36",
+      "arr": "18:51",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:15",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Ruhestein",
+        "dep": "17:21",
+        "arr": "18:00",
+        "wait": 6,
+        "min": 39
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "200",
+        "from": "Ruhestein",
+        "to": "Baiersbronn Sternen",
+        "dep": "18:32",
+        "arr": "18:50",
+        "wait": 32,
+        "min": 18
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Baiersbronn Sternen",
+        "to": "работа",
+        "dep": "18:50",
+        "arr": "18:51",
+        "min": 1
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 144
+     },
+     {
+      "kind": "велосипед",
+      "min": 119,
+      "changes": 0,
+      "km": 29.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 119
+       }
+      ],
+      "risky": false,
+      "score": 218
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 599,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 573,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "15:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "15:20",
+        "min": 573
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 599
+     }
+    ],
+    "best": "транспорт",
+    "min": 135,
+    "changes": 3
    },
    "status": "open",
    "also_urls": [],
@@ -189069,7 +191524,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A45721C29-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28264C73-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A28264C73-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105555A36010C51-S"
    ],
    "person": "Марина"
   },
@@ -192016,6 +194472,189 @@
    "prof_txt": "",
    "help": "",
    "ru": "",
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ba_10001-1001483764-S",
+   "src": "Jobbörse",
+   "title": "Wir suchen eine/n Helfer/in in der Holzproduktion.",
+   "firma": "Ludwig Züfle Holzwerk GmbH",
+   "ort": "Baiersbronn",
+   "street": "Ruhesteinstr. 173",
+   "lat": 48.5159114,
+   "lon": 8.345587,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001483764-S",
+   "posted": "2025-06-05",
+   "desc": "# Holz hat Zukunft: Wir machen mehr aus Holz **Ludwig Züfle Holzwerk – Familienbetrieb seit über 100 Jahren** Die Ludwig Züfle Holzwerk GmbH besteht als Familienbetrieb schon seit über 100 Jahren. Die zwischenzeitlich 4. Generation wirkt und leitet unsere Firma in Baiersbronn-Mitteltal. In unserem Unternehmen sind aktuell mehr als 25 erfahrene und qualifizierte Mitarbeitende tätig. Bereits vor 40 Jahren haben wir uns auf die Verarbeitung von Kiefernholz, Douglasie und Lärche spezialisiert. Auf entsprechenden Standorten, und natürlich im einheimischen Umfeld im Schwarzwald und in ganz Baden-Württemberg, wachsen die Hölzer sehr langsam und haben eine Qualität ähnlich der nordischen Hölzer, feinjährig und kleinastig. Diese Kriterien stehen für das Markenzeichen Züfle Holz. Seit vielen Jahren sind wir PEFC- und FSC-zertifiziert, d.h. wir arbeiten nachhaltig. Kapp- und Restholz nutzen wir in unserem modernen Heizwerk thermisch; durch diese Restholzverwertung entsteht bei uns kein Abfall. Unseren Strom erzeugen wir über mehrere Solaranlagen (PV), so unterstützt uns die Sonne dabei den CO2-Ausstoß zu verringern. Zur Ergänzung unseres Teams stellen wir ab sofort eine weitere Unterstützung für unsere Fachkräfte. **Deine Aufgabe:** - Du hilfst unseren Fachkräften bei verschiedenen Aufgaben in der Produktion unserer Produkte. **Dein Profil:** - Vorzugsweise hast du bereits Erfahrung bei Arbeiten mit Holz. **Wir bieten dir:** *Unbefristeten Arbeitsvertrag - Individuelle Einarbeitung: Wir wollen dich aufbauen und mit dir weiter wachsen. - Einen krisensicheren Arbeitsplatz, denn Holz hat Zukunft und uns gibt es schon seit über 111 Jahren. - Gute Bezahlung, ... mehr dazu im Bewerbungsgespräch. - Vermögenswirksame Zusatzleistungen - Job-E-Bike zur privaten und geschäftlichen Nutzung - Unterkunftsmöglichkeit: Wir bieten eine Wohnung zur Anmietung an. Die Miete ist selbst zu tragen, aber die Unterkunft ist eine ideale Lösung für Bewerber, die nicht vor Ort wohnen. **Haben wir dein Interesse geweckt? Du bist interessiert und motiviert?** Wenn du Teil unseres Teams werden möchtest und Freude an einer abwechslungsreichen Tätigkeit mit Holz hast, sende uns eine Bewerbung per E-Mail zu oder schau einfach persönlich vorbei. Wir freuen uns darauf, dich kennen zu lernen.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": true,
+   "who": "marina",
+   "km": 19.4,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 135,
+      "changes": 3,
+      "min_wait": 6,
+      "walk_end": 1,
+      "end_stop": "Baiersbronn Sternen",
+      "dep": "16:36",
+      "arr": "18:51",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "16:36",
+        "arr": "16:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "16:47",
+        "arr": "16:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "17:07",
+        "arr": "17:15",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "400",
+        "from": "Achern",
+        "to": "Ruhestein",
+        "dep": "17:21",
+        "arr": "18:00",
+        "wait": 6,
+        "min": 39
+       },
+       {
+        "walk": false,
+        "mode": "Nationalparklinie",
+        "line": "200",
+        "from": "Ruhestein",
+        "to": "Baiersbronn Sternen",
+        "dep": "18:32",
+        "arr": "18:50",
+        "wait": 32,
+        "min": 18
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Baiersbronn Sternen",
+        "to": "работа",
+        "dep": "18:50",
+        "arr": "18:51",
+        "min": 1
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 144
+     },
+     {
+      "kind": "велосипед",
+      "min": 119,
+      "changes": 0,
+      "km": 29.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 119
+       }
+      ],
+      "risky": false,
+      "score": 218
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 599,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 573,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "15:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "15:20",
+        "min": 573
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 599
+     }
+    ],
+    "best": "транспорт",
+    "min": 135,
+    "changes": 3
+   },
    "status": "open",
    "also_urls": [],
    "person": "Марина"
