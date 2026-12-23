@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:52",
+ "generated": "2026-12-23T14:19",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1317,
@@ -9611,7 +9611,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/job-als-reinigungskraft-in-offenburg-14-std-/3606366496-107-9040"
+   ],
    "person": "Марина"
   },
   {
@@ -42374,6 +42376,166 @@
     "best": "транспорт",
     "min": 85,
     "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:jw_065505981",
+   "src": "Jobware",
+   "title": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
+   "firma": "Fahrner Network GmbH Niederlassung Horb",
+   "street": "",
+   "lat": 48.4035425,
+   "lon": 8.0153059,
+   "ort": "Gengenbach",
+   "url": "https://www.jobware.de/job/kommissionierer-m-w-d-mit-staplerschein-in-gengenbach-065505981",
+   "posted": "2026-12-09",
+   "desc": "",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 15.0,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-09T04:24",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 46,
+      "changes": 1,
+      "min_wait": 6,
+      "walk_end": 7,
+      "end_stop": "Gengenbach",
+      "dep": "05:21",
+      "arr": "06:07",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Gengenbach",
+        "dep": "05:54",
+        "arr": "06:01",
+        "wait": 6,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach",
+        "to": "работа",
+        "dep": "06:01",
+        "arr": "06:07",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 49
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 22.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 180,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 154,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "08:21",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "08:21",
+        "min": 154
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 180
+     }
+    ],
+    "best": "транспорт",
+    "min": 46,
+    "changes": 1
    },
    "status": "open",
    "also_urls": [],
@@ -116577,66 +116739,6 @@
    },
    "status": "open",
    "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_16388-QTJCQK6PE43TR2MP-S",
-   "src": "Jobbörse",
-   "title": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
-   "firma": "Fahrner Network GmbH Niederlassung Horb",
-   "ort": "Gengenbach",
-   "street": "",
-   "lat": 48.401978158,
-   "lon": 8.024364357,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16388-QTJCQK6PE43TR2MP-S",
-   "posted": "2026-12-08",
-   "desc": "###### Zusammenfassung Wir suchen ab sofort Kommissionier \\(m/w/d\\) mit Staplerschein in Vollzeit für unseren Kunden in Gengenbach im 2-Schichtsystem. ###### Über den Kunden **FAHRNER GRUPPE** Gegründet im Jahr 1923 steht Fahrner seit über 100 Jahren auf dem Gebiet der Logistik für inhabergeführtes Unternehmertum – persönlich, zuverlässig, kompetent. Die Fahrner Network GmbH als Teil der Fahrner Gruppe ist ein starkes und international agierendes Unternehmen. Die Schwerpunkte liegen in der Übernahme komplexer Dienstleistungen entlang einer Wertschöpfungskette. ###### Beschreibung **Ihre Aufgaben** - Kommissionieren von Waren nach Auftrag - Scannen und Verpacken von Artikeln - Bedienung von Flurförderfahrzeugen - Unterstützung bei Lagerorganisation und Bestandskontrollen ###### Anforderungen **Ihre Qualifikation** - Gültiger Staplerschein und Erfahrung im Umgang mit Flurförderzeugen - Erfahrung im Lager- und Logistikbereich von Vorteil - Zuverlässige und sorgfältige Arbeitsweise - Körperliche Belastbarkeit und Teamfähigkeit - Bereitschaft zur Schichtarbeit \\(2-Schicht\\) ###### Was wir bieten **Ihre Vorteile** - unbefristeter Arbeitsvertrag mit attraktiver Vergütung und Sozialleistungen, sowie übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Urlaubs- und Weihnachtsgeld - Zuschläge für Mehr-, Schicht-, Sonn- und Feiertagsarbeit Möglichkeit von Abschlagszahlungen zur finanziellen Flexibilität - Bis zu 30 Urlaubstage pro Jahr - Kostenfreie Vorsorgeuntersuchungen sowie Bereitstellung von Arbeitskleidung - Professionelle Betreuung durch das gesamte Fahrner Network Team – von der Bewerbung bis zum Vertragsabschluss - Gute Übernahmechancen bei renommierten Unternehmen ###### Mehr Informationen **Werden Sie Teil unseres Teams!** Wir nehmen uns die Zeit, Sie persönlich kennenzulernen und einen für Sie passenden Job zu finden. Auf Basis Ihres individuellen Werdegangs, Ihrer Ambitionen sowie Fähigkeiten entwickeln wir gemeinsam den besten Weg für Ihre Karriere. In unserer Stellenbörse finden Sie unsere aktuellen Jobangebote **www.fahrner-job.com**. Wir haben Ihr Interesse geweckt? Dann bewerben Sie sich noch heute. Gerne können Sie uns wie folgt kontaktieren: - Telefon: +49 7443 96 76 80 15 - WhatsApp: +49 174 34 29 301 - E-Mail: personal@fahrnernetwork.com **Wir freuen uns, bald von Ihnen zu hören!**",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 15.0,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Kommissionierer (m/w/d) mit Staplerschein in Gengenbach",
-   "prof": true,
-   "agency": true,
-   "kind": "Склад / логистика",
-   "first_seen": "2026-11-19T10:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 94,
-      "changes": 0,
-      "km": 22.9,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 94
-       }
-      ],
-      "risky": false,
-      "score": 168
-     }
-    ],
-    "best": "велосипед",
-    "min": 94,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/kommissionierer-m-w-d-mit-staplerschein-in-gengenbach-065505981"
-   ],
    "person": "mykyta"
   },
   {
@@ -205156,6 +205258,120 @@
    "person": "Марина"
   },
   {
+   "id": "marina:jw_063985506",
+   "src": "Jobware",
+   "title": "Reinigungskraft (m/w/d) in Teilzeit",
+   "firma": "NOVELLUS Integrierte Dienste GmbH",
+   "street": "",
+   "lat": 48.5605374,
+   "lon": 7.9778001,
+   "ort": "Appenweier",
+   "url": "https://www.jobware.de/job/reinigungskraft-m-w-d-in-teilzeit-063985506",
+   "posted": "2026-09-03",
+   "desc": "",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 8.3,
+   "de": "?",
+   "de_txt": "",
+   "agency": false,
+   "kind": "Уборка",
+   "first_seen": "2026-11-04T13:04",
+   "prof": false,
+   "prof_txt": "",
+   "help": "",
+   "ru": "",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 40,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 7,
+      "end_stop": "Urloffen Zimmern",
+      "dep": "05:21",
+      "arr": "06:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "05:32",
+        "arr": "05:41",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7135",
+        "from": "Appenweier",
+        "to": "Urloffen Zimmern",
+        "dep": "05:52",
+        "arr": "05:55",
+        "wait": 11,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Urloffen Zimmern",
+        "to": "работа",
+        "dep": "05:55",
+        "arr": "06:01",
+        "min": 7
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 43
+     },
+     {
+      "kind": "велосипед",
+      "min": 52,
+      "changes": 0,
+      "km": 12.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 52
+       }
+      ],
+      "risky": false,
+      "score": 84
+     }
+    ],
+    "best": "транспорт",
+    "min": 40,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "alexey:ba_19134-0068421163-S",
    "src": "Jobbörse",
    "title": "Gärtner (m/w/d)",
@@ -208209,169 +208425,6 @@
    "status": "open",
    "also_urls": [],
    "person": "Алексей"
-  },
-  {
-   "id": "marina:ba_10000-1209021401-S",
-   "src": "Jobbörse",
-   "title": "Reinigungskraft (m/w/d) in Teilzeit",
-   "firma": "NOVELLUS Integrierte Dienste GmbH",
-   "ort": "Appenweier",
-   "street": "Im Ettenbach 13a",
-   "lat": 48.5507838,
-   "lon": 7.9710961,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209021401-S",
-   "posted": "2026-12-14",
-   "desc": "Du hast einen Sinn für Sauberkeit und Ordnung. Du liebst es, eine saubere und ansprechende Umgebung für Mitarbeiter und Kunden zu schaffen. Du suchst eine Anstellung, in der Du montags bis freitags von 15:45 Uhr bis 20:45 Uhr Deine Arbeitsleistung in ein qualifiziertes, motiviertes Team einbringen kannst. **Dann komm als Persönlichkeit zum Q-FOX®!** Die **NOVELLUS Integrierte Dienste GmbH** ist ein Unternehmen der **Q-FOX® Gruppe**. Als zentraler Service-Dienstleister unserer Unternehmensgruppe erbringen wir die erforderliche technische Infrastruktur und Ausstattung sowie alle Services in den Bereichen Organisation, Immobilien, Versicherungen, Finanzen, Personal und Marketing, welche für den Geschäftsbetrieb der Inhaltsgesellschaften benötigt werden.",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": true,
-   "who": "marina",
-   "km": 8.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-11-04T13:04",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 38,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 19,
-      "end_stop": "Appenweier",
-      "dep": "18:36",
-      "arr": "19:15",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "18:36",
-        "arr": "18:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "18:47",
-        "arr": "18:56",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Appenweier",
-        "to": "работа",
-        "dep": "18:56",
-        "arr": "19:15",
-        "min": 19
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 38
-     },
-     {
-      "kind": "как в приложении",
-      "min": 57,
-      "changes": 1,
-      "min_wait": 19,
-      "walk_end": 11,
-      "end_stop": "Urloffen Straßburger Straße",
-      "dep": "05:21",
-      "arr": "06:19",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "05:32",
-        "arr": "05:41",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7135",
-        "from": "Appenweier",
-        "to": "Urloffen Straßburger Straße",
-        "dep": "06:00",
-        "arr": "06:08",
-        "wait": 19,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Urloffen Straßburger Straße",
-        "to": "работа",
-        "dep": "06:08",
-        "arr": "06:19",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 60
-     },
-     {
-      "kind": "велосипед",
-      "min": 49,
-      "changes": 0,
-      "km": 11.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 49
-       }
-      ],
-      "risky": false,
-      "score": 78
-     }
-    ],
-    "best": "транспорт",
-    "min": 38,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.jobware.de/job/reinigungskraft-m-w-d-in-teilzeit-063985506"
-   ],
-   "person": "Марина"
   }
  ]
 }
