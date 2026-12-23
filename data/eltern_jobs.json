@@ -1,9 +1,353 @@
 {
- "generated": "2026-12-23T18:42",
+ "generated": "2026-12-23T22:12",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1188,
+ "count": 1189,
  "items": [
+  {
+   "id": "marina:ba_11868-13964800-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (m/w/d)",
+   "firma": "I.K.Hofmann GmbH",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.339735198,
+   "lon": 7.872018726,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13964800-S",
+   "posted": "2026-12-23",
+   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit als Kommissionierer (m/w/d) für unseren namhaften Kunden in 77933 Lahr. Ihre Aufgaben: - Kommissionierung händisch anhand von Listen Ihre Qualifikation: - Bereitschaft zur 2-Schicht - Erste Erfahrung im Lager von Vorteil Ihr Vorteil: Wir sind eine internationale Unternehmensgruppe mit über 20.000 Mitarbeitern in Deutschland, Österreich, Tschechien, Slowakei, Schweiz, Italien, Ungarn und den USA. - Qualifikationsübergreifende Einstiegsmöglichkeiten - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Weitere Zusatzleistungen und optionale Zulagen - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Chance auf Übernahme durch unseren Kunden Ihr Kontakt zu Hofmann: Bewerben Sie sich noch heute. Gerne beantworten wir Ihre Fragen telefonisch: 07821 920880 oder per E-Mail unter: jobs-lahr@hofmann.info Wir freuen uns, bald von Ihnen zu hören! Wir wertschätzen Vielfalt und begrüßen daher alle Bewerbungen - unabhängig von Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion/Weltanschauung, Behinderung, Alter sowie sexueller Orientierung und Identität.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2026-12-23T20:42",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_11868-13964800-S",
+   "src": "Jobbörse",
+   "title": "Kommissionierer (m/w/d)",
+   "firma": "I.K.Hofmann GmbH",
+   "ort": "Lahr",
+   "street": "",
+   "lat": 48.339735198,
+   "lon": 7.872018726,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13964800-S",
+   "posted": "2026-12-23",
+   "desc": "Verschiedene Auszeichnungen und Zertifikate von namhaften Institutionen, dazu gehören zum Beispiel Great Place to Work, Audit Beruf und Familie, sowie der Deutsche Qualitätspreis, belegen unsere Arbeitsplatz- und Dienstleistungsqualität. Wir suchen Sie! - Ab sofort, in Vollzeit als Kommissionierer (m/w/d) für unseren namhaften Kunden in 77933 Lahr. Ihre Aufgaben: - Kommissionierung händisch anhand von Listen Ihre Qualifikation: - Bereitschaft zur 2-Schicht - Erste Erfahrung im Lager von Vorteil Ihr Vorteil: Wir sind eine internationale Unternehmensgruppe mit über 20.000 Mitarbeitern in Deutschland, Österreich, Tschechien, Slowakei, Schweiz, Italien, Ungarn und den USA. - Qualifikationsübergreifende Einstiegsmöglichkeiten - Übertarifliche Bezahlung - Lohnsteigerung durch tarifliche Branchenzuschläge - Weitere Zusatzleistungen und optionale Zulagen - Urlaubs- und Weihnachtsgeld - Kostenlose, persönliche Schutzausrüstung - Chance auf Übernahme durch unseren Kunden Ihr Kontakt zu Hofmann: Bewerben Sie sich noch heute. Gerne beantworten wir Ihre Fragen telefonisch: 07821 920880 oder per E-Mail unter: jobs-lahr@hofmann.info Wir freuen uns, bald von Ihnen zu hören! Wir wertschätzen Vielfalt und begrüßen daher alle Bewerbungen - unabhängig von Geschlecht, Nationalität, ethnischer und sozialer Herkunft, Religion/Weltanschauung, Behinderung, Alter sowie sexueller Orientierung und Identität.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-23T20:42",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 66,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 3,
+      "end_stop": "Lahr Lammstraße",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Lammstraße",
+        "dep": "07:27",
+        "arr": "07:35",
+        "wait": 11,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Lammstraße",
+        "to": "работа",
+        "dep": "07:35",
+        "arr": "07:38",
+        "min": 3
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 72
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 266,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 240,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "10:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "10:58",
+        "min": 240
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 266
+     },
+     {
+      "kind": "велосипед",
+      "min": 146,
+      "changes": 0,
+      "km": 35.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 146
+       }
+      ],
+      "risky": false,
+      "score": 272
+     }
+    ],
+    "best": "транспорт",
+    "min": 66,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_10001-1004200539-S",
    "src": "Jobbörse",
@@ -3453,6 +3797,191 @@
    },
    "status": "open",
    "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ba_12608-1478398-8229-1-S",
+   "src": "Jobbörse",
+   "title": "Mitarbeiter Abholservice (m/w/d)",
+   "firma": "REWE Markt GmbH ZwNL Südwest",
+   "ort": "Bühl",
+   "street": "",
+   "lat": 48.6908164,
+   "lon": 8.1558133,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1478398-8229-1-S",
+   "posted": "2026-12-23",
+   "desc": "Ort: 77815 Bühl | Vertragsart: Teilzeit, befristet, 20-30 Stunden/Woche | Job-ID: 990461 Du liebst es, Menschen ein Lächeln aufs Gesicht zu zaubern? In deiner REWE Klingenberg oHG sorgst du dafür, dass sich deine Kund:innen jederzeit willkommen und gut beraten fühlen. Was wir bieten: REWE ist dein sicherer und nachhaltiger Arbeitgeber – deutschlandweit und bei dir um die Ecke. Bei uns stehst du im Mittelpunkt. Du kannst schnell Verantwortung übernehmen und den Lebensmitteleinzelhandel mitgestalten – sogar bis in die Selbständigkeit mit deinem eigenen REWE Markt. Entdecke deine Vorteile in unserem Team: - Ankommen, aber richtig – wir sind ein eingespieltes Team, das dich vom ersten Tag an unterstützt und einarbeitet, damit du dich sofort wohlfühlst - Mehr vom Gehalt – eine attraktive Vergütung und 5 % Einkaufsrabatt bei REWE und PENNY sowie weitere Rabatte beim toom Baumarkt und bei der DERTOUR Group - Heute schon an morgen denken – wir bieten dir tolle Angebote zur Altersvorsorge in der REWE Group-Pensionskasse - Gestalte deine Zukunft – mit unseren umfassenden Angeboten an Seminaren, Coachings und E-Learnings - Angebote für deine Freizeit – wir bieten dir Vergünstigungen in Fitnessstudios sowie Rabatte bei zahlreichen Onlineshops - Zusammen unvergessliche Momente schaffen – wir feiern unseren Zusammenhalt mit internen Veranstaltungen wie beispielsweise Jubiläen oder Teamevents - Vielfalt gemeinsam leben – konzernweite und regionale Netzwerke wie z. B. unser LGBTIQ-Netzwerk Was du bei uns bewegst: - Du bearbeitest vor Ort die Onlinebestellungen über ein internes REWE System und bereitest sie für den Abholservice und den Lieferservice vor - Du packst die Waren und stellst den Kund:innen das Paket termingerecht zum Abholzeitpunkt bereit - Du kassierst und sorgst für eine korrekte Abrechnung - Du kontrollierst fachgerecht den Wareneingang und achtest auf die Mindesthaltbarkeitsdaten - Du unterstützt im Verkauf und kümmerst dich um die Warenverräumung sowie die Preisauszeichnung Was uns überzeugt: - Deine erste Erfahrung im Handel, als Kommissionierer:in oder im Lager – aber auch Quereinsteiger:innen sind herzlich willkommen - Idealerweise deine Erfahrung im Umgang mit Programmen zur Bearbeitung von Onlinebestellungen oder deine Bereitschaft, diesen zu lernen - Deine zuverlässige und gewissenhafte Arbeitsweise sowie deine Freundlichkeit - Deine Termintreue und deine Fähigkeit, dir deine Aufgaben entsprechend einzuteilen - Deine Bereitschaft, in einem flexiblen Schichtsystem zu arbeiten Du bist dir nicht sicher, ob du alle Anforderungen erfüllst? Bewirb dich gern trotzdem auf die Stelle und wir prüfen deine Unterlagen. Weitere Informationen erhältst du unterrewe.de/karriere . Du hast noch Fragen zu deiner Online-Bewerbung oder zu unserem Bewerbungsprozess? Dann schau auf unseren FAQ vorbei. Wir betonen ausdrücklich, dass bei uns alle Menschen - unabhängig von Geschlecht/geschlechtlicher Identität, ethnischer Herkunft und Nationalität, sozialer Herkunft, Religion/Weltanschauung, körperlichen und geistigen Fähigkeiten, Alter sowie sexueller Orientierung oder weiteren individuellen Merkmalen - gleichermaßen willkommen sind.",
+   "zeit": " / Teilzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 18.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Другое",
+   "first_seen": "2026-12-23T00:20",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 74,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 31,
+      "end_stop": "Bühl (Baden)",
+      "dep": "21:36",
+      "arr": "22:50",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "22:20",
+        "arr": "22:50",
+        "min": 31
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 77
+     },
+     {
+      "kind": "как в приложении",
+      "min": 100,
+      "changes": 2,
+      "min_wait": 11,
+      "walk_end": 4,
+      "end_stop": "Kappelwindeck Öhinghaltweg",
+      "dep": "21:36",
+      "arr": "23:17",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "21:36",
+        "arr": "21:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "21:47",
+        "arr": "21:56",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "22:07",
+        "arr": "22:20",
+        "wait": 11,
+        "min": 13
+       },
+       {
+        "walk": false,
+        "mode": "Anruflinientaxi",
+        "line": "271",
+        "from": "Bühl (Baden)",
+        "to": "Kappelwindeck Öhinghaltweg",
+        "dep": "22:50",
+        "arr": "23:13",
+        "wait": 30,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelwindeck Öhinghaltweg",
+        "to": "работа",
+        "dep": "23:13",
+        "arr": "23:17",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "велосипед",
+      "min": 94,
+      "changes": 0,
+      "km": 23.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 94
+       }
+      ],
+      "risky": false,
+      "score": 168
+     }
+    ],
+    "best": "транспорт",
+    "min": 74,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-883042bf-477a-4cb9--S"
+   ],
    "person": "mykyta"
   },
   {
@@ -50903,167 +51432,6 @@
    "person": "Марина"
   },
   {
-   "id": "mykyta:ba_10001-1004119709-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter (m/w/d) auf den Deponien & Wertstoffhöfen",
-   "firma": "Landratsamt Ortenaukreis",
-   "ort": "Offenburg",
-   "street": "Badstr. 20",
-   "lat": 48.46461385,
-   "lon": 7.940557668,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004119709-S",
-   "posted": "2026-12-07",
-   "desc": "Wir, das Landratsamt Ortenaukreis, arbeiten tagtäglich für die Menschen in unserer Region und eine lebenswerte Zukunft. Als moderne Kommunalverwaltung mit rund 2.700 Mitarbeitenden bieten wir Sicherheit, individuelle Entwicklungsmöglichkeiten und ein wertschätzendes Miteinander. Der Eigenbetrieb Abfallwirtschaft entsorgt den Hausmüll von über 440.000 Menschen im Ortenaukreis und gewinnt dabei aus Abfällen von heute die Ressourcen von morgen. Zur Verstärkung unseres Teams suchen wir Sie als ## Mitarbeiter (m/w/d) ### als Minijob auf den Deponien & Wertstoffhöfen Wir suchen Verstärkung für unsere Abfallannahmestellen auf Minijob-Basis. Wenn Sie zeitlich flexibel sind und Freude am Umgang mit Kundinnen und Kunden mitbringen, freuen wir uns auf Ihre Bewerbung. ### Ihre Aufgaben - Unterstützung des Personals auf unseren Abfallannahmestellen ### Ihre Kompetenzen - Einsatzfreude - höfliches und freundliches Auftreten - Teamfähigkeit - Führerschein der Klasse B und die Bereitschaft, den eigenen PKW für Dienstfahrten innerhalb des Ortenaukreises einzusetzen **Hier sind bereits einige wichtige Informationen zu dieser Beschäftigung für Sie:** - Der Einsatz erfolgt grundsätzlich immer samstags von 8:00 bis 13:00 Uhr und ggf. nach Absprache auch unter der Woche. - Die Beschäftigung erfolgt im Rahmen eines Minijobs. Der monatliche Grundverdienst (für die regulären Samstage) beträgt bei 5 Stunden pro Woche etwa 378 Euro und steigt mit zunehmender Dauer der Betriebszugehörigkeit an. Der maximale Verdienst liegt ab 01.01.2027 bei 633 Euro monatlich, abhängig von zusätzlichen Einsätzen. - Vergütung und Urlaub erfolgt nach Tarifvertrag. - Die Einsätze werden vorab auf verschiedene Wertstoffhöfe im Ortenaukreis eingeteilt. Ein heimatnaher Einsatz wird nach Möglichkeit berücksichtigt, kann jedoch nicht garantiert werden. - Man kann nur einen Minijob neben seinem sozialversicherungspflichtigen Hauptjob ausüben, d. h. sollten Sie bereits an anderer Stelle einen Minijob haben, so wäre eine Anstellung bei uns möglich, dann aber voll steuer- und sozialversicherungspflichtig. ### Wir geben Auskunft - bei fachlichen Fragen: Michael Lehmann, Eigenbetrieb Abfallwirtschaft, 0781 805 9615 - bei Fragen zum Bewerbungsprozess: Jochen Keller, Personalamt, 0781 805 1485",
-   "zeit": " / Minijob",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 12.8,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Другое",
-   "first_seen": "2026-12-07T11:07",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 46,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 20,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:19",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:19",
-        "min": 20
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 46
-     },
-     {
-      "kind": "как в приложении",
-      "min": 45,
-      "changes": 1,
-      "min_wait": 7,
-      "walk_end": 7,
-      "end_stop": "Offenburg Rathaus/Zentrum",
-      "dep": "05:21",
-      "arr": "06:06",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "05:21",
-        "arr": "05:32",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "05:32",
-        "arr": "05:48",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7141",
-        "from": "Offenburg Bahnhof / ZOB",
-        "to": "Offenburg Rathaus/Zentrum",
-        "dep": "05:55",
-        "arr": "05:59",
-        "wait": 7,
-        "min": 4
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Rathaus/Zentrum",
-        "to": "работа",
-        "dep": "05:59",
-        "arr": "06:06",
-        "min": 7
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 48
-     },
-     {
-      "kind": "велосипед",
-      "min": 77,
-      "changes": 0,
-      "km": 18.8,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 77
-       }
-      ],
-      "risky": false,
-      "score": 134
-     }
-    ],
-    "best": "транспорт",
-    "min": 46,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "mykyta"
-  },
-  {
    "id": "mykyta:ka_3564765805",
    "src": "Kleinanzeigen",
    "title": "Produktionsmitarbeiter (m/w/d) bis zu 24,50 €/Std. (29165490)",
@@ -86176,6 +86544,170 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ka_3550103787",
+   "src": "Kleinanzeigen",
+   "title": "Lagerhelfer (m/w/d) | Offenburg | Vollzeit | Adecco | Job | Staplerfahrer",
+   "firma": "Adecco Deutschland",
+   "ort": "Offenburg",
+   "plz": "77652",
+   "street": "",
+   "lat": 48.5043898,
+   "lon": 7.9388417,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-offenburg-vollzeit-adecco-job-staplerfahrer/3550103787-247-9040",
+   "posted": "2026-11-23",
+   "posted_time": "17:07",
+   "desc": "Du packst gerne mit an, behältst im Lager den Überblick und fühlst dich auf dem Stapler sicher? Dann haben wir genau den richtigen Job für dich! Für unseren namhaften Kunden aus der Industrie in Offenburg ,suchen wir motivierte Lagerhelfer (m/w/d) mit Staplerschein und praktischer Erfahrung, die Lust auf eine neue berufliche Herausforderung haben. Freu dich auf einen abwechslungsreichen Arbeitsplatz, einen attraktiven Stundenlohn ab 17,47 € und die Chance, deine Erfahrung in einem modernen Industrieunternehmen einzubringen. Starte jetzt mit Adecco durch und werde Teil eines starken Teams! **Deine Vorteile** * Attraktiver Stundenlohn: Ab 17,47 € pro Stunde. * Tarifliche Bezahlung: Faire Vergütung nach den geltenden tariflichen Regelungen. * Urlaubs- und Weihnachtsgeld: Profitiere von zusätzlichen Sonderzahlungen im Rahmen der geltenden tariflichen Voraussetzungen. * Übernahmeoption: Bei guter Zusammenarbeit besteht die Möglichkeit, vom Kunden übernommen zu werden. * Persönliche Betreuung: Dein Adecco-Team begleitet dich während deines Einsatzes und steht dir bei Fragen zur Seite. * Abwechslungsreiche Tätigkeit: Arbeite in einem modernen Industrieumfeld und bringe deine Erfahrung aktiv ein. * Berufliche Perspektiven: Nutze die Chance, deine Kenntnisse zu erweitern und dich weiterzuentwickeln. **Deine Aufgaben** * Du unterstützt das Team bei allen anfallenden Lager- und Logistiktätigkeiten. * Du transportierst Waren und Materialien sicher mit dem Gabelstapler. * Du sorgst für eine ordnungsgemäße Einlagerung und Bereitstellung von Waren. * Du unterstützt bei der Warenkontrolle und achtest auf Ordnung und Sauberkeit im Lager. * Du hältst die geltenden Sicherheits- und Qualitätsvorschriften ein. **Das bringst du mit** * Einen gültigen Staplerschein und praktische Erfahrung im Umgang mit Flurförderzeugen. * Erste Erfahrung im Lager, in der Logistik oder im industriellen Umfeld. * Bereitschaft zur Arbeit im 3-Schicht-System. * Zuverlässigkeit, Teamfähigkeit und eine sorgfältige Arbeitsweise. * Gute Deutschkenntnisse für die Kommunikation im Arbeitsalltag. **Abschluss** Dann sollten wir uns unbedingt kennenlernen! Bitte sende uns Deinen Lebenslauf bevorzugt über unsere Online-Bewerbungsplattform oder über die angegebene E-Mail-Adresse und wir setzen uns mit Dir in Verbindung. Wir freuen uns über die Bewerbung von Menschen, die zur Vielfalt unseres Unternehmens beitragen. **Kontakt** Sandy-Patricia Weissenrieder Tel.: 07819322813",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 10.9,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse für die Kommunikation im Arbeitsalltag.",
+   "help": "",
+   "ru": "",
+   "prof_txt": "ierte Lagerhelfer (m/w/d) mit Staplerschein und praktischer Erfahrung, die Lust auf eine neue beruflich",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-11-23T17:29",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 56,
+      "changes": 1,
+      "min_wait": 8,
+      "walk_end": 14,
+      "end_stop": "Griesheim Am Schwabweg",
+      "dep": "06:59",
+      "arr": "07:55",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Griesheim Am Schwabweg",
+        "dep": "07:34",
+        "arr": "07:42",
+        "wait": 8,
+        "min": 8
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Griesheim Am Schwabweg",
+        "to": "работа",
+        "dep": "07:42",
+        "arr": "07:55",
+        "min": 14
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 84,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 58,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "06:45",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "06:45",
+        "min": 58
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 84
+     },
+     {
+      "kind": "велосипед",
+      "min": 60,
+      "changes": 0,
+      "km": 14.5,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 60
+       }
+      ],
+      "risky": false,
+      "score": 100
+     }
+    ],
+    "best": "транспорт",
+    "min": 56,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-m-w-d-bei-hansgrohe-offenburg-vollzeit-adecco-job-staplerfahrer/3550103777-247-9039"
+   ],
+   "person": "mykyta"
+  },
+  {
    "id": "marina:ka_3393452057",
    "src": "Kleinanzeigen",
    "title": "Produktionshelfer/in (m/w/d) in 77781 Biberach/Baden",
@@ -109149,7 +109681,7 @@
     "min": 11,
     "changes": 0
    },
-   "status": "open",
+   "status": "not_interested",
    "also_urls": [],
    "person": "mykyta"
   },
@@ -115253,192 +115785,6 @@
    },
    "status": "open",
    "also_urls": [],
-   "person": "mykyta"
-  },
-  {
-   "id": "mykyta:ba_12608-1461092-8229-1-S",
-   "src": "Jobbörse",
-   "title": "Mitarbeiter Abholservice (m/w/d)",
-   "firma": "REWE Markt GmbH ZwNL Südwest",
-   "ort": "Bühl",
-   "street": "",
-   "lat": 48.6912872,
-   "lon": 8.1515688,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1461092-8229-1-S",
-   "posted": "2026-10-16",
-   "desc": "Ort: 77815 Bühl | Vertragsart: Teilzeit, befristet | Job-ID: 984111 Du liebst es, Menschen ein Lächeln aufs Gesicht zu zaubern? In deiner REWE Klingenberg oHG sorgst du dafür, dass sich deine Kund:innen jederzeit willkommen und gut beraten fühlen. Was wir bieten: REWE ist dein sicherer und nachhaltiger Arbeitgeber – deutschlandweit und bei dir um die Ecke. Bei uns stehst du im Mittelpunkt. Du kannst schnell Verantwortung übernehmen und den Lebensmitteleinzelhandel mitgestalten – sogar bis in die Selbständigkeit mit deinem eigenen REWE Markt. Entdecke deine Vorteile in unserem Team: - Ankommen, aber richtig – wir sind ein eingespieltes Team, das dich vom ersten Tag an unterstützt und einarbeitet, damit du dich sofort wohlfühlst - Mehr vom Gehalt – eine attraktive Vergütung und 5 % Einkaufsrabatt bei REWE und PENNY sowie weitere Rabatte beim toom Baumarkt und bei der DERTOUR Group - Heute schon an morgen denken – wir bieten dir tolle Angebote zur Altersvorsorge in der REWE Group-Pensionskasse - Gestalte deine Zukunft – mit unseren umfassenden Angeboten an Seminaren, Coachings und E-Learnings - Angebote für deine Freizeit – wir bieten dir Vergünstigungen in Fitnessstudios sowie Rabatte bei zahlreichen Onlineshops - Zusammen unvergessliche Momente schaffen – wir feiern unseren Zusammenhalt mit internen Veranstaltungen wie beispielsweise Jubiläen oder Teamevents - Vielfalt gemeinsam leben – konzernweite und regionale Netzwerke wie z. B. unser LGBTIQ-Netzwerk Was du bei uns bewegst: - Du bearbeitest vor Ort die Onlinebestellungen über ein internes REWE System und bereitest sie für den Abholservice und den Lieferservice vor - Du packst die Waren und stellst den Kund:innen das Paket termingerecht zum Abholzeitpunkt bereit - Du kassierst und sorgst für eine korrekte Abrechnung - Du kontrollierst fachgerecht den Wareneingang und achtest auf die Mindesthaltbarkeitsdaten - Du unterstützt im Verkauf und kümmerst dich um die Warenverräumung sowie die Preisauszeichnung Was uns überzeugt: - Deine erste Erfahrung im Handel, als Kommissionierer:in oder im Lager – aber auch Quereinsteiger:innen sind herzlich willkommen - Idealerweise deine Erfahrung im Umgang mit Programmen zur Bearbeitung von Onlinebestellungen oder deine Bereitschaft, diesen zu lernen - Deine zuverlässige und gewissenhafte Arbeitsweise sowie deine Freundlichkeit - Deine Termintreue und deine Fähigkeit, dir deine Aufgaben entsprechend einzuteilen - Deine Bereitschaft, in einem flexiblen Schichtsystem zu arbeiten Du bist dir nicht sicher, ob du alle Anforderungen erfüllst? Bewirb dich gern trotzdem auf die Stelle und wir prüfen deine Unterlagen. Weitere Informationen erhältst du unterrewe.de/karriere . Du hast noch Fragen zu deiner Online-Bewerbung oder zu unserem Bewerbungsprozess? Dann schau auf unseren FAQ vorbei. Wir betonen ausdrücklich, dass bei uns alle Menschen - unabhängig von Geschlecht/geschlechtlicher Identität, ethnischer Herkunft und Nationalität, sozialer Herkunft, Religion/Weltanschauung, körperlichen und geistigen Fähigkeiten, Alter sowie sexueller Orientierung oder weiteren individuellen Merkmalen - gleichermaßen willkommen sind.",
-   "zeit": " / Teilzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 18.4,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": true,
-   "kind": "Другое",
-   "first_seen": "2026-11-15T23:00",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 71,
-      "changes": 1,
-      "min_wait": 11,
-      "walk_end": 27,
-      "end_stop": "Bühl (Baden)",
-      "dep": "06:32",
-      "arr": "07:43",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Bühl (Baden)",
-        "to": "работа",
-        "dep": "07:17",
-        "arr": "07:43",
-        "min": 27
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 74
-     },
-     {
-      "kind": "как в приложении",
-      "min": 72,
-      "changes": 2,
-      "min_wait": 9,
-      "walk_end": 11,
-      "end_stop": "Kappelwindeck Bachschlossschule",
-      "dep": "06:32",
-      "arr": "07:45",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Bühl (Baden)",
-        "dep": "07:03",
-        "arr": "07:17",
-        "wait": 11,
-        "min": 14
-       },
-       {
-        "walk": false,
-        "mode": "Bus",
-        "line": "268",
-        "from": "Bühl (Baden)",
-        "to": "Kappelwindeck Bachschlossschule",
-        "dep": "07:26",
-        "arr": "07:34",
-        "wait": 9,
-        "min": 8
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Kappelwindeck Bachschlossschule",
-        "to": "работа",
-        "dep": "07:34",
-        "arr": "07:45",
-        "min": 11
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 78
-     },
-     {
-      "kind": "велосипед",
-      "min": 93,
-      "changes": 0,
-      "km": 22.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 93
-       }
-      ],
-      "risky": false,
-      "score": 166
-     }
-    ],
-    "best": "транспорт",
-    "min": 71,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1478398-8229-1-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-883042bf-477a-4cb9--S"
-   ],
    "person": "mykyta"
   },
   {
@@ -125246,7 +125592,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13964801-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -155481,167 +155829,6 @@
    "person": "Марина"
   },
   {
-   "id": "marina:ba_10001-1004008287-S",
-   "src": "Jobbörse",
-   "title": "Küchenchef (m/w/d) auf Schloss Staufenberg",
-   "firma": "Hotel Ritter Durbach GmbH & Co.KG",
-   "ort": "Durbach",
-   "street": "Schloss Staufenberg",
-   "lat": 48.5016626,
-   "lon": 8.0286619,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004008287-S",
-   "posted": "2026-11-12",
-   "desc": "**Ein Arbeitsplatz, der glücklich macht.** Wir sind die Terrasse der Ortenau mit einem atemberaubenden Blick auf unsere Heimat und ihre Weinkultur. Hier laden wir unsere Gäste dazu ein, das Leben zu genießen. Als leidenschaftliche:r Gastgeber:in & kulinarische/r Botschafter:in begeisterst Du unsere Gäste mit einem umfassenden gastronomischen Angebot, vorwiegend im täglichen à la carte Geschäft und zusätzlich bei rauschenden Festen, Traumhochzeiten, Firmenevents und Geburtstagen. Deine Leidenschaft und Deine Expertise prägen die Küche auf Schloss Staufenberg. Du bist der kreative Kopf und der Motivator Deines kleinen Küchenteams. Verzaubere gemeinsam mit einem herzlichen Gastgeberteam unsere Gäste und bewirb Dich als **Küchenchef:in (m/w/d)** ### Deine Aufgaben: - Gesamtverantwortung für die Organisation und Koordination des täglichen Küchenbetriebs einer überschaubaren Küchengröße - AEVO Schein oder Bereitschaft diesen zu machen - Einsatzplanung, Mitarbeiterführung und -motivation innerhalb des Küchenteams von ca. 5 Mitarbeitenden - Qualitätskontrolle von Speisen und Produkten - Überwachung der Einhaltung von Hygiene- und Sicherheitsvorschriften (HACCP) - Entwicklung kreativer Gerichte unter Berücksichtigung regionaler Produkte, Speisekartenplanung und -gestaltung - Einarbeitung neuer Mitarbeitenden und Auszubildender - Enge Zusammenarbeit mit Service- und Betriebsleitung - Warenbestellung, Lagerung und Prüfung des Warenbestands - Implementierung von Standards - Sicherstellung eines reibungslosen Ablaufs auch in stressigen Situationen ### Das bringst Du idealerweise mit: - Abgeschlossene Berufsausbildung als Koch/Köchin sowie Führungserfahrung in vergleichbarer Position - Hohes Qualitätsbewusstsein und ein ausgeprägter Sinn für Gastfreundschaft - Belastbarkeit, Organisationstalent und dass Du immer mit Herz und Teamgeist dabei bist - Auch an stressigen Tagen behältst Du einen kühlen Kopf und bist in der Lage, Aufgaben zu priorisieren - Eigenverantwortliches, strukturiertes, verantwortungsbewusstes Arbeiten um gemeinsam unsere Ziele zu erreichen - Arbeit an Abenden, Wochenenden und Feiertagen sind für Dich selbstverständlich - Ein gutes Gespür für Motivation und Konfliktlösung - Budget- und Kostenkontrolle, Wareneinsatz-Management - Fundierte Kenntnisse in HACCP, Hygienestandards, Lebensmittel- und Arbeitssicherheit - Kreativität und Innovationsfreude bei der Speisenentwicklung - Du liebst gute Küche und möchtest deine Begeisterung an unsere Mitarbeiter weitergeben - Gute Deutschkenntnisse C1, jede weitere Sprache ist von Vorteil ### Das kannst Du von uns erwarten: - Ein modernen Arbeitsplatz im Herzen des Schwarzwalds - Eine faire Vergütung und attraktive Benefits - Kindergartenzuschuss, Fahrtkostenzuschuss oder Tankgutschein - Betriebliche Altersvorsorge - JobRad - Eine abwechslungsreiche Tätigkeit in einem inspirierenden und innovativen Umfeld - Unterstützung durch unser erfahrenes und motiviertes Team - Aus- und Weiterbildungsmöglichkeiten sowie jährliche Mitarbeitergespräche mit dem Blick auf dein Wohl und deine Entwicklung - Personalzimmer oder Hilfe bei der Wohnungssuche - Mitglied bei Fair Job Hotels ### Dein Team: Wir sind ein kunterbuntes Team aus Festangestellten, Teilzeitkräften und Aushilfen und leben die Gastlichkeit auf dem Schloss Staufenberg mit Spaß und Freude. Gemeinsam mit unseren 160 Kollegen des Hotel Ritter Durbachs sind wir Glücksritter aus Leidenschaft. **Die #schlosscrew freut sich auf Dich.** ### Lust Glücksritter zu sein? Dann lerne uns ganz unkompliziert kennen: Schick uns einfach Terminvorschläge für ein kurzes digitales Kennenlernen – ganz ohne Anschreiben oder Lebenslauf. **Per WhatsApp: +49 157 356 189 46** oder klassisch unter **bewerbung@ritter-durbach.de** Du erfüllst noch nicht alle Anforderungen? Sofern Du motiviert bist und Dich weiterentwickeln möchtest, unterstützen wir Dich gerne auf Deinem Weg.",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 5.1,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse C1, jede weitere Sprache ist von Vorteil",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Abgeschlossene Berufsausbildung als Koch/Köchin sowie Führungserfahrung in vergleichbarer P",
-   "prof": true,
-   "agency": false,
-   "kind": "Кухня",
-   "first_seen": "2026-11-12T19:49",
-   "route": {
-    "opts": [
-     {
-      "kind": "велосипед",
-      "min": 29,
-      "changes": 0,
-      "km": 6.7,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 29
-       }
-      ],
-      "risky": false,
-      "score": 38
-     },
-     {
-      "kind": "транспорт",
-      "min": 88,
-      "changes": 1,
-      "min_wait": 26,
-      "walk_end": 18,
-      "end_stop": "Durbach Rathaus",
-      "dep": "06:32",
-      "arr": "08:01",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7142",
-        "from": "Offenburg Bahnhof Ost",
-        "to": "Durbach Rathaus",
-        "dep": "07:25",
-        "arr": "07:43",
-        "wait": 26,
-        "min": 18
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Durbach Rathaus",
-        "to": "работа",
-        "dep": "07:43",
-        "arr": "08:01",
-        "min": 18
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 91
-     },
-     {
-      "kind": "до вокзала + пешком",
-      "min": 130,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 104,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "13:36",
-      "arr": "15:46",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "13:36",
-        "arr": "13:47",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "13:47",
-        "arr": "14:03",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "14:03",
-        "arr": "15:46",
-        "min": 104
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 130
-     }
-    ],
-    "best": "велосипед",
-    "min": 29,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ba_10001-1001884702-S",
    "src": "Jobbörse",
    "title": "Produktionsmitarbeiter für die Pharmaherstellung (m/w/d)",
@@ -174658,7 +174845,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/11868-13964801-S"
+   ],
    "person": "Марина"
   },
   {
