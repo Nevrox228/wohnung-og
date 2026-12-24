@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T16:30",
+ "generated": "2026-12-24T17:48",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1220,
+ "count": 1222,
  "items": [
   {
    "id": "marina:ka_3581135759",
@@ -91887,6 +91887,179 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3581040277",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Lahr",
+   "firma": "Zustellerkom",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-lahr/3581040277-107-8047",
+   "posted": "2026-11-24",
+   "posted_time": "08:22",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Lahr/Schwarzwald. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-11-24T08:32",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "mykyta:ka_3581040532",
    "src": "Kleinanzeigen",
    "title": "Zusteller m/w/d - Minijob, Teilzeitjob in Friesenheim",
@@ -92237,6 +92410,179 @@
     ],
     "best": "транспорт",
     "min": 102,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3581040277",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Lahr",
+   "firma": "Zustellerkom",
+   "ort": "Lahr (Schwarzwald)",
+   "plz": "77933",
+   "street": "",
+   "lat": 48.3355086,
+   "lon": 7.8723584,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-lahr/3581040277-107-8047",
+   "posted": "2026-11-24",
+   "posted_time": "08:22",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Lahr/Schwarzwald. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 26.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-11-24T08:32",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 70,
+      "changes": 2,
+      "min_wait": 7,
+      "walk_end": 9,
+      "end_stop": "Lahr Goethestraße",
+      "dep": "06:32",
+      "arr": "07:42",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RB26",
+        "from": "Offenburg Bahnhof",
+        "to": "Lahr (Schwarzw)",
+        "dep": "07:06",
+        "arr": "07:16",
+        "wait": 7,
+        "min": 10
+       },
+       {
+        "walk": false,
+        "mode": "Stadtbus Lahr",
+        "line": "105",
+        "from": "Lahr (Schwarzw)",
+        "to": "Lahr Goethestraße",
+        "dep": "07:27",
+        "arr": "07:34",
+        "wait": 11,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Lahr Goethestraße",
+        "to": "работа",
+        "dep": "07:34",
+        "arr": "07:42",
+        "min": 9
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 76
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 273,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 247,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "11:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "11:06",
+        "min": 247
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 273
+     },
+     {
+      "kind": "велосипед",
+      "min": 152,
+      "changes": 0,
+      "km": 37.4,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 152
+       }
+      ],
+      "risky": false,
+      "score": 284
+     }
+    ],
+    "best": "транспорт",
+    "min": 70,
     "changes": 2
    },
    "status": "open",
@@ -144985,7 +145331,6 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/lagerist-lagermitarbeiter-kommissionierer-m-w-d-/3570093438-247-9040",
     "https://www.kleinanzeigen.de/s-anzeige/lagerist-lagermitarbeiter-kommissionierer-m-w-d-/3569122281-247-9037"
    ],
    "person": "mykyta"
