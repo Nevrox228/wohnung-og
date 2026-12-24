@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T15:17",
+ "generated": "2026-12-24T16:30",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1219,
+ "count": 1220,
  "items": [
   {
    "id": "marina:ka_3581135759",
@@ -81891,7 +81891,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/spueler-m-w-d-/3597668831-110-8719"
+    "https://www.kleinanzeigen.de/s-anzeige/spueler-m-w-d-/3597668831-110-8719",
+    "https://www.kleinanzeigen.de/s-anzeige/spueler-m-w-d-/3606922073-110-8719"
    ],
    "person": "Марина"
   },
@@ -89969,6 +89970,168 @@
    "km": 14.1,
    "de": "нужен",
    "de_txt": "gute Deutsch-Kenntnisse (mind B1-Niveau)",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-11-24T09:34",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 9,
+      "walk_end": 4,
+      "end_stop": "Offenburg Eichendorff-Schule",
+      "dep": "06:59",
+      "arr": "07:49",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "R2",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Eichendorff-Schule",
+        "dep": "07:35",
+        "arr": "07:46",
+        "wait": 9,
+        "min": 11
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Eichendorff-Schule",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "07:49",
+        "min": 4
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 65,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 39,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:38",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:38",
+        "min": 39
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 65
+     },
+     {
+      "kind": "велосипед",
+      "min": 83,
+      "changes": 0,
+      "km": 20.2,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 83
+       }
+      ],
+      "risky": false,
+      "score": 146
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3581079158",
+   "src": "Kleinanzeigen",
+   "title": "Montagemitarbeiter (m/w/d) in 2-Schicht | Offenburg | Vollzeit | Adecco | Job | Montagehelfer",
+   "firma": "Adecco Deutschland",
+   "ort": "Offenburg",
+   "plz": "77656",
+   "street": "",
+   "lat": 48.4594035,
+   "lon": 7.9234795,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/montagemitarbeiter-m-w-d-in-2-schicht-offenburg-vollzeit-adecco-job-montagehelfer/3581079158-111-9039",
+   "posted": "2026-11-24",
+   "posted_time": "09:25",
+   "desc": "Du suchst mehr als nur einen Job? Dann komm zu Hansgrohe in Offenburg - dem Innovationsführer für hochwertige Armaturen, Brausen und Duschsysteme. Hier suchen wir dich als Montagemitarbeiter (m/w/d) in 2-Schicht. Ein fairer Verdienst ab 16,64€ pro Stunde sowie eine langfristige Perspektive erwarten dich!Bewirb dich noch heute! **Deine Vorteile** * ein Start-Lohn von 16,64€ pro Stunde * automatische Lohnsteigung auf 25,89€ pro Stunde nach 16 Monaten * Option auf Übernahme * Urlaubs- und Weihnachtsbonus * persönliche Betreuung durch dein Adecco-Team vor Ort **Deine Aufgaben** * Vormontage und Montage von Armaturen, Duschbrausen, etc. * Durchführung von Dichtigkeits- und Qualitätsprüfung * Verpackungstätigkeiten **Dein Profil** * Erfahrung in der Montage ist von Vorteil, aber kein Muss * handwerkliches Geschick bringst Du ebenfalls mit * Bereitschaft zur Schichtarbeit (früh, spät, ggf. nacht) * gute Deutsch-Kenntnisse (mind. B2) runden dein Profil ab **Interessiert?** Dann sollten wir uns unbedingt kennenlernen! Bitte sende uns Deinen Lebenslauf bevorzugt über unsere Online-Bewerbungsplattform oder über die angegebene E-Mail-Adresse und wir setzen uns mit Dir in Verbindung. Wir freuen uns über die Bewerbung von Menschen, die zur Vielfalt unseres Unternehmens beitragen. **Kontakt** Nathalie Seyfarth Tel.: +49 696 68194 164",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.1,
+   "de": "нужен",
+   "de_txt": "gute Deutsch-Kenntnisse (mind B2) runden dein Profil ab",
    "help": "",
    "ru": "",
    "prof_txt": "",
