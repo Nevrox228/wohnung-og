@@ -1,9 +1,331 @@
 {
- "generated": "2026-12-25T05:48",
+ "generated": "2026-12-25T07:48",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1222,
+ "count": 1224,
  "items": [
+  {
+   "id": "marina:ba_11119-5034559194-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d) in 2-Schicht",
+   "firma": "DEKRA Arbeit GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.45991,
+   "lon": 7.9254886,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5034559194-S",
+   "posted": "2026-12-25",
+   "desc": "Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Wir suchen einen motivierten Produktionshelfer (m/w/d) für unseren Kunden in Offenburg. In dieser Position tragen Sie aktiv zur Produktion bei und unterstützen die verschiedenen Abläufe in der Fertigung. Wenn Sie Interesse an einem dynamischen Arbeitsumfeld haben und gerne im Team arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Unterstützung bei der Metallbearbeitung - Montage von Kleinteilen - Verpackungstätigkeiten - Qualitätskontrolle der produzierten Teile - Einhaltung von Sicherheits- und Gesundheitsvorschriften - Dokumentation der Produktionsprozesse Anforderungen: - Erfahrung in der Metallbearbeitung ist von Vorteil - Technisches Verständnis für Maschinen und deren Bedienung - Teamfähigkeit sowie selbstständige Arbeitsweise - Bereitschaft zur 2-Schichtarbeit - Gute Deutschkenntnisse Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 14.0,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Was wir Ihnen bieten:",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-25T06:51",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 10,
+      "end_stop": "Offenburg Messe Offenburg",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Messe Offenburg",
+        "dep": "05:55",
+        "arr": "06:02",
+        "wait": 7,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Messe Offenburg",
+        "to": "работа",
+        "dep": "06:02",
+        "arr": "06:11",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 63,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:36",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 63
+     },
+     {
+      "kind": "велосипед",
+      "min": 82,
+      "changes": 0,
+      "km": 20.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 82
+       }
+      ],
+      "risky": false,
+      "score": 144
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ba_11119-5034559194-S",
+   "src": "Jobbörse",
+   "title": "Produktionshelfer (m/w/d) in 2-Schicht",
+   "firma": "DEKRA Arbeit GmbH",
+   "ort": "Offenburg",
+   "street": "",
+   "lat": 48.45991,
+   "lon": 7.9254886,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11119-5034559194-S",
+   "posted": "2026-12-25",
+   "desc": "Die DEKRA Arbeit GmbH gehört als Teil der DEKRA SE zu den Top 10 Personaldienstleistern in Deutschland und zu den am stärksten wachsenden Personaldienstleistern in Europa. An derzeit über 120 bundes- und europaweiten Standorten haben wir es uns zur Aufgabe gemacht, flexible Personallösungen zu etablieren und so den regionalen Arbeitsmarkt positiv mitzugestalten. Helfen Sie mit, dieses Erfolgsmodell weiter auszubauen und bewerben Sie sich noch heute. Wir suchen einen motivierten Produktionshelfer (m/w/d) für unseren Kunden in Offenburg. In dieser Position tragen Sie aktiv zur Produktion bei und unterstützen die verschiedenen Abläufe in der Fertigung. Wenn Sie Interesse an einem dynamischen Arbeitsumfeld haben und gerne im Team arbeiten, freuen wir uns auf Ihre Bewerbung. Aufgaben: - Unterstützung bei der Metallbearbeitung - Montage von Kleinteilen - Verpackungstätigkeiten - Qualitätskontrolle der produzierten Teile - Einhaltung von Sicherheits- und Gesundheitsvorschriften - Dokumentation der Produktionsprozesse Anforderungen: - Erfahrung in der Metallbearbeitung ist von Vorteil - Technisches Verständnis für Maschinen und deren Bedienung - Teamfähigkeit sowie selbstständige Arbeitsweise - Bereitschaft zur 2-Schichtarbeit - Gute Deutschkenntnisse Was wir Ihnen bieten: - Einen festen Arbeitsvertrag nach DGB/GVP-Tarifvertrag - Eine übertarifliche Vergütung, zzgl. Urlaubs- und Weihnachtsgeld - Einen interessanten und Ihren Qualifikationen entsprechenden Arbeitsplatz mit Übernahmeperspektive durch das Kundenunternehmen Ihr Weg zu uns: Falls Sie sich direkt bewerben wollen, so können Sie uns gerne Ihren Lebenslauf per E-Mail senden oder uns Ihre Daten über die angebotene online-Bewerbung zukommen lassen. Bei der online-Bewerbung können Sie nach Eingabe Ihrer Kontaktdaten Ihren Lebenslauf \"hochladen\". Wir fördern Vielfalt und heißen jede Bewerbung herzlich willkommen.",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 14.0,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse Was wir Ihnen bieten:",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-25T06:51",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 50,
+      "changes": 1,
+      "min_wait": 7,
+      "walk_end": 10,
+      "end_stop": "Offenburg Messe Offenburg",
+      "dep": "05:21",
+      "arr": "06:11",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7141",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Offenburg Messe Offenburg",
+        "dep": "05:55",
+        "arr": "06:02",
+        "wait": 7,
+        "min": 7
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Messe Offenburg",
+        "to": "работа",
+        "dep": "06:02",
+        "arr": "06:11",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 53
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 63,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 37,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "06:32",
+      "arr": "07:36",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "06:59",
+        "arr": "07:36",
+        "min": 37
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 63
+     },
+     {
+      "kind": "велосипед",
+      "min": 82,
+      "changes": 0,
+      "km": 20.1,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 82
+       }
+      ],
+      "risky": false,
+      "score": 144
+     }
+    ],
+    "best": "транспорт",
+    "min": 50,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3581135759",
    "src": "Kleinanzeigen",
@@ -9902,7 +10224,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/13649-13970835AB-S"
+   ],
    "person": "mykyta"
   },
   {
