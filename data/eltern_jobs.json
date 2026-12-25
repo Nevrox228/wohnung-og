@@ -1,9 +1,203 @@
 {
- "generated": "2026-12-25T12:10",
+ "generated": "2026-12-25T13:23",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
  "count": 1234,
  "items": [
+  {
+   "id": "marina:ba_12513-0007666392-S",
+   "src": "Jobbörse",
+   "title": "Kurzbewerbung für die Produktion",
+   "firma": "WeberHaus GmbH & Co. KG",
+   "ort": "Rheinau",
+   "street": "",
+   "lat": 48.6549546,
+   "lon": 7.9329446,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666392-S",
+   "posted": "2026-12-25",
+   "desc": "WIR BRAUCHEN SIE! KURZBEWERBUNG FÜR DIE PRODUKTION IHRE AUFGABEN Wer Häuser bauen will, die bei Qualität und Nachhaltigkeit Standards setzen, braucht die besten Mitarbeiterinnen und Mitarbeiter. Vom Zimmerer über den Anlagenmechaniker SHK bis zum Klempner und Maler suchen wir motivierte Handwerker (m/w/d), die bereit sind, jedes WeberHaus so vorzufertigen, als wäre es ihr eigenes. Die Kombination aus hochmoderner Fertigungstechnik und traditioneller Handwerkskunst garantiert Wertigkeit, Qualität und Sicherheit. Dazu können Sie künftig mit Ihrem Engagement, Ihrem Können und Ihrer Kreativität beitragen. Werden Sie Teil des WeberHaus-Teams! Sie wollen eine/-r von uns werden? Wir machen es Ihnen ganz einfach: Folgende Fragen jetzt online beantworten und einfach abschicken. Schon ist Ihre Kurzbewerbung bei uns. Wir melden uns bald bei Ihnen. IHR PROFIL Wir suchen Handwerker (m/w/d), die * eine einschlägige Berufsausbildung haben * ihren Job lieben und darin richtig gut sind * hochmotiviert sind, als Teil des \"Team WeberHaus\" mit uns die Zukunft zu bauen * die Freude in den Augen der Bauherren sehen * und Teil eines starken Teams sein wollen. IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Daniel Donnerstag +49 7853 837103 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/367/Application/CheckLogin/1] Über WhatsApp bewerben [https://weberhaus.pitchyou.de/go/367?jkey=PRODUCTION&title=Kurzbewerbung%20f%C3%BCr%20die%20Produktion] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "marina",
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-25T09:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 20,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:06",
+        "min": 20
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 86,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 8,
+      "end_stop": "Rheinbischofsheim Kath.Kirche",
+      "dep": "06:32",
+      "arr": "07:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Rheinbischofsheim Kath.Kirche",
+        "dep": "07:48",
+        "arr": "07:51",
+        "wait": 2,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Rheinbischofsheim Kath.Kirche",
+        "to": "работа",
+        "dep": "07:51",
+        "arr": "07:58",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 88,
+      "changes": 0,
+      "km": 21.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 88
+       }
+      ],
+      "risky": false,
+      "score": 156
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
   {
    "id": "marina:ba_13356-104230A27946C73-S",
    "src": "Jobbörse",
@@ -822,6 +1016,200 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ba_12513-0007666392-S",
+   "src": "Jobbörse",
+   "title": "Kurzbewerbung für die Produktion",
+   "firma": "WeberHaus GmbH & Co. KG",
+   "ort": "Rheinau",
+   "street": "",
+   "lat": 48.6549546,
+   "lon": 7.9329446,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666392-S",
+   "posted": "2026-12-25",
+   "desc": "WIR BRAUCHEN SIE! KURZBEWERBUNG FÜR DIE PRODUKTION IHRE AUFGABEN Wer Häuser bauen will, die bei Qualität und Nachhaltigkeit Standards setzen, braucht die besten Mitarbeiterinnen und Mitarbeiter. Vom Zimmerer über den Anlagenmechaniker SHK bis zum Klempner und Maler suchen wir motivierte Handwerker (m/w/d), die bereit sind, jedes WeberHaus so vorzufertigen, als wäre es ihr eigenes. Die Kombination aus hochmoderner Fertigungstechnik und traditioneller Handwerkskunst garantiert Wertigkeit, Qualität und Sicherheit. Dazu können Sie künftig mit Ihrem Engagement, Ihrem Können und Ihrer Kreativität beitragen. Werden Sie Teil des WeberHaus-Teams! Sie wollen eine/-r von uns werden? Wir machen es Ihnen ganz einfach: Folgende Fragen jetzt online beantworten und einfach abschicken. Schon ist Ihre Kurzbewerbung bei uns. Wir melden uns bald bei Ihnen. IHR PROFIL Wir suchen Handwerker (m/w/d), die * eine einschlägige Berufsausbildung haben * ihren Job lieben und darin richtig gut sind * hochmotiviert sind, als Teil des \"Team WeberHaus\" mit uns die Zukunft zu bauen * die Freude in den Augen der Bauherren sehen * und Teil eines starken Teams sein wollen. IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Daniel Donnerstag +49 7853 837103 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/367/Application/CheckLogin/1] Über WhatsApp bewerben [https://weberhaus.pitchyou.de/go/367?jkey=PRODUCTION&title=Kurzbewerbung%20f%C3%BCr%20die%20Produktion] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "mykyta",
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-25T09:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 20,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:06",
+        "min": 20
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 86,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 8,
+      "end_stop": "Rheinbischofsheim Kath.Kirche",
+      "dep": "06:32",
+      "arr": "07:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Rheinbischofsheim Kath.Kirche",
+        "dep": "07:48",
+        "arr": "07:51",
+        "wait": 2,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Rheinbischofsheim Kath.Kirche",
+        "to": "работа",
+        "dep": "07:51",
+        "arr": "07:58",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 88,
+      "changes": 0,
+      "km": 21.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 88
+       }
+      ],
+      "risky": false,
+      "score": 156
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
    "id": "mykyta:ba_13356-105555A43239C37-S",
    "src": "Jobbörse",
    "title": "Projektmitarbeiter (m/w/d) - Verpackung",
@@ -1521,6 +1909,200 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
+  },
+  {
+   "id": "alexey:ba_12513-0007666374-S",
+   "src": "Jobbörse",
+   "title": "Pflegegärtner (m/w/d) – Garten- und Landschaftsbau",
+   "firma": "WeberHaus GmbH & Co. KG",
+   "ort": "Rheinau",
+   "street": "",
+   "lat": 48.6549546,
+   "lon": 7.9329446,
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666374-S",
+   "posted": "2026-12-25",
+   "desc": "WIR BRAUCHEN SIE! PFLEGEGÄRTNER (M/W/D) - GARTEN- UND LANDSCHAFTSBAU IHRE AUFGABEN * Fachgerechte Pflege und Unterhaltung von Privatgärten, Gewerbe- und Außenanlagen * Rückschnitt von Gehölzen, Stauden und Hecken sowie Düngung und Unkrautbeseitigung * Rasenpflege (Mähen, Vertikutieren, Nachsaat, Bewässerung) * Durchführung von Maßnahmen im Bereich Pflanzenschutz sowie einfache Baumpflegearbeiten * Reinigung und Pflege von Wegen, Terrassen und sonstigen Außenanlagen * Unterstützung bei Tätigkeiten im Facility Management (z. B. kleinere Reparaturen, Instandhaltungsarbeiten) IHR PROFIL * Abgeschlossene Ausbildung als Gärtner (m/w/d), idealerweise im Garten- und Landschaftsbau, alternativ Baumschule oder Staudengärtnerei * Gute Pflanzenkenntnisse und ein ausgeprägtes Qualitätsbewusstsein * Technisches Verständnis und handwerkliches Geschick zur Übernahme ergänzender Facility-Management-Tätigkeiten * Führerschein Klasse B, idealerweise BE * Freundliches Auftreten sowie Freude am Umgang mit Kunden IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Clarissa Malerczyk +49 7853 83443 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/698/Application/CheckLogin/1] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
+   "zeit": "Vollzeit",
+   "schicht": false,
+   "quer": false,
+   "who": "alexey",
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Garten- & Landschaftsbau",
+   "first_seen": "2026-12-25T09:39",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 101,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 20,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:06",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:06",
+        "min": 20
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 104
+     },
+     {
+      "kind": "как в приложении",
+      "min": 86,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 8,
+      "end_stop": "Rheinbischofsheim Kath.Kirche",
+      "dep": "06:32",
+      "arr": "07:58",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Rheinbischofsheim Kath.Kirche",
+        "dep": "07:48",
+        "arr": "07:51",
+        "wait": 2,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Rheinbischofsheim Kath.Kirche",
+        "to": "работа",
+        "dep": "07:51",
+        "arr": "07:58",
+        "min": 8
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 107
+     },
+     {
+      "kind": "велосипед",
+      "min": 88,
+      "changes": 0,
+      "km": 21.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 88
+       }
+      ],
+      "risky": false,
+      "score": 156
+     }
+    ],
+    "best": "транспорт",
+    "min": 101,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Алексей"
   },
   {
    "id": "marina:ba_11119-5034559194-S",
@@ -88507,202 +89089,6 @@
    "person": "mykyta"
   },
   {
-   "id": "marina:ba_12513-0007663466-S",
-   "src": "Jobbörse",
-   "title": "Kurzbewerbung für die Produktion",
-   "firma": "WeberHaus GmbH & Co. KG",
-   "ort": "Rheinau",
-   "street": "",
-   "lat": 48.6549546,
-   "lon": 7.9329446,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007663466-S",
-   "posted": "2026-11-26",
-   "desc": "WIR BRAUCHEN SIE! KURZBEWERBUNG FÜR DIE PRODUKTION IHRE AUFGABEN Wer Häuser bauen will, die bei Qualität und Nachhaltigkeit Standards setzen, braucht die besten Mitarbeiterinnen und Mitarbeiter. Vom Zimmerer über den Anlagenmechaniker SHK bis zum Klempner und Maler suchen wir motivierte Handwerker (m/w/d), die bereit sind, jedes WeberHaus so vorzufertigen, als wäre es ihr eigenes. Die Kombination aus hochmoderner Fertigungstechnik und traditioneller Handwerkskunst garantiert Wertigkeit, Qualität und Sicherheit. Dazu können Sie künftig mit Ihrem Engagement, Ihrem Können und Ihrer Kreativität beitragen. Werden Sie Teil des WeberHaus-Teams! Sie wollen eine/-r von uns werden? Wir machen es Ihnen ganz einfach: Folgende Fragen jetzt online beantworten und einfach abschicken. Schon ist Ihre Kurzbewerbung bei uns. Wir melden uns bald bei Ihnen. IHR PROFIL Wir suchen Handwerker (m/w/d), die * eine einschlägige Berufsausbildung haben * ihren Job lieben und darin richtig gut sind * hochmotiviert sind, als Teil des \"Team WeberHaus\" mit uns die Zukunft zu bauen * die Freude in den Augen der Bauherren sehen * und Teil eines starken Teams sein wollen. IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Daniel Donnerstag Daniel.Donnerstag@weberhaus.de +49 7853 837103 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/367/Application/CheckLogin/1] Über WhatsApp bewerben [https://weberhaus.pitchyou.de/go/367?jkey=PRODUCTION&title=Kurzbewerbung%20f%C3%BCr%20die%20Produktion] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "marina",
-   "km": 17.5,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство",
-   "first_seen": "2026-11-26T09:48",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 101,
-      "changes": 1,
-      "min_wait": 18,
-      "walk_end": 20,
-      "end_stop": "Freistett Busbahnhof",
-      "dep": "06:25",
-      "arr": "08:06",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Achern",
-        "dep": "06:33",
-        "arr": "06:58",
-        "wait": null,
-        "min": 25
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 18,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Freistett Busbahnhof",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "08:06",
-        "min": 20
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 104
-     },
-     {
-      "kind": "как в приложении",
-      "min": 86,
-      "changes": 3,
-      "min_wait": 2,
-      "walk_end": 8,
-      "end_stop": "Rheinbischofsheim Kath.Kirche",
-      "dep": "06:32",
-      "arr": "07:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "07:03",
-        "arr": "07:12",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 4,
-        "min": 30
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "403",
-        "from": "Freistett Busbahnhof",
-        "to": "Rheinbischofsheim Kath.Kirche",
-        "dep": "07:48",
-        "arr": "07:51",
-        "wait": 2,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Rheinbischofsheim Kath.Kirche",
-        "to": "работа",
-        "dep": "07:51",
-        "arr": "07:58",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 107
-     },
-     {
-      "kind": "велосипед",
-      "min": 88,
-      "changes": 0,
-      "km": 21.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 88
-       }
-      ],
-      "risky": false,
-      "score": 156
-     }
-    ],
-    "best": "транспорт",
-    "min": 101,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666392-S"
-   ],
-   "person": "Марина"
-  },
-  {
    "id": "marina:ka_3582709070",
    "src": "Kleinanzeigen",
    "title": "Job als Reinigungskraft in Bühl – 14 € /Std.",
@@ -88817,398 +89203,6 @@
    "status": "open",
    "also_urls": [],
    "person": "Марина"
-  },
-  {
-   "id": "mykyta:ba_12513-0007663466-S",
-   "src": "Jobbörse",
-   "title": "Kurzbewerbung für die Produktion",
-   "firma": "WeberHaus GmbH & Co. KG",
-   "ort": "Rheinau",
-   "street": "",
-   "lat": 48.6549546,
-   "lon": 7.9329446,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007663466-S",
-   "posted": "2026-11-26",
-   "desc": "WIR BRAUCHEN SIE! KURZBEWERBUNG FÜR DIE PRODUKTION IHRE AUFGABEN Wer Häuser bauen will, die bei Qualität und Nachhaltigkeit Standards setzen, braucht die besten Mitarbeiterinnen und Mitarbeiter. Vom Zimmerer über den Anlagenmechaniker SHK bis zum Klempner und Maler suchen wir motivierte Handwerker (m/w/d), die bereit sind, jedes WeberHaus so vorzufertigen, als wäre es ihr eigenes. Die Kombination aus hochmoderner Fertigungstechnik und traditioneller Handwerkskunst garantiert Wertigkeit, Qualität und Sicherheit. Dazu können Sie künftig mit Ihrem Engagement, Ihrem Können und Ihrer Kreativität beitragen. Werden Sie Teil des WeberHaus-Teams! Sie wollen eine/-r von uns werden? Wir machen es Ihnen ganz einfach: Folgende Fragen jetzt online beantworten und einfach abschicken. Schon ist Ihre Kurzbewerbung bei uns. Wir melden uns bald bei Ihnen. IHR PROFIL Wir suchen Handwerker (m/w/d), die * eine einschlägige Berufsausbildung haben * ihren Job lieben und darin richtig gut sind * hochmotiviert sind, als Teil des \"Team WeberHaus\" mit uns die Zukunft zu bauen * die Freude in den Augen der Bauherren sehen * und Teil eines starken Teams sein wollen. IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Daniel Donnerstag Daniel.Donnerstag@weberhaus.de +49 7853 837103 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/367/Application/CheckLogin/1] Über WhatsApp bewerben [https://weberhaus.pitchyou.de/go/367?jkey=PRODUCTION&title=Kurzbewerbung%20f%C3%BCr%20die%20Produktion] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "mykyta",
-   "km": 17.5,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Производство / сборка",
-   "first_seen": "2026-11-26T09:48",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 101,
-      "changes": 1,
-      "min_wait": 18,
-      "walk_end": 20,
-      "end_stop": "Freistett Busbahnhof",
-      "dep": "06:25",
-      "arr": "08:06",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Achern",
-        "dep": "06:33",
-        "arr": "06:58",
-        "wait": null,
-        "min": 25
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 18,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Freistett Busbahnhof",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "08:06",
-        "min": 20
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 104
-     },
-     {
-      "kind": "как в приложении",
-      "min": 86,
-      "changes": 3,
-      "min_wait": 2,
-      "walk_end": 8,
-      "end_stop": "Rheinbischofsheim Kath.Kirche",
-      "dep": "06:32",
-      "arr": "07:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "07:03",
-        "arr": "07:12",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 4,
-        "min": 30
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "403",
-        "from": "Freistett Busbahnhof",
-        "to": "Rheinbischofsheim Kath.Kirche",
-        "dep": "07:48",
-        "arr": "07:51",
-        "wait": 2,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Rheinbischofsheim Kath.Kirche",
-        "to": "работа",
-        "dep": "07:51",
-        "arr": "07:58",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 107
-     },
-     {
-      "kind": "велосипед",
-      "min": 88,
-      "changes": 0,
-      "km": 21.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 88
-       }
-      ],
-      "risky": false,
-      "score": 156
-     }
-    ],
-    "best": "транспорт",
-    "min": 101,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666392-S"
-   ],
-   "person": "mykyta"
-  },
-  {
-   "id": "alexey:ba_12513-0007663448-S",
-   "src": "Jobbörse",
-   "title": "Pflegegärtner (m/w/d) – Garten- und Landschaftsbau",
-   "firma": "WeberHaus GmbH & Co. KG",
-   "ort": "Rheinau",
-   "street": "",
-   "lat": 48.6549546,
-   "lon": 7.9329446,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007663448-S",
-   "posted": "2026-11-26",
-   "desc": "WIR BRAUCHEN SIE! PFLEGEGÄRTNER (M/W/D) - GARTEN- UND LANDSCHAFTSBAU IHRE AUFGABEN * Fachgerechte Pflege und Unterhaltung von Privatgärten, Gewerbe- und Außenanlagen * Rückschnitt von Gehölzen, Stauden und Hecken sowie Düngung und Unkrautbeseitigung * Rasenpflege (Mähen, Vertikutieren, Nachsaat, Bewässerung) * Durchführung von Maßnahmen im Bereich Pflanzenschutz sowie einfache Baumpflegearbeiten * Reinigung und Pflege von Wegen, Terrassen und sonstigen Außenanlagen * Unterstützung bei Tätigkeiten im Facility Management (z. B. kleinere Reparaturen, Instandhaltungsarbeiten) IHR PROFIL * Abgeschlossene Ausbildung als Gärtner (m/w/d), idealerweise im Garten- und Landschaftsbau, alternativ Baumschule oder Staudengärtnerei * Gute Pflanzenkenntnisse und ein ausgeprägtes Qualitätsbewusstsein * Technisches Verständnis und handwerkliches Geschick zur Übernahme ergänzender Facility-Management-Tätigkeiten * Führerschein Klasse B, idealerweise BE * Freundliches Auftreten sowie Freude am Umgang mit Kunden IHRE VORTEILE * Mitarbeiterbeteiligung am Unternehmenserfolg * Betriebliche Altersvorsorge * Attraktive Konditionen beim Bau eines Weber-Hauses * Gesundheitsfreundliche und sichere Arbeitsplätze * Betriebliches Gesundheitsmanagement * Ideenmanagement zur Einbindung bei Entscheidungen * Bike-Leasing * ...und vieles mehr! Sollten Sie Rückfragen zur Position oder zum Unternehmen haben stehen wir Ihnen unter den folgenden Kontaktdaten gerne zur Verfügung: Clarissa Malerczyk clarissa.malerczyk@weberhaus.de +49 7853 83443 DAS KLINGT SPANNEND ? DANN SOLLTEN WIR UNS UNBEDINGT KENNENLERNEN ! Jetzt bewerben [https://recruitingapp-5639.de.umantis.com/Vacancies/698/Application/CheckLogin/1] WEBERHAUS GMBH & CO. KG AM ERLENPARK 1 77866 RHEINAU-LINX",
-   "zeit": "Vollzeit",
-   "schicht": false,
-   "quer": false,
-   "who": "alexey",
-   "km": 17.5,
-   "de": "?",
-   "de_txt": "",
-   "help": "",
-   "ru": "",
-   "prof_txt": "",
-   "prof": false,
-   "agency": false,
-   "kind": "Garten- & Landschaftsbau",
-   "first_seen": "2026-11-26T09:48",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 101,
-      "changes": 1,
-      "min_wait": 18,
-      "walk_end": 20,
-      "end_stop": "Freistett Busbahnhof",
-      "dep": "06:25",
-      "arr": "08:06",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch Renchener Straße",
-        "dep": "06:25",
-        "arr": "06:33",
-        "min": 6
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "7124",
-        "from": "Oberkirch Renchener Straße",
-        "to": "Achern",
-        "dep": "06:33",
-        "arr": "06:58",
-        "wait": null,
-        "min": 25
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 18,
-        "min": 30
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Freistett Busbahnhof",
-        "to": "работа",
-        "dep": "07:46",
-        "arr": "08:06",
-        "min": 20
-       }
-      ],
-      "full": false,
-      "risky": false,
-      "score": 104
-     },
-     {
-      "kind": "как в приложении",
-      "min": 86,
-      "changes": 3,
-      "min_wait": 2,
-      "walk_end": 8,
-      "end_stop": "Rheinbischofsheim Kath.Kirche",
-      "dep": "06:32",
-      "arr": "07:58",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Appenweier",
-        "dep": "06:43",
-        "arr": "06:52",
-        "wait": null,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RE2",
-        "from": "Appenweier",
-        "to": "Achern",
-        "dep": "07:03",
-        "arr": "07:12",
-        "wait": 11,
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "405",
-        "from": "Achern",
-        "to": "Freistett Busbahnhof",
-        "dep": "07:16",
-        "arr": "07:46",
-        "wait": 4,
-        "min": 30
-       },
-       {
-        "walk": false,
-        "mode": "Regionalbus",
-        "line": "403",
-        "from": "Freistett Busbahnhof",
-        "to": "Rheinbischofsheim Kath.Kirche",
-        "dep": "07:48",
-        "arr": "07:51",
-        "wait": 2,
-        "min": 3
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Rheinbischofsheim Kath.Kirche",
-        "to": "работа",
-        "dep": "07:51",
-        "arr": "07:58",
-        "min": 8
-       }
-      ],
-      "full": true,
-      "risky": true,
-      "score": 107
-     },
-     {
-      "kind": "велосипед",
-      "min": 88,
-      "changes": 0,
-      "km": 21.6,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 88
-       }
-      ],
-      "risky": false,
-      "score": 156
-     }
-    ],
-    "best": "транспорт",
-    "min": 101,
-    "changes": 1
-   },
-   "status": "open",
-   "also_urls": [
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007666374-S"
-   ],
-   "person": "Алексей"
   },
   {
    "id": "marina:ka_3582466573",
