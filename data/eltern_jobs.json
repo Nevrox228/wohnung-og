@@ -1,9 +1,469 @@
 {
- "generated": "2026-12-28T01:41",
+ "generated": "2026-12-28T02:57",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1242,
+ "count": 1244,
  "items": [
+  {
+   "id": "marina:ka_3609090088",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Integrationshelfer (m/w/d) · Gengenbach",
+   "firma": "Talentspring Academy",
+   "ort": "Gengenbach",
+   "plz": "77723",
+   "street": "",
+   "lat": 48.4059564,
+   "lon": 8.0326985,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-integrationshelfer-m-w-d-gengenbach/3609090088-123-9036",
+   "posted": "2026-12-27",
+   "posted_time": "21:08",
+   "desc": "KOSTENLOSE WEITERBILDUNG ZUM INTEGRATIONSHELFER (m/w/d) · ONLINE LERNEN · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Du willst Kindern den Rücken stärken? Als Integrationshelfer begleitest du ein Kind mit Förderbedarf in Schule oder Kita, damit es dabei sein kann. Vorkenntnisse brauchst du keine, Geduld und ein offenes Ohr schon. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Danach Praktikum in einer Schule oder Kita ✓ Laptop inklusive ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Kinder mit Förderbedarf im Alltag begleiten, z. B. bei Autismus oder ADHS ✓ Gespräche führen, deeskalieren, beobachten und dokumentieren ✓ Aufsichtspflicht, Kinderschutz und Zusammenarbeit mit Eltern und Ämtern Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Gengenbach und Umgebung: online lernen, Praxis vor Ort.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 14.4,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-28T02:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 103,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 33,
+      "end_stop": "Gengenbach Süd",
+      "dep": "06:32",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Gengenbach Süd",
+        "dep": "07:10",
+        "arr": "07:43",
+        "wait": 11,
+        "min": 33
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach Süd",
+        "to": "работа",
+        "dep": "07:43",
+        "arr": "08:15",
+        "min": 33
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "как в приложении",
+      "min": 106,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 28,
+      "end_stop": "Gengenbach Friedrichstraße",
+      "dep": "06:32",
+      "arr": "08:18",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Gengenbach Süd",
+        "dep": "07:10",
+        "arr": "07:43",
+        "wait": 11,
+        "min": 33
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Gengenbach Süd",
+        "to": "Gengenbach Friedrichstraße",
+        "dep": "07:49",
+        "arr": "07:51",
+        "wait": 6,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach Friedrichstraße",
+        "to": "работа",
+        "dep": "07:51",
+        "arr": "08:18",
+        "min": 28
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 112
+     },
+     {
+      "kind": "велосипед",
+      "min": 101,
+      "changes": 0,
+      "km": 24.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 101
+       }
+      ],
+      "risky": false,
+      "score": 182
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 205,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 179,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "08:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "08:46",
+        "min": 179
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 205
+     }
+    ],
+    "best": "транспорт",
+    "min": 103,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3609090088",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Integrationshelfer (m/w/d) · Gengenbach",
+   "firma": "Talentspring Academy",
+   "ort": "Gengenbach",
+   "plz": "77723",
+   "street": "",
+   "lat": 48.4059564,
+   "lon": 8.0326985,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-integrationshelfer-m-w-d-gengenbach/3609090088-123-9036",
+   "posted": "2026-12-27",
+   "posted_time": "21:08",
+   "desc": "KOSTENLOSE WEITERBILDUNG ZUM INTEGRATIONSHELFER (m/w/d) · ONLINE LERNEN · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Du willst Kindern den Rücken stärken? Als Integrationshelfer begleitest du ein Kind mit Förderbedarf in Schule oder Kita, damit es dabei sein kann. Vorkenntnisse brauchst du keine, Geduld und ein offenes Ohr schon. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Danach Praktikum in einer Schule oder Kita ✓ Laptop inklusive ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Kinder mit Förderbedarf im Alltag begleiten, z. B. bei Autismus oder ADHS ✓ Gespräche führen, deeskalieren, beobachten und dokumentieren ✓ Aufsichtspflicht, Kinderschutz und Zusammenarbeit mit Eltern und Ämtern Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Gengenbach und Umgebung: online lernen, Praxis vor Ort.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 14.4,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-28T02:12",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 103,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 33,
+      "end_stop": "Gengenbach Süd",
+      "dep": "06:32",
+      "arr": "08:15",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Gengenbach Süd",
+        "dep": "07:10",
+        "arr": "07:43",
+        "wait": 11,
+        "min": 33
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach Süd",
+        "to": "работа",
+        "dep": "07:43",
+        "arr": "08:15",
+        "min": 33
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 106
+     },
+     {
+      "kind": "как в приложении",
+      "min": 106,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 28,
+      "end_stop": "Gengenbach Friedrichstraße",
+      "dep": "06:32",
+      "arr": "08:18",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "06:43",
+        "arr": "06:59",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7134",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Gengenbach Süd",
+        "dep": "07:10",
+        "arr": "07:43",
+        "wait": 11,
+        "min": 33
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7160",
+        "from": "Gengenbach Süd",
+        "to": "Gengenbach Friedrichstraße",
+        "dep": "07:49",
+        "arr": "07:51",
+        "wait": 6,
+        "min": 2
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Gengenbach Friedrichstraße",
+        "to": "работа",
+        "dep": "07:51",
+        "arr": "08:18",
+        "min": 28
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 112
+     },
+     {
+      "kind": "велосипед",
+      "min": 101,
+      "changes": 0,
+      "km": 24.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 101
+       }
+      ],
+      "risky": false,
+      "score": 182
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 205,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 179,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "08:46",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "08:46",
+        "min": 179
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 205
+     }
+    ],
+    "best": "транспорт",
+    "min": 103,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3584223092",
    "src": "Kleinanzeigen",
@@ -33322,7 +33782,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/montagehelfer-m-w-d-mit-2-3-schichtbereitschaft-29179546-/3583591296-111-9040"
+   ],
    "person": "Марина"
   },
   {
