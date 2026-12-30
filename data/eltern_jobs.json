@@ -1,9 +1,355 @@
 {
- "generated": "2026-12-30T23:37",
+ "generated": "2026-12-31T00:56",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1289,
+ "count": 1290,
  "items": [
+  {
+   "id": "marina:ka_3611836404",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Integrationshelfer (m/w/d) · Kehl",
+   "firma": "Talentspring Academy",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-integrationshelfer-m-w-d-kehl/3611836404-123-8088",
+   "posted": "2026-12-31",
+   "posted_time": "00:00",
+   "desc": "KOSTENLOSE WEITERBILDUNG ZUM INTEGRATIONSHELFER (m/w/d) · ONLINE LERNEN · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Du willst Kindern den Rücken stärken? Als Integrationshelfer begleitest du ein Kind mit Förderbedarf in Schule oder Kita, damit es dabei sein kann. Vorkenntnisse brauchst du keine, Geduld und ein offenes Ohr schon. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Danach Praktikum in einer Schule oder Kita ✓ Laptop inklusive ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Kinder mit Förderbedarf im Alltag begleiten, z. B. bei Autismus oder ADHS ✓ Gespräche führen, deeskalieren, beobachten und dokumentieren ✓ Aufsichtspflicht, Kinderschutz und Zusammenarbeit mit Eltern und Ämtern Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Kehl und Umgebung: online lernen, Praxis vor Ort.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство",
+   "first_seen": "2026-12-31T00:10",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3611836404",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Integrationshelfer (m/w/d) · Kehl",
+   "firma": "Talentspring Academy",
+   "ort": "Kehl",
+   "plz": "77694",
+   "street": "",
+   "lat": 48.5713905,
+   "lon": 7.8495212,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-integrationshelfer-m-w-d-kehl/3611836404-123-8088",
+   "posted": "2026-12-31",
+   "posted_time": "00:00",
+   "desc": "KOSTENLOSE WEITERBILDUNG ZUM INTEGRATIONSHELFER (m/w/d) · ONLINE LERNEN · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Du willst Kindern den Rücken stärken? Als Integrationshelfer begleitest du ein Kind mit Förderbedarf in Schule oder Kita, damit es dabei sein kann. Vorkenntnisse brauchst du keine, Geduld und ein offenes Ohr schon. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Danach Praktikum in einer Schule oder Kita ✓ Laptop inklusive ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Kinder mit Förderbedarf im Alltag begleiten, z. B. bei Autismus oder ADHS ✓ Gespräche führen, deeskalieren, beobachten und dokumentieren ✓ Aufsichtspflicht, Kinderschutz und Zusammenarbeit mit Eltern und Ämtern Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Kehl und Umgebung: online lernen, Praxis vor Ort.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 17.6,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Производство / сборка",
+   "first_seen": "2026-12-31T00:10",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 85,
+      "changes": 2,
+      "min_wait": 5,
+      "walk_end": 15,
+      "end_stop": "Neumühl Am Kinzigwehr",
+      "dep": "06:59",
+      "arr": "08:25",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:59",
+        "arr": "07:10",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "07:10",
+        "arr": "07:26",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7146",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Willstätt Rössel",
+        "dep": "07:34",
+        "arr": "07:55",
+        "wait": 8,
+        "min": 21
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Willstätt Rössel",
+        "to": "Neumühl Am Kinzigwehr",
+        "dep": "08:00",
+        "arr": "08:10",
+        "wait": 5,
+        "min": 10
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Neumühl Am Kinzigwehr",
+        "to": "работа",
+        "dep": "08:10",
+        "arr": "08:25",
+        "min": 15
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 91
+     },
+     {
+      "kind": "велосипед",
+      "min": 86,
+      "changes": 0,
+      "km": 21.0,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 86
+       }
+      ],
+      "risky": false,
+      "score": 152
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 239,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 213,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "09:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "09:20",
+        "min": 213
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 239
+     }
+    ],
+    "best": "транспорт",
+    "min": 85,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ba_13356-102427A39251C2-S",
    "src": "Jobbörse",
@@ -44084,110 +44430,6 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
-  },
-  {
-   "id": "marina:ba_10001-1002838138-S",
-   "src": "Jobbörse",
-   "title": "Produktionsmitarbeiter m/w/d ab 19€",
-   "firma": "SOCCO GROUP GmbH NL Offenburg",
-   "ort": "Offenburg",
-   "street": "Hauptstraße 57",
-   "lat": 48.470436,
-   "lon": 7.9430985,
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002838138-S",
-   "posted": "2026-03-27",
-   "desc": "Produktionsmitarbeiter m/w/d IHRE AUFGABEN: \\*\\*\\*\\*\\*\\*\\*\\*\\* - Bedienung und Reinigung von Produktionsanlagen - Qualitätskontrolle einzelner Produkte - allg. Helfertätigkeiten gemäß Anweisungen IHR PROFIL \\*\\*\\*\\*\\*\\*\\*\\*\\* - Abgeschlossene Berufsausbildung z.B. Bäcker, Koch... - Gute Deutschkenntnisse - 3 Schicht UNSER ANGEBOT: \\*\\*\\*\\*\\*\\*\\*\\*\\* - übertarifliche Vergütung + branchenbezogene Zuschläge - Zuschläge für Nacht-, Mehr-, Sonn- und Feiertagsarbeit sowie Weihnachts- und Urlaubsgeld - Bereitstellung persönlicher Arbeitskleidung und Schutzausrüstung - Fahrtkostenzuschüsse - gute Übernahmequote durch unsere namenhaften Kunden - Betreuung durch ein engagiertes Team mit einem angenehmen Arbeitsklima Kontaktdaten Socco Group GmbH Hauptstraße 57 77652 Offenburg Telefon 0781/939990 Mobil: 0157 85311431 Oder Sie senden uns Ihre Bewerbung an: offenburg@socco.de oder WhatsApp Wir haben für Sie den richtigen Job und freuen uns Sie in kürze als neuen Mitarbeiter begrüßen zu dürfen. Wir weisen Sie darauf hin, dass wir Ihnen keine Fahrtkosten für dieses Vorstellungsgespräch erstatten können.",
-   "zeit": "Vollzeit",
-   "schicht": true,
-   "quer": true,
-   "who": "marina",
-   "km": 12.2,
-   "de": "нужен",
-   "de_txt": "Gute Deutschkenntnisse",
-   "help": "",
-   "ru": "",
-   "prof_txt": "Abgeschlossene Berufsausbildung z.B Bäcker, Koch...",
-   "prof": true,
-   "agency": false,
-   "kind": "Уборка",
-   "first_seen": "2026-12-14T00:02",
-   "route": {
-    "opts": [
-     {
-      "kind": "транспорт",
-      "min": 36,
-      "changes": 0,
-      "min_wait": null,
-      "walk_end": 10,
-      "end_stop": "Offenburg Bahnhof",
-      "dep": "06:32",
-      "arr": "07:09",
-      "legs": [
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "дом",
-        "to": "Oberkirch",
-        "dep": "06:32",
-        "arr": "06:43",
-        "min": 9
-       },
-       {
-        "walk": false,
-        "mode": "R-Bahn",
-        "line": "RS2",
-        "from": "Oberkirch",
-        "to": "Offenburg Bahnhof",
-        "dep": "06:43",
-        "arr": "06:59",
-        "wait": null,
-        "min": 16
-       },
-       {
-        "walk": true,
-        "mode": "пешком",
-        "line": "",
-        "from": "Offenburg Bahnhof",
-        "to": "работа",
-        "dep": "06:59",
-        "arr": "07:09",
-        "min": 10
-       }
-      ],
-      "full": true,
-      "risky": false,
-      "score": 36
-     },
-     {
-      "kind": "велосипед",
-      "min": 74,
-      "changes": 0,
-      "km": 18.1,
-      "legs": [
-       {
-        "walk": false,
-        "bike": true,
-        "mode": "велосипед",
-        "line": "🚲",
-        "from": "дом",
-        "to": "работа",
-        "dep": "",
-        "arr": "",
-        "min": 74
-       }
-      ],
-      "risky": false,
-      "score": 128
-     }
-    ],
-    "best": "транспорт",
-    "min": 36,
-    "changes": 0
-   },
-   "status": "open",
-   "also_urls": [],
-   "person": "Марина"
   },
   {
    "id": "marina:ka_3598621193",
