@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T19:37",
+ "generated": "2026-12-31T23:43",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1292,
+ "count": 1298,
  "items": [
   {
    "id": "marina:ka_3612275058",
@@ -73062,7 +73062,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.kleinanzeigen.de/s-anzeige/zimmermaedchen-housekeeping-m-w-d-sasbachwalden-/3612330431-110-8669"
+   ],
    "person": "Марина"
   },
   {
@@ -81474,6 +81476,111 @@
    "person": "Марина"
   },
   {
+   "id": "marina:ka_3587782756",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Kappelrodeck",
+   "firma": "Zustellerkom",
+   "ort": "Kappelrodeck",
+   "plz": "77876",
+   "street": "",
+   "lat": 48.5821598,
+   "lon": 8.1140809,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-kappelrodeck/3587782756-107-8666",
+   "posted": "2026-12-01",
+   "posted_time": "16:42",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Kappelrodeck. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 6.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 35,
+      "changes": 0,
+      "km": 8.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 35
+       }
+      ],
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 26,
+      "end_stop": "Kappelrodeck Waldulmer Straße",
+      "dep": "06:21",
+      "arr": "07:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "06:21",
+        "arr": "06:28",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Kappelrodeck Waldulmer Straße",
+        "dep": "06:28",
+        "arr": "06:54",
+        "wait": null,
+        "min": 26
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelrodeck Waldulmer Straße",
+        "to": "работа",
+        "dep": "06:54",
+        "arr": "07:20",
+        "min": 26
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     }
+    ],
+    "best": "велосипед",
+    "min": 35,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
    "id": "marina:ka_3587781603",
    "src": "Kleinanzeigen",
    "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Ottersweier",
@@ -81595,6 +81702,122 @@
     "best": "транспорт",
     "min": 101,
     "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3587781079",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Bühl",
+   "firma": "Zustellerkom",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-buehl/3587781079-107-8746",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Bühl. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 19.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Другое",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
    },
    "status": "open",
    "also_urls": [],
@@ -82176,6 +82399,111 @@
    "person": "mykyta"
   },
   {
+   "id": "mykyta:ka_3587782756",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeitjob, Nebenjob, Minijob in Kappelrodeck",
+   "firma": "Zustellerkom",
+   "ort": "Kappelrodeck",
+   "plz": "77876",
+   "street": "",
+   "lat": 48.5821598,
+   "lon": 8.1140809,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeitjob-nebenjob-minijob-in-kappelrodeck/3587782756-107-8666",
+   "posted": "2026-12-01",
+   "posted_time": "16:42",
+   "desc": "Minijob, Nebenjob oder Teilzeitjob in deiner Nähe in Kappelrodeck. Stellenangebote auf dem Jobportal Zustellerkom. Jobbeschreibung: Zeitung austragen in der Frühzustellung, Nachtarbeit. Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Deine Vorteile: leistungsgerechte Vergütung, gründliche Einarbeitung, eigenverantwortliche Tätigkeit bei dir vor Ort. EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 6.1,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "велосипед",
+      "min": 35,
+      "changes": 0,
+      "km": 8.3,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 35
+       }
+      ],
+      "risky": false,
+      "score": 50
+     },
+     {
+      "kind": "транспорт",
+      "min": 59,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 26,
+      "end_stop": "Kappelrodeck Waldulmer Straße",
+      "dep": "06:21",
+      "arr": "07:20",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Bismarckstraße",
+        "dep": "06:21",
+        "arr": "06:28",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Bismarckstraße",
+        "to": "Kappelrodeck Waldulmer Straße",
+        "dep": "06:28",
+        "arr": "06:54",
+        "wait": null,
+        "min": 26
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Kappelrodeck Waldulmer Straße",
+        "to": "работа",
+        "dep": "06:54",
+        "arr": "07:20",
+        "min": 26
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 59
+     }
+    ],
+    "best": "велосипед",
+    "min": 35,
+    "changes": 0
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
    "id": "mykyta:ka_3587781603",
    "src": "Kleinanzeigen",
    "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Ottersweier",
@@ -82301,6 +82629,284 @@
    "status": "open",
    "also_urls": [],
    "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587781079",
+   "src": "Kleinanzeigen",
+   "title": "Zeitung austragen, Teilzeit, Minijob, Schülerjob in Bühl",
+   "firma": "Zustellerkom",
+   "ort": "Bühl",
+   "plz": "77815",
+   "street": "",
+   "lat": 48.7016606,
+   "lon": 8.1350401,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zeitung-austragen-teilzeit-minijob-schuelerjob-in-buehl/3587781079-107-8746",
+   "posted": "2026-12-01",
+   "posted_time": "16:41",
+   "desc": "Minijob, Nebenjob, Teilzeitjob oder Schülerjob in deiner Nähe in Bühl. Zeitung austragen in der Frühzustellung, Nachtarbeit ODER Wochenzeitung zustellen am Samstag tagsüber. Stellenangebote auf dem Jobportal Zustellerkom. Tageszeitung zustellen: Arbeitstage: täglich von Montag bis Samstag (6 Tage Woche) Arbeitszeit: Nachtzustellung bis 6:00 Uhr morgens Arbeitsdauer: 1-2 Stunden pro Arbeitstag je nach Gebiet und Beschäftigungsumfang Arbeitsbeginn: der mögliche Arbeitsbeginn hängt von der jeweiligen Anlieferung ab und ist regional unterschiedlich Wochenzeitung WO zum Sonntag austragen: Arbeitstag: flexibel einteilbar am Samstag tagsüber Arbeitszeit: ca. 2 – 5 Stunden je Zustelltag Arbeitsdauer: je nach Größe des Gebiets und Beschäftigungsumfang Jobvorteile: - pünktliche Bezahlung, sicheren Hinzuverdienst, Zuschläge - ein nettes Team, regelmäßige Arbeitszeit - Arbeit in Wohnortnähe (nach individueller Absprache) - Arbeitsmaterialien (z.B. Zeitungswagen/Zeitungstaschen) - abwechslungsreiche Tätigkeiten und einen interessanten, zukunftsorientierten Arbeitsplatz EINFACHE BEWERBUNG IN WENIGEN MINUTEN AUF DEM JOBPORTAL ZUSTELLERKOM. Unten auf Bewerben drücken. Bewerbungsformular ausfüllen und absenden, für die Bewerbung über Zustellerkom werden keine Unterlagen benötigt. Der Arbeitgeber prüft welche Bezirke noch frei sind und kontaktiert dich, in der Regel telefonisch, mit passenden Jobangeboten und allen Details zB. zum Lohn. Bitte prüfe deine Anrufliste und E-Maileingang in der Bewerbungsphase und stelle sicher, dass der Arbeitgeber dich gut erreichen kann. Jobangebote für Jugendliche ab 15 Jahren (m/w/d) als Schülerjob und erwachsene Bewerber (m/w/d) ab 18 Jahren als Nebenjob, Minijob, geringfügige Beschäftigung oder in Teilzeit. Ob als Ferienjob, Urlaubsvertretung (m/w/d) oder dauerhaft, diverse Beschäftigungsmodelle sind möglich. Die Zustellung ist je nach Bezirk zu Fuß, mit dem Fahrrad oder dem PKW zu erledigen. Die Arbeit als Zusteller (m/w/d), Austräger (m/w/d), Bote (m/w/d) lässt sich mit Familie, Hobby und Beruf vereinbaren und ist für Quereinsteiger gut geeignet. (Zusteller, Zeitungszusteller, Prospektverteiler, Springer, Bote, Austräger, Verteiler, Medienbote, Printzusteller, Aushilfe, Vertretung, Arbeit, Job, Minijob, Nebenjob, Nebenverdienst, Zeitung austragen, Arbeitsstellen, Stellenangebote, Fahrer, Kurier)",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 19.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": false,
+   "kind": "Почта / DHL / доставка",
+   "first_seen": "2026-12-01T17:40",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 54,
+      "changes": 1,
+      "min_wait": 11,
+      "walk_end": 10,
+      "end_stop": "Bühl (Baden)",
+      "dep": "06:32",
+      "arr": "07:27",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Bühl (Baden)",
+        "dep": "07:03",
+        "arr": "07:17",
+        "wait": 11,
+        "min": 14
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Bühl (Baden)",
+        "to": "работа",
+        "dep": "07:17",
+        "arr": "07:27",
+        "min": 10
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 57
+     },
+     {
+      "kind": "велосипед",
+      "min": 117,
+      "changes": 0,
+      "km": 28.8,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 117
+       }
+      ],
+      "risky": false,
+      "score": 214
+     }
+    ],
+    "best": "транспорт",
+    "min": 54,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "marina:ka_3587650494",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter Montage / Wareneingang (m/w/d) / Job / Arbeit / Vollzeit",
+   "firma": "XING",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-montage-wareneingang-m-w-d-job-arbeit-vollzeit/3587650494-111-9037",
+   "posted": "2026-12-01",
+   "posted_time": "14:31",
+   "desc": "MARECHAL GmbH sucht in Willstätt-Sand eine*n Produktionsmitarbeiter*in für Montage und Wareneingang. Der Hersteller elektrischer Industriesteckvorrichtungen verbindet Baugruppenmontage mit Warenprüfung und ERP-Erfassung. Hier bewerben: https://www.xing.com/via/jobs/apply/willstaett-produktionsmitarbeiter-montage-wareneingang-159400860?sc_cmp=parb043f14e ----------------------------------------------------------------- # Einleitung **Produktionsmitarbeiter Montage / Wareneingang (m/w/d)** Standort: Willstätt-Sand **Werden Sie Teil unseres Teams!** Die MARECHAL GmbH mit Sitz in Willstätt-Sand ist Hersteller von elektrischen Industriesteckvorrichtungen und gehört zur internationalen MARECHAL ELECTRIC GROUP. Seit über 50 Jahren entwickeln und vertreiben wir innovative Lösungen für die industrielle Stromversorgung in Deutschland, Österreich, der Schweiz sowie in Osteuropa. Zur Verstärkung unseres Produktionsteams an unserem Standort in Willstätt-Sand suchen wir zum nächstmöglichen Zeitpunkt einen engagierten Produktionsmitarbeiter Montage / Wareneingang (m/w/d). # Aufgaben * Montage von Baugruppen und Komponenten nach Arbeitsanweisung * Durchführung von Wareneingangskontrollen * Erfassung und Buchung von Wareneingängen im ERP-System * Kontrolle der Lieferdokumente und Waren auf Vollständigkeit * Unterstützung bei Lager- und Produktionsprozessen * Mitarbeit bei der Optimierung interner Abläufe * Sicherstellung von Ordnung und Sauberkeit im Arbeitsbereich # Profil * Berufserfahrung in der Montage, Produktion oder im Wareneingang von Vorteil * Technisches Verständnis und handwerkliches Geschick * Sorgfältige, zuverlässige und strukturierte Arbeitsweise * Erfahrung im Umgang mit ERP-Systemen sowie den MS-Office-Anwendungen * Teamfähigkeit, Flexibilität und Belastbarkeit * Gute Deutschkenntnisse in Wort und Schrift # Wir bieten * Unbefristeter Arbeitsplatz in einem international erfolgreichen Unternehmen * Attraktive und leistungsgerechte Vergütung * 30 Urlaubstage pro Jahr * Kostenfreie Getränke und Mittagessen * Gründliche Einarbeitung und abwechslungsreiche Tätigkeit * Kurze Entscheidungswege und angenehmes Betriebsklima * Kollegiales Team mit gegenseitiger Unterstützung * Langfristige Entwicklungsmöglichkeiten # Weitere Informationen **Und das Wichtigste:** Wir feiern unsere Erfolge gemeinsam und legen Wert auf ein gutes Miteinander! **Interessiert?** Dann freuen wir uns auf Ihre aussagekräftige Bewerbung unter Angabe Ihres frühestmöglichen Eintrittstermins sowie Ihrer Gehaltsvorstellungen. **MARECHAL GmbH** Personalabteilung - Corinne Ribo Im Lossenfeld 8 77731 Willstätt-Sand www.marechal.com",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 13.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Производство",
+   "first_seen": "2026-12-01T14:42",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
   },
   {
    "id": "marina:ka_3502060827",
@@ -82585,6 +83191,168 @@
     "best": "транспорт",
     "min": 76,
     "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
+  {
+   "id": "mykyta:ka_3587650494",
+   "src": "Kleinanzeigen",
+   "title": "Produktionsmitarbeiter Montage / Wareneingang (m/w/d) / Job / Arbeit / Vollzeit",
+   "firma": "XING",
+   "ort": "Willstätt",
+   "plz": "77731",
+   "street": "",
+   "lat": 48.5510379,
+   "lon": 7.8956227,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/produktionsmitarbeiter-montage-wareneingang-m-w-d-job-arbeit-vollzeit/3587650494-111-9037",
+   "posted": "2026-12-01",
+   "posted_time": "14:31",
+   "desc": "MARECHAL GmbH sucht in Willstätt-Sand eine*n Produktionsmitarbeiter*in für Montage und Wareneingang. Der Hersteller elektrischer Industriesteckvorrichtungen verbindet Baugruppenmontage mit Warenprüfung und ERP-Erfassung. Hier bewerben: https://www.xing.com/via/jobs/apply/willstaett-produktionsmitarbeiter-montage-wareneingang-159400860?sc_cmp=parb043f14e ----------------------------------------------------------------- # Einleitung **Produktionsmitarbeiter Montage / Wareneingang (m/w/d)** Standort: Willstätt-Sand **Werden Sie Teil unseres Teams!** Die MARECHAL GmbH mit Sitz in Willstätt-Sand ist Hersteller von elektrischen Industriesteckvorrichtungen und gehört zur internationalen MARECHAL ELECTRIC GROUP. Seit über 50 Jahren entwickeln und vertreiben wir innovative Lösungen für die industrielle Stromversorgung in Deutschland, Österreich, der Schweiz sowie in Osteuropa. Zur Verstärkung unseres Produktionsteams an unserem Standort in Willstätt-Sand suchen wir zum nächstmöglichen Zeitpunkt einen engagierten Produktionsmitarbeiter Montage / Wareneingang (m/w/d). # Aufgaben * Montage von Baugruppen und Komponenten nach Arbeitsanweisung * Durchführung von Wareneingangskontrollen * Erfassung und Buchung von Wareneingängen im ERP-System * Kontrolle der Lieferdokumente und Waren auf Vollständigkeit * Unterstützung bei Lager- und Produktionsprozessen * Mitarbeit bei der Optimierung interner Abläufe * Sicherstellung von Ordnung und Sauberkeit im Arbeitsbereich # Profil * Berufserfahrung in der Montage, Produktion oder im Wareneingang von Vorteil * Technisches Verständnis und handwerkliches Geschick * Sorgfältige, zuverlässige und strukturierte Arbeitsweise * Erfahrung im Umgang mit ERP-Systemen sowie den MS-Office-Anwendungen * Teamfähigkeit, Flexibilität und Belastbarkeit * Gute Deutschkenntnisse in Wort und Schrift # Wir bieten * Unbefristeter Arbeitsplatz in einem international erfolgreichen Unternehmen * Attraktive und leistungsgerechte Vergütung * 30 Urlaubstage pro Jahr * Kostenfreie Getränke und Mittagessen * Gründliche Einarbeitung und abwechslungsreiche Tätigkeit * Kurze Entscheidungswege und angenehmes Betriebsklima * Kollegiales Team mit gegenseitiger Unterstützung * Langfristige Entwicklungsmöglichkeiten # Weitere Informationen **Und das Wichtigste:** Wir feiern unsere Erfolge gemeinsam und legen Wert auf ein gutes Miteinander! **Interessiert?** Dann freuen wir uns auf Ihre aussagekräftige Bewerbung unter Angabe Ihres frühestmöglichen Eintrittstermins sowie Ihrer Gehaltsvorstellungen. **MARECHAL GmbH** Personalabteilung - Corinne Ribo Im Lossenfeld 8 77731 Willstätt-Sand www.marechal.com",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 13.8,
+   "de": "нужен",
+   "de_txt": "Gute Deutschkenntnisse in Wort und Schrift",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2026-12-01T14:42",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 113,
+      "changes": 1,
+      "min_wait": 40,
+      "walk_end": 24,
+      "end_stop": "Odelshofen Rathaus",
+      "dep": "05:21",
+      "arr": "07:14",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7136",
+        "from": "Offenburg Bahnhof / ZOB",
+        "to": "Odelshofen Rathaus",
+        "dep": "06:28",
+        "arr": "06:51",
+        "wait": 40,
+        "min": 23
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Odelshofen Rathaus",
+        "to": "работа",
+        "dep": "06:51",
+        "arr": "07:14",
+        "min": 24
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 116
+     },
+     {
+      "kind": "велосипед",
+      "min": 69,
+      "changes": 0,
+      "km": 16.7,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 69
+       }
+      ],
+      "risky": false,
+      "score": 118
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 172,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 146,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "18:36",
+      "arr": "21:29",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "18:36",
+        "arr": "18:47",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "18:47",
+        "arr": "19:03",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "19:03",
+        "arr": "21:29",
+        "min": 146
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 172
+     }
+    ],
+    "best": "транспорт",
+    "min": 113,
+    "changes": 1
    },
    "status": "open",
    "also_urls": [],
