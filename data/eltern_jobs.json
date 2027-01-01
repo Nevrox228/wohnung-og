@@ -1,9 +1,596 @@
 {
- "generated": "2027-01-01T07:10",
+ "generated": "2027-01-01T08:45",
  "what": "Работа для родителей: Марина (без хорошего немецкого), Алексей (сад/зелень), до 30 км от Oberkirch",
  "page": "https://nevrox228.github.io/wohnung-og/eltern.html",
- "count": 1289,
+ "count": 1292,
  "items": [
+  {
+   "id": "marina:ka_3612420588",
+   "src": "Kleinanzeigen",
+   "title": "Job als Reinigungskraft in Rheinau – 14 € /Std.",
+   "firma": "my-perfect-job.de",
+   "ort": "Rheinau",
+   "plz": "77866",
+   "street": "",
+   "lat": 48.6567433,
+   "lon": 7.9354027,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/job-als-reinigungskraft-in-rheinau-14-std-/3612420588-107-8667",
+   "posted": "2027-01-01",
+   "posted_time": "08:08",
+   "desc": "Job als Reinigungskraft in Rheinau – 14 € /Std. JETZT BEWERBEN unter https://putzperle.de/de/jobs/6384108?utm_source=ebay ___________________________________________ **Bügelhilfe gesucht.** -> 77866 Rheinau -> Privathaushalt -> Stundenlohn: 16 € EUR -> Teilzeit __________________ Interessiert? Alle Infos zu Aufgaben und Arbeitszeiten finden Sie unter: https://putzperle.de/de/jobs/6384108?utm_source=ebay Tipp: Diesen Link einfach kopieren und im Browser suchen ___________________________________________ **Warum Putzperle.de die beste Wahl ist für einen Zusatzverdienst:** -> Schnell passende Jobs in Ihrer Nähe finden -> Sie entscheiden, welche Jobs Sie annehmen -> Ihre Arbeit, Ihr Lohn – zu 100 % __________________",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 17.5,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "",
+   "prof": false,
+   "agency": true,
+   "kind": "Уборка",
+   "first_seen": "2027-01-01T07:55",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 98,
+      "changes": 1,
+      "min_wait": 18,
+      "walk_end": 18,
+      "end_stop": "Freistett Busbahnhof",
+      "dep": "06:25",
+      "arr": "08:04",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch Renchener Straße",
+        "dep": "06:25",
+        "arr": "06:33",
+        "min": 6
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7124",
+        "from": "Oberkirch Renchener Straße",
+        "to": "Achern",
+        "dep": "06:33",
+        "arr": "06:58",
+        "wait": null,
+        "min": 25
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 18,
+        "min": 30
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Busbahnhof",
+        "to": "работа",
+        "dep": "07:46",
+        "arr": "08:04",
+        "min": 18
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 101
+     },
+     {
+      "kind": "как в приложении",
+      "min": 89,
+      "changes": 3,
+      "min_wait": 2,
+      "walk_end": 13,
+      "end_stop": "Freistett Seniorenzentrum",
+      "dep": "06:32",
+      "arr": "08:01",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "06:32",
+        "arr": "06:43",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Appenweier",
+        "dep": "06:43",
+        "arr": "06:52",
+        "wait": null,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RE2",
+        "from": "Appenweier",
+        "to": "Achern",
+        "dep": "07:03",
+        "arr": "07:12",
+        "wait": 11,
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "405",
+        "from": "Achern",
+        "to": "Freistett Busbahnhof",
+        "dep": "07:16",
+        "arr": "07:46",
+        "wait": 4,
+        "min": 30
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "403",
+        "from": "Freistett Busbahnhof",
+        "to": "Freistett Seniorenzentrum",
+        "dep": "07:48",
+        "arr": "07:49",
+        "wait": 2,
+        "min": 1
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Freistett Seniorenzentrum",
+        "to": "работа",
+        "dep": "07:49",
+        "arr": "08:01",
+        "min": 13
+       }
+      ],
+      "full": true,
+      "risky": true,
+      "score": 110
+     },
+     {
+      "kind": "велосипед",
+      "min": 90,
+      "changes": 0,
+      "km": 21.9,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 90
+       }
+      ],
+      "risky": false,
+      "score": 160
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 303,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 277,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "10:24",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "10:24",
+        "min": 277
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 303
+     }
+    ],
+    "best": "транспорт",
+    "min": 98,
+    "changes": 1
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "marina:ka_3612420046",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Wolfach",
+   "firma": "Talentspring Academy",
+   "ort": "Wolfach",
+   "plz": "77709",
+   "street": "",
+   "lat": 48.3214206,
+   "lon": 8.2473819,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-wolfach/3612420046-247-8538",
+   "posted": "2027-01-01",
+   "posted_time": "08:05",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Wolfach und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "marina",
+   "approx": true,
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад",
+   "first_seen": "2027-01-01T07:55",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 126,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 41,
+      "end_stop": "Wolfach Stadion",
+      "dep": "05:21",
+      "arr": "07:28",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "05:54",
+        "arr": "06:26",
+        "wait": 6,
+        "min": 32
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7161",
+        "from": "Wolfach",
+        "to": "Wolfach Stadion",
+        "dep": "06:44",
+        "arr": "06:47",
+        "wait": 18,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Wolfach Stadion",
+        "to": "работа",
+        "dep": "06:47",
+        "arr": "07:28",
+        "min": 41
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 132
+     },
+     {
+      "kind": "велосипед",
+      "min": 157,
+      "changes": 0,
+      "km": 38.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 157
+       }
+      ],
+      "risky": false,
+      "score": 294
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 588,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 562,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "15:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "15:10",
+        "min": 562
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 588
+     }
+    ],
+    "best": "транспорт",
+    "min": 126,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "Марина"
+  },
+  {
+   "id": "mykyta:ka_3612420046",
+   "src": "Kleinanzeigen",
+   "title": "Quereinsteiger zum Lagermitarbeiter (m/w/d) · Wolfach",
+   "firma": "Talentspring Academy",
+   "ort": "Wolfach",
+   "plz": "77709",
+   "street": "",
+   "lat": 48.3214206,
+   "lon": 8.2473819,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/quereinsteiger-zum-lagermitarbeiter-m-w-d-wolfach/3612420046-247-8538",
+   "posted": "2027-01-01",
+   "posted_time": "08:05",
+   "desc": "KOSTENLOSE WEITERBILDUNG FÜR LAGER UND LOGISTIK (m/w/d) · MIT BILDUNGSGUTSCHEIN → Einfach auf „Bewerben“ klicken: Du brauchst keinen Lebenslauf oder Anschreiben, sondern beantwortest nur ein paar kurze Fragen. Wir melden uns dann innerhalb eines Werktages bei dir. Viele Bewerbungen, keine Zusage? Ob Aushilfe, Zeitarbeit oder Produktion: Anpacken kannst du. Mit einer Qualifikation in der Lagerlogistik zeigst du das jetzt auch auf dem Papier. Vorkenntnisse brauchst du keine. SO LÄUFT'S ✓ Online lernen von zu Hause, live in einer festen Gruppe ✓ Üben im Lagerverwaltungssystem (WMS) in der Simulation ✓ Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule ✓ Zertifizierter Bildungsträger (AZAV) ✓ Bewerbungstraining und Hilfe bei der Jobsuche Gerade gekündigt und noch nicht gemeldet? Kein Problem, wir zeigen dir, wie das geht. Du bekommst Arbeitslosengeld? Das verlängert sich durch die Weiterbildung. SO KLAPPT'S MIT DEM BILDUNGSGUTSCHEIN 1. Du bist arbeitslos oder arbeitsuchend gemeldet. 2. Die Agentur für Arbeit oder das Jobcenter gibt dir einen Bildungsgutschein. Damit ist die Weiterbildung für dich zu 100 % gefördert und komplett kostenlos. 3. Wir beraten dich kostenlos und bereiten dich aufs Gespräch mit deinem Vermittler vor. DAS LERNST DU ✓ Wareneingang prüfen und im System buchen, mit Scanner, Barcode und RFID ✓ Kommissionieren mit Pick-by-Scan und Pick-by-Voice, Inventur und Bestände ✓ Versand, Verladen und Ladungssicherung UND DANACH? ✓ Lager und Logistik stellen jedes Jahr rund 800.000 Menschen ein, überall im Land, bei Logistikern, im Handel und in der Industrie. Lust drauf? Dann klick oben auf „Bewerben“. Weiterbildung für Wolfach und Umgebung, online von zu Hause.",
+   "zeit": "",
+   "who": "mykyta",
+   "approx": true,
+   "km": 26.3,
+   "de": "?",
+   "de_txt": "",
+   "help": "",
+   "ru": "",
+   "prof_txt": "Auf Wunsch mit Staplerschein vor Ort bei einer Partner-Fahrschule",
+   "prof": true,
+   "agency": true,
+   "kind": "Склад / логистика",
+   "first_seen": "2027-01-01T07:55",
+   "route": {
+    "opts": [
+     {
+      "kind": "транспорт",
+      "min": 126,
+      "changes": 2,
+      "min_wait": 6,
+      "walk_end": 41,
+      "end_stop": "Wolfach Stadion",
+      "dep": "05:21",
+      "arr": "07:28",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS1",
+        "from": "Offenburg Bahnhof",
+        "to": "Wolfach",
+        "dep": "05:54",
+        "arr": "06:26",
+        "wait": 6,
+        "min": 32
+       },
+       {
+        "walk": false,
+        "mode": "Regionalbus",
+        "line": "7161",
+        "from": "Wolfach",
+        "to": "Wolfach Stadion",
+        "dep": "06:44",
+        "arr": "06:47",
+        "wait": 18,
+        "min": 3
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Wolfach Stadion",
+        "to": "работа",
+        "dep": "06:47",
+        "arr": "07:28",
+        "min": 41
+       }
+      ],
+      "full": true,
+      "risky": false,
+      "score": 132
+     },
+     {
+      "kind": "велосипед",
+      "min": 157,
+      "changes": 0,
+      "km": 38.6,
+      "legs": [
+       {
+        "walk": false,
+        "bike": true,
+        "mode": "велосипед",
+        "line": "🚲",
+        "from": "дом",
+        "to": "работа",
+        "dep": "",
+        "arr": "",
+        "min": 157
+       }
+      ],
+      "risky": false,
+      "score": 294
+     },
+     {
+      "kind": "до вокзала + пешком",
+      "min": 588,
+      "changes": 0,
+      "min_wait": null,
+      "walk_end": 562,
+      "end_stop": "Offenburg Bahnhof",
+      "dep": "05:21",
+      "arr": "15:10",
+      "legs": [
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "дом",
+        "to": "Oberkirch",
+        "dep": "05:21",
+        "arr": "05:32",
+        "min": 9
+       },
+       {
+        "walk": false,
+        "mode": "R-Bahn",
+        "line": "RS2",
+        "from": "Oberkirch",
+        "to": "Offenburg Bahnhof",
+        "dep": "05:32",
+        "arr": "05:48",
+        "wait": null,
+        "min": 16
+       },
+       {
+        "walk": true,
+        "mode": "пешком",
+        "line": "",
+        "from": "Offenburg Bahnhof",
+        "to": "работа",
+        "dep": "05:48",
+        "arr": "15:10",
+        "min": 562
+       }
+      ],
+      "full": false,
+      "risky": false,
+      "score": 588
+     }
+    ],
+    "best": "транспорт",
+    "min": 126,
+    "changes": 2
+   },
+   "status": "open",
+   "also_urls": [],
+   "person": "mykyta"
+  },
   {
    "id": "marina:ka_3612275058",
    "src": "Kleinanzeigen",
@@ -80225,7 +80812,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A29000-S"
+   ],
    "person": "Марина"
   },
   {
@@ -81148,7 +81737,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A29000-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -83835,7 +84426,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28268-S"
+   ],
    "person": "Марина"
   },
   {
@@ -83996,7 +84589,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160791-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84120,7 +84715,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157458-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84303,7 +84900,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160761-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84497,7 +85096,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157455-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84658,7 +85259,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160136-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84784,7 +85387,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161711-S"
+   ],
    "person": "Марина"
   },
   {
@@ -84934,7 +85539,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160945-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85095,7 +85702,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161975-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85256,7 +85865,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158642-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85428,7 +86039,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158651-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85611,7 +86224,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28179-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85735,7 +86350,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28106-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85793,7 +86410,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161760-S"
+   ],
    "person": "Марина"
   },
   {
@@ -85965,7 +86584,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-359A2444-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86137,7 +86758,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161735-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86309,7 +86932,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161705-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86481,7 +87106,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A163150-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86642,7 +87269,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158639-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86792,7 +87421,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27988-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86850,7 +87481,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161320-S"
+   ],
    "person": "Марина"
   },
   {
@@ -86908,7 +87541,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157452-S"
+   ],
    "person": "Марина"
   },
   {
@@ -87058,7 +87693,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A159408-S"
+   ],
    "person": "Марина"
   },
   {
@@ -87208,7 +87845,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157447-S"
+   ],
    "person": "Марина"
   },
   {
@@ -87266,7 +87905,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160808-S"
+   ],
    "person": "Марина"
   },
   {
@@ -87602,7 +88243,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28268-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87763,7 +88406,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160791-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -87887,7 +88532,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157458-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88070,7 +88717,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160761-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88264,7 +88913,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157455-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88425,7 +89076,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160136-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88551,7 +89204,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161711-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88701,7 +89356,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160945-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -88862,7 +89519,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161975-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89023,7 +89682,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158642-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89195,7 +89856,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158651-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89367,7 +90030,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-359A2444-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89539,7 +90204,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161735-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89711,7 +90378,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161705-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -89883,7 +90552,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A163150-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90033,7 +90704,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27988-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90091,7 +90764,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161320-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90149,7 +90824,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157452-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90299,7 +90976,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A159408-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90460,7 +91139,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157446-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90586,7 +91267,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27885-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90747,7 +91430,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160813-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -90919,7 +91604,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158649-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91091,7 +91778,9 @@
     "changes": 2
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158648-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91274,7 +91963,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28179-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91398,7 +92089,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A28106-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91456,7 +92149,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161760-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91571,7 +92266,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160759-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91754,7 +92451,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-417A27878-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91904,7 +92603,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A157447-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -91962,7 +92663,9 @@
     "changes": 0
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A160808-S"
+   ],
    "person": "mykyta"
   },
   {
@@ -98416,7 +99119,8 @@
    },
    "status": "open",
    "also_urls": [
-    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-in-kehl/3595964178-125-8088"
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-in-kehl/3595964178-125-8088",
+    "https://www.kleinanzeigen.de/s-anzeige/werkstudent-in-kehl/3612421489-125-8088"
    ],
    "person": "mykyta"
   },
@@ -145397,7 +146101,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A163133-S"
    ],
    "person": "mykyta"
   },
@@ -148837,6 +149542,7 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1849-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988786059-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161129-S",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065035888",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065137523",
     "https://www.jobware.de/job/produktionsmitarbeiter-m-w-d-065428995",
@@ -167670,6 +168376,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158639-S",
     "https://www.kleinanzeigen.de/s-anzeige/lagerhelfer-lagermitarbeiter-kommissionierer-m-w-d-ab-15-/3569114634-247-8045"
    ],
    "person": "mykyta"
@@ -167833,6 +168540,7 @@
    },
    "status": "open",
    "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158638-S",
     "https://www.kleinanzeigen.de/s-anzeige/lagerist-lagermitarbeiter-kommissionierer-m-w-d-ab-15-50-/3570090518-247-8045"
    ],
    "person": "mykyta"
@@ -172349,7 +173057,9 @@
     "changes": 1
    },
    "status": "open",
-   "also_urls": [],
+   "also_urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A158638-S"
+   ],
    "person": "Марина"
   },
   {
@@ -188436,7 +189146,8 @@
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A152369-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1849-S",
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/14527-k61529.1856-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988786059-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988786059-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A161129-S"
    ],
    "person": "Марина"
   },
@@ -191880,7 +192591,8 @@
    "status": "open",
    "also_urls": [
     "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003743121-S",
-    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S"
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A154663-S",
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-373A163133-S"
    ],
    "person": "Марина"
   },
